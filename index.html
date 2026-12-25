@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>My Story Shelf</title>
+<meta name="claude:search" content="A reading app for young children. Pick a classic illustrated story from the shelf, turn the pages, tap a button to hear a page read aloud, and answer three multiple choice questions at the end to earn stars. It looks like an open picture book.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14545c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="shelf" class="view">
+  <header><h1>My Story Shelf</h1><div><p id="total"></p><button id="music" class="round" aria-label="Music on or off"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle class="f" cx="6.5" cy="18" r="2.5"/><circle class="f" cx="16.5" cy="16" r="2.5"/><path id="slash" d="M3 3l18 18"/></svg></button></div></header>
+  <div id="books"></div>
+</main>
+
+<main id="reader" class="view" hidden>
+  <nav>
+    <button id="home" class="round" aria-label="Back to the shelf"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5M6.5 10v9.5h11V10"/></svg></button>
+    <h2 id="rtitle"></h2>
+    <button id="size" class="round" aria-label="Change letter size"><b>A</b>a</button>
+  </nav>
+  <div id="spread">
+    <figure id="art"><img id="pic" alt=""></figure>
+    <section id="words">
+      <div id="text"></div>
+      <button id="listen"><svg viewBox="0 0 24 24"><path class="f" d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/><path d="M15 9a4 4 0 0 1 0 6M17.500 6.5a8 8 0 0 1 0 11"/></svg><span>Read to me</span></button>
+    </section>
+  </div>
+  <footer>
+    <button id="prev" class="turn" aria-label="Page before"><svg viewBox="0 0 24 24"><path d="M15 5 8 12l7 7"/></svg></button>
+    <div id="where"><i><b id="bar"></b></i><span id="num"></span></div>
+    <button id="next" class="turn" aria-label="Next page"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+  </footer>
+</main>
+
+<main id="quiz" class="view" hidden>
+  <nav>
+    <button id="qhome" class="round" aria-label="Back to the shelf"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5M6.5 10v9.5h11V10"/></svg></button>
+    <h2 id="qcount"></h2>
+    <button id="qlisten" class="round" aria-label="Read the question to me"><svg viewBox="0 0 24 24"><path class="f" d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path d="M15 9a4 4 0 0 1 0 6M17.500 6.5a8 8 0 0 1 0 11"/></svg></button>
+  </nav>
+  <div id="qbody"></div>
+</main>
+<script src="app.js"></script>
+</body></html>

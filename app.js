@@ -1,0 +1,155 @@
+// My Story Shelf: shelf -> reader -> three questions.
+'use strict';
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+
+// Saved on this device: bookmarks, stars and letter size.
+const Store = {
+  get(k, d){ try { return JSON.parse(localStorage.getItem('ss_' + k)) ?? d; } catch { return d; } },
+  set(k, v){ try { localStorage.setItem('ss_' + k, JSON.stringify(v)); } catch {} }
+};
+const STAR = on => `<svg class="star ${on ? 'on' : ''}" viewBox="0 0 24 24"><path d="m12 1.800 3.100 6.600 7.200.9-5.300 5 1.400 7.200-6.400-3.600-6.400 3.600L7 14.300l-5.300-5 7.200-.9z"/></svg>`;
+const SIZES = [26, 32, 38];
+let marks = Store.get('marks', {}), stars = Store.get('stars', {}), size = Store.get('size', 1);
+let list = [], book = null, page = 0, q = 0, got = 0, looking = false;
+
+// Where a book's files live (the preview build replaces these two).
+let url = (id, file) => `books/${id}/${file}`;
+let load = async id => (await fetch(url(id, 'book.json'))).json();
+
+function show(id){ for (const v of ['shelf', 'reader', 'quiz']) $(v).hidden = v !== id; music(); }
+
+// ---- voice: only ever starts from a button press ----
+const player = new Audio();
+let onStop = null, frame = 0;
+function hush(){ player.pause(); cancelAnimationFrame(frame); const f = onStop; onStop = null; if (f) f(); }
+function play(src, stop, tick){
+  hush(); onStop = stop; player.src = src;
+  player.play().catch(hush);
+  const step = () => { if (tick) tick(player.currentTime); frame = requestAnimationFrame(step); };
+  step();
+}
+player.onended = hush;
+document.addEventListener('visibilitychange', () => { if (document.hidden) hush(); });
+
+// ---- menu music: quiet, only on the shelf ----
+const song = new Audio('audio/menu.mp3'); song.loop = true; song.volume = .2;
+let musicOn = Store.get('music', true);
+function music(){
+  $('music').classList.toggle('off', !musicOn);
+  if (musicOn && !$('shelf').hidden && !document.hidden) song.play().catch(() => {}); else song.pause();
+}
+$('music').onclick = e => { e.stopPropagation(); musicOn = !musicOn; Store.set('music', musicOn); music(); };
+document.addEventListener('click', () => { if (song.paused) music(); });   // browsers wait for the first tap
+document.addEventListener('visibilitychange', music);
+
+// ---- shelf ----
+function shelf(){
+  hush(); book = null; looking = false; $('back')?.remove(); show('shelf');
+  const sum = Object.values(stars).reduce((a, b) => a + b, 0);
+  $('total').innerHTML = STAR(true) + sum;
+  $('books').innerHTML = list.map(b => {
+    const m = marks[b.id], s = stars[b.id];
+    return `<button class="book" data-id="${esc(b.id)}"><span class="cover"><img src="books/${b.id}/cover.jpg" alt="">${m ? `<span class="mark">page ${m + 1}</span>` : ''}</span>
+      <span class="plank"></span><strong>${esc(b.title)}</strong><small>${[1, 2, 3].map(i => STAR(s >= i)).join('')}&nbsp; ${b.pages} pages</small></button>`;
+  }).join('');
+}
+$('books').onclick = async e => {
+  const b = e.target.closest('.book'); if (!b) return;
+  book = await load(b.dataset.id);
+  page = Math.min(marks[book.id] || 0, book.pages.length - 1);
+  $('rtitle').textContent = book.title; show('reader'); draw();
+};
+
+// ---- reader ----
+function draw(){
+  hush();
+  const p = book.pages[page];
+  $('pic').src = url(book.id, p.img);
+  $('text').innerHTML = p.text.map(par => '<p>' + par.map(s => `<span>${esc(s)}</span>`).join(' ') + '</p>').join('');
+  $('prev').disabled = page === 0;
+  $('bar').style.width = (page + 1) / book.pages.length * 100 + '%';
+  $('num').textContent = `${page + 1} of ${book.pages.length}`;
+  if (!looking){ marks[book.id] = page; Store.set('marks', marks); }
+  const nxt = book.pages[page + 1]; if (nxt) new Image().src = url(book.id, nxt.img);
+  fit();
+}
+// Use the chosen letter size, and only go smaller when a page would not fit.
+function fit(){
+  const t = $('text'); let px = SIZES[size]; if (Math.min(innerWidth, innerHeight) < 520) px *= .78;
+  t.style.fontSize = px + 'px';
+  while (t.scrollHeight > t.clientHeight + 1 && px > 15){ px -= 1; t.style.fontSize = px + 'px'; }
+  t.scrollTop = 0;
+}
+addEventListener('resize', () => { if (!$('reader').hidden) fit(); });
+document.fonts?.ready.then(() => { if (!$('reader').hidden) fit(); });
+function turn(d){
+  if (looking) return;
+  if (page + d >= book.pages.length) return startQuiz();
+  if (page + d >= 0){ page += d; draw(); }
+}
+$('next').onclick = () => turn(1);
+$('prev').onclick = () => turn(-1);
+$('home').onclick = $('qhome').onclick = shelf;
+$('size').onclick = () => { size = (size + 1) % SIZES.length; Store.set('size', size); fit(); };
+$('listen').onclick = () => {
+  if ($('listen').classList.contains('on')) return hush();
+  const p = book.pages[page], spans = [...$('text').querySelectorAll('span')];
+  play(url(book.id, p.audio), () => {
+    $('listen').classList.remove('on'); $('listen').lastChild.textContent = 'Read to me';
+    spans.forEach(s => s.classList.remove('now'));
+  }, t => spans.forEach((s, i) => s.classList.toggle('now', t >= p.at[i] && t < (p.at[i + 1] ?? 1e9))));
+  $('listen').classList.add('on'); $('listen').lastChild.textContent = 'Stop';
+};
+let x0 = null;
+$('spread').addEventListener('pointerdown', e => { x0 = e.clientX; });
+$('spread').addEventListener('pointerup', e => { const d = e.clientX - x0; if (x0 !== null && Math.abs(d) > 70) turn(d < 0 ? 1 : -1); x0 = null; });
+$('spread').style.touchAction = 'pan-y';
+addEventListener('keydown', e => { if (!$('reader').hidden){ if (e.key === 'ArrowRight') turn(1); if (e.key === 'ArrowLeft') turn(-1); } });
+
+// ---- three questions ----
+let missed = false, order = [];
+function startQuiz(){ q = 0; got = 0; missed = false; order = []; ask(); }
+function ask(){
+  hush(); show('quiz'); $('qlisten').hidden = false;
+  const it = book.quiz[q];
+  $('qcount').textContent = `Question ${q + 1} of 3`;
+  // the right answer is written first in the file, "slot" says where it is shown
+  order = [1, 2]; order.splice(it.slot, 0, 0);
+  $('qbody').innerHTML = `<img id="qpic" src="books/${book.id}/cover.jpg" alt=""><h3>${esc(it.q)}</h3><div class="ans">${order.map((n, i) => `<button data-n="${n}" data-l="${'ABC'[i]}">${esc(it.a[n])}</button>`).join('')}</div><div id="say"></div>`;
+}
+$('qlisten').onclick = () => { if (!player.paused) return hush(); play(url(book.id, `q${q + 1}.mp3`)); };
+$('qbody').onclick = e => {
+  const b = e.target.closest('.ans button'); if (!b || b.disabled) return;
+  hush();
+  if (b.dataset.n === '0'){
+    if (!missed) got++;
+    b.classList.add('yes'); $('qbody').querySelectorAll('.ans button').forEach(x => x.disabled = true);
+    $('say').innerHTML = `<span>${missed ? 'You found it!' : 'That’s right!'}</span><button class="big">${q < 2 ? 'Next question' : 'See my stars'}</button>`;
+    $('say').querySelector('button').onclick = () => { missed = false; if (++q < 3) ask(); else done(); };
+  } else {
+    missed = true; b.classList.add('no'); b.disabled = true;
+    $('say').innerHTML = `<span>Not quite. Try again, or</span><button class="big alt">Look in the story</button>`;
+    $('say').querySelector('button').onclick = look;
+  }
+};
+// Jump to the page that holds the answer, then come back to the same question.
+function look(){
+  looking = true; page = book.quiz[q].page; show('reader'); draw();
+  $('prev').disabled = $('next').disabled = true;
+  const b = document.createElement('button'); b.id = 'back'; b.className = 'big'; b.textContent = 'Back to the question';
+  b.onclick = () => { b.remove(); looking = false; $('next').disabled = false; ask(); };
+  document.body.append(b);
+}
+function done(){
+  const best = Math.max(stars[book.id] || 0, got); stars[book.id] = best; Store.set('stars', stars);
+  delete marks[book.id]; Store.set('marks', marks);
+  $('qcount').textContent = 'The end'; $('qlisten').hidden = true;
+  $('qbody').innerHTML = `<h3>${got === 3 ? 'You remembered everything!' : got ? 'Good reading!' : 'You finished the book!'}</h3><div class="stars">${[1, 2, 3].map(i => STAR(got >= i)).join('')}</div><div id="say"><button class="big">Pick another book</button><button class="big alt">Read it again</button></div>`;
+  const [a, b] = $('say').querySelectorAll('button');
+  a.onclick = shelf; b.onclick = () => { page = 0; show('reader'); draw(); };
+}
+
+fetch('books/list.json').then(r => r.json()).then(l => { list = l; shelf(); });
+try { navigator.storage?.persist?.(); } catch {}
+if ('serviceWorker' in navigator && location.hostname.endsWith('github.io')) navigator.serviceWorker.register('sw.js');
