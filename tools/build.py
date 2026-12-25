@@ -26,6 +26,7 @@ if AUD:
 SAY={'Kertyschoo':'Ker-tishoo','scr-r-ritch':'scrrritch','ker-pflop-p-p-p':'ker-flop','goloshes':'galoshes','—':', ','Gág':'Gog','picketty-pecketty':'pickety peckety'}
 SAY.update({'£3 19 11-3/4':'three pounds, nineteen shillings, and eleven pence three farthings','22/9':'twenty-two and nine','1/3':'one and three','Jan. 1st':'January first','compts':'compliments','Comment vous portez vous':'Common voo portay voo','Skelghyl':'Skelgill','Weser':'Vayzer',
  "yo’r e’en":'your een',"yo’r noses reet i’ th’ wind":'your noses reet in the wind','tatter’t boggart':'tattered boggart','ge’man':'gentleman','roll’t':'rolled','larnt':'learnt','powler’t':'powlered','th’ huntin’-day':'the huntin day','o’ summat':'o summat','Lunnon':'Lunnun','larnt':'learnt',"’ticing":'enticing',"’ticed":'enticed',"’live":'alive',"’normous":'enormous'})
+SAY.update({'Ep-pe, pep-pe, kak-ke':'Eppy, peppy, kacky','Hil-lo, hol-lo, hel-lo':'Hillo, hollo, hello','Ziz-zy, zuz-zy, zik':'Zizzy, zuzzy, zick'})
 def say(t):
     t=re.sub(r"([^\s.,;:!?—-])\s*\n",r'\1, ',t).replace('\n',' ')
     t=re.sub(r'\b[A-Z]{3,}\b',lambda m:m[0].lower(),t)
@@ -33,18 +34,21 @@ def say(t):
     return re.sub(r'^[\s,]+','',t.replace('“','').replace('”','').replace('’',"'").replace('‘','').replace(' ,',','))
 import hashlib
 CA=R+'/cache/'; os.makedirs(CA,exist_ok=True)
+OUT=['']
 def clip(parts,out,gap=.38):
+    OUT[0]=out
     k=CA+hashlib.sha1(json.dumps([[say(p) for p in parts],gap]).encode()).hexdigest()
     if not os.path.exists(k+'.json'):
         at=make(parts,k+'.mp3',gap); json.dump(at,open(k+'.json','w'))
     shutil.copy(k+'.mp3',out); return json.load(open(k+'.json'))
 def make(parts,out,gap):
+    rate='32k' if '/oz-' in OUT[0] else '48k'   # long books: smaller files
     at=[];buf=[];n=0
     for p in parts:
         a,sr=K.create(say(p),voice='af_heart',speed=.9,lang='en-us'); at.append(round(n/sr,2))
         g=np.zeros(int(sr*gap),dtype=np.float32); buf+=[a,g]; n+=len(a)+len(g)
     sf.write(f'/tmp/c{os.getpid()}.wav',np.concatenate(buf),sr)
-    subprocess.run(['ffmpeg','-v','error','-y','-i',f'/tmp/c{os.getpid()}.wav','-b:a','48k','-ac','1',out],check=True); return at
+    subprocess.run(['ffmpeg','-v','error','-y','-i',f'/tmp/c{os.getpid()}.wav','-b:a',rate,'-ac','1',out],check=True); return at
 lst=[]
 for f in sorted(glob.glob(R+'/spec/*.txt')):
     if AUD and only and os.path.basename(f)[:-4] not in only: continue
@@ -74,7 +78,7 @@ for f in sorted(glob.glob(R+'/spec/*.txt')):
     for s in {p['src'] for p in pages}:
         im=Image.open(I+s).convert('RGB'); im.thumbnail((1100,1100)); im.save(f"{o}/{s.rsplit('.',1)[0]}.jpg",quality=85)
     im=Image.open(I+m['cover']).convert('RGB'); im.thumbnail((700,560)); im.save(o+'/cover.jpg',quality=86)
-    B={'id':m['id'],'title':m['title'],'by':m['by'],'year':m['year'],'pages':[],'quiz':[]}
+    B={'id':m['id'],'title':m['title'],'by':m['by'],'year':m['year'],**({'set':m['set'],'n':int(m['chapter'])} if 'set' in m else {}),'pages':[],'quiz':[]}
     seen={}
     do=AUD and (not only or m['id'] in only)
     for i,p in enumerate(pages):
@@ -98,6 +102,6 @@ for f in sorted(glob.glob(R+'/spec/*.txt')):
     for x in set(os.listdir(o))-use: os.remove(o+'/'+x)
     h=hashlib.sha1()
     for x in sorted(os.listdir(o)): h.update(open(o+'/'+x,'rb').read())
-    lst.append({'v':h.hexdigest()[:10],'id':m['id'],'title':m['title'],'by':m['by'],'pages':len(pages),'words':w})
+    lst.append({'v':h.hexdigest()[:10],'id':m['id'],'title':m['title'],'by':m['by'],'pages':len(pages),'words':w,**({'set':m['set'],'n':int(m['chapter'])} if 'set' in m else {})})
 if AUD and only: sys.exit()
 lst.sort(key=lambda b:b['words']); json.dump(lst,open(R+'/app/books/list.json','w'),ensure_ascii=False)

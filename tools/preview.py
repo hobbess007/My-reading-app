@@ -1,12 +1,15 @@
 # app/ -> preview/ : same app, but each book is one file, for the private test page
-import json,base64,glob,os,shutil
-R='/home/user/reader/'; A=R+'app/'; P=R+'preview/'
-shutil.rmtree(P); os.makedirs(P+'packs'); 
+# preview.py OUTDIR id-prefix ... packs only those books (one test page can hold about 250 MB)
+import json,base64,glob,os,shutil,sys
+R='/home/user/reader/'; A=R+'app/'; P=R+(sys.argv[1] if len(sys.argv)>1 else 'preview')+'/'; keep=tuple(sys.argv[2:]) or ('',)
+shutil.rmtree(P,ignore_errors=True); os.makedirs(P+'packs'); 
 for d in('fonts','audio'): shutil.copytree(A+d,P+d)
 for f in('style.css','app.js','icon-192.png'): shutil.copy(A+f,P+f)
-os.makedirs(P+'books'); shutil.copy(A+'books/list.json',P+'books/')
+os.makedirs(P+'books'); json.dump([b for b in json.load(open(A+'books/list.json')) if b['id'].startswith(keep)],open(P+'books/list.json','w'),ensure_ascii=False)
 for d in glob.glob(A+'books/*/'):
-    i=d.split('/')[-2]; os.makedirs(P+'books/'+i); shutil.copy(d+'cover.jpg',P+'books/'+i)
+    i=d.split('/')[-2]
+    if not i.startswith(keep): continue
+    os.makedirs(P+'books/'+i); shutil.copy(d+'cover.jpg',P+'books/'+i)
     # pictures and text go in the json; voice clips are joined into one mp3 and cut apart again by position
     fs=sorted(os.listdir(d)); clips=[f for f in fs if f.endswith('.mp3')]; cuts={}; at=0
     with open(P+f'packs/{i}.mp3','wb') as out:

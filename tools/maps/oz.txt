@@ -1,0 +1,302 @@
+== oz-01 | 43936 | The Cyclone | L. Frank Baum | 1900 | i001_edit
+set The Wonderful Wizard of Oz
+chapter 1
+auto 32-52
+max 70
+place i007_edit@32 i009_edit@32 i013_edit@34 i003_edit@37 i013_edit@39 i011_edit@50 i016_edit@51
+skip 33
+? Where does Dorothy live at the start of the story? | great Kansas prairies | On the Kansas prairie | By the sea | In the Emerald City
+? Who always makes Dorothy laugh? | Toto that made Dorothy laugh | Toto, her little black dog | Uncle Henry | A gray cat
+? What does the cyclone do to the house? | rose slowly through the air | It lifts it up into the sky | It paints it green | It fills it with water
+
+== oz-02 | 43936 | The Council with the Munchkins | L. Frank Baum | 1900 | i017
+set The Wonderful Wizard of Oz
+chapter 2
+auto 53-115
+max 70
+place i017@53 i019_edit@53 i021@58 i023_edit@59 i024_edit@65 i027_edit@88 i028_edit@98 i030_edit@111
+skip 57
+sub 99: let dorothy go to the city of emeralds. => LET DOROTHY GO TO THE CITY OF EMERALDS.
+? What did Dorothy's house land on? | the house must have fallen on her | The wicked Witch of the East | A big pumpkin | The Wizard's palace
+? What does the Witch of the North give Dorothy to keep her safe? | I will give you my kiss | A kiss on the forehead | A magic wand | A bag of gold
+? What color are the bricks on the road to the City of Emeralds? | paved with yellow brick | Yellow | Blue | Red
+
+== oz-03 | 43936 | How Dorothy Saved the Scarecrow | L. Frank Baum | 1900 | i031
+set The Wonderful Wizard of Oz
+chapter 3
+auto 116-174
+max 70
+place i031@116 i033@116 i035_edit@124 i037@129 i039_edit@138 i041_edit@145 i044_edit@159
+skip 135 146
+sub 166: cant => can't
+? Which shoes does Dorothy put on for her long walk? | tried on the silver ones | The silver shoes | Red rain boots | Her old leather shoes
+? What does the Scarecrow do that surprises Dorothy? | one of the eyes slowly wink | He winks at her | He flies away | He starts to cry
+? What does the Scarecrow want from Oz? | would give me some brains | Brains | A new hat | A bigger cornfield
+
+== oz-04 | 43936 | The Road Through the Forest | L. Frank Baum | 1900 | i047
+set The Wonderful Wizard of Oz
+chapter 4
+auto 175-213
+max 70
+place i047@175 i049_edit@175 i051@177 i055_edit@196 i057@208
+skip 182
+? Why is the Scarecrow never hungry? | my mouth is only painted | His mouth is only painted on | He ate too much corn | He only likes cake
+? What did the farmer paint first, so that the Scarecrow could hear? | paint my ears | His ears | His boots | His hat
+? Where do Dorothy and Toto sleep that night? | bed of dried leaves | In a little cottage in the forest | On a boat | Up in a tree
+
+== oz-05 | 43936 | The Rescue of the Tin Woodman | L. Frank Baum | 1900 | i059
+set The Wonderful Wizard of Oz
+chapter 5
+auto 214-267
+max 70
+place i059@214 i061_edit@214 i063_edit@224 i065_edit@229 i068_edit@252 i070_edit@259 i071_edit@262
+skip 244
+sub 259: cut off my left leg. => hurt my left leg so badly that it was of no use to me.
+rep 260: "This at first seemed a great misfortune, for I knew a one-legged man could not do very well as a wood-chopper. So I went to a tin-smith and had him make me a new leg out of tin. The leg worked very well, once I was used to it; but my action angered the wicked Witch of the East, for she had promised the old woman I should not marry the pretty Munchkin girl. When I began chopping again my axe slipped once more, and again I went to the tinner, and again he made me a leg out of tin. After this the enchanted axe slipped so often that I needed tin arms as well; but, nothing daunted, I went on with my work. At last I needed a tin head too, and at first I thought that was the end of me. But the tinner happened to come along, and he made me a very fine one.
+rep 261: "I thought I had beaten the wicked Witch then, and I worked harder than ever; but I little knew how cruel my enemy could be. She thought of a new way to end my love for the beautiful Munchkin maiden, and made my axe slip one last time. Once more the tinner came to my help and made me a body of tin, fastening my tin arms and legs and head to it, by means of joints, so that I could move around as well as ever. But, alas! I had now no heart, so that I lost all my love for the Munchkin girl, and did not care whether I married her or not. I suppose she is still living with the old woman, waiting for me to come after her.
+? Why couldn't the Tin Woodman move? | rusted so badly that | His joints had rusted | He was fast asleep | He was tied to a tree
+? What does Dorothy use to help him move again? | oil-can | An oil-can | A cup of hot tea | A feather
+? What does the Tin Woodman want most of all? | loss of my heart | A heart | A new axe | A tin dog
+
+== oz-06 | 43936 | The Cowardly Lion | L. Frank Baum | 1900 | i073_edit
+set The Wonderful Wizard of Oz
+chapter 6
+auto 268-315
+max 70
+place i073_edit@269 i076_edit@269 i075_edit@276 i079_edit@287 i082_edit@312
+skip 268
+sub 276: Toto would be killed => Toto would be hurt
+? What does Dorothy do when the Lion tries to bite Toto? | slapped the Lion upon his nose | She slaps him on the nose | She runs away | She gives him a cookie
+? What does the Lion want from Oz? | give me courage | Courage | A golden crown | A bigger roar
+? Why does the Tin Woodman cry? | stepped upon a beetle | He stepped on a beetle | He lost his oil-can | The Lion scared him
+
+== oz-07 | 43936 | The Journey to the Great Oz | L. Frank Baum | 1900 | i084_edit
+set The Wonderful Wizard of Oz
+chapter 7
+auto 316-357
+max 70
+place i084_edit@316 i086_edit@316 i087_edit@319 i089-i090_combo@328 i093_edit@346 i095_edit@351 i096_edit@356
+skip 346
+sub 317: kill a deer => catch a deer
+sub 318: if you killed a poor deer => if you hurt a poor deer
+sub 328: Dorothy would be killed, or => Dorothy would be badly hurt, or
+sub 336: that they could tear me in two as easily as I could kill Toto => that even a lion would rather run away from them
+sub 349: tear us to pieces with => catch us with
+sub 350: carrying the ugly, snarling brutes with it, and both were dashed to pieces on the sharp rocks at the bottom. => carrying the snarling brutes with it, and down they tumbled, so far that they could never climb out again.
+? How do the friends get across the first wide ditch? | climbed on the Lion's back | The Lion jumps across with them on his back | They swim | They build a stone wall
+? What do Kalidahs look like? | bodies like bears and heads like tigers | Bears with heads like tigers | Birds with long red tails | Little gray mice
+? What does the Tin Woodman start to build at the river? | to make a raft | A raft | A castle | A swing
+
+== oz-08 | 43936 | The Deadly Poppy Field | L. Frank Baum | 1900 | i098_edit
+set The Wonderful Wizard of Oz
+chapter 8
+auto 358-416
+max 70
+place i098_edit@358 i100_edit@358 i101_edit@363 i102_edit@370 i103_edit@373 i107_edit@393 i109-edit@399 i111_edit@410
+skip 398
+sub 408: we leave her here she will die => we leave her here she will never wake up
+sub 408: is killing us all => is too strong for us all
+? What happens to the Scarecrow in the river? | clinging to the pole | He gets stuck on his pole | He catches a big fish | He finds a gold ring
+? Who rescues the Scarecrow from the river? | the Stork | A kind Stork | A turtle | The Wizard
+? What do the poppies do to Dorothy, Toto and the Lion? | falls asleep | They make them fall asleep | They make them sneeze | They turn them red
+
+== oz-09 | 43936 | The Queen of the Field Mice | L. Frank Baum | 1900 | i112_edit
+set The Wonderful Wizard of Oz
+chapter 9
+auto 417-460
+max 70
+place i112_edit@417 i114_edit@417 i116_edit@426 i118_edit@431 i121-i122_combo@453
+skip 427
+rep 417: "We cannot be far from the road of yellow brick, now," remarked the Scarecrow, as he stood beside the girl, "for we have come nearly as far as the river carried us away."
+sub 418: to try to kill such => to chase such
+rep 419: So the Woodman raised his axe, and as the wildcat ran by he brought the flat of it down upon the ground with such a tremendous bang that the beast leaped straight up into the air, turned tail, and ran away over the hills as fast as its legs would carry it.
+sub 428: you would be killed! => you would be caught!
+sub 429: "killed the Wildcat and saved => "chased away the Wildcat and saved
+? Who was the wildcat chasing? | the Queen of all the field-mice | The Queen of the field mice | Toto | A yellow bird
+? How do the mice help the Lion? | pull it quite easily | They pull him out of the poppies on a truck | They bring him a pillow | They tickle his feet
+? What does the Queen say to do if they need the mice again? | come out into the field and call | Come to the field and call | Write her a letter | Ring a bell
+
+== oz-10 | 43936 | The Guardian of the Gates | L. Frank Baum | 1900 | i124_edit
+set The Wonderful Wizard of Oz
+chapter 10
+auto 461-519
+max 70
+place i124_edit@461 i126_edit@461 i127-i128_combo@465 i130_edit@483 i132_edit@500 i135_edit@502 i136_edit@513
+skip 499
+sub 464: came near to killing me => came near to being too much for me
+? What color is everything near the Emerald City? | green | Green | Purple | Orange
+? How does Oz look, according to the man at the farm? | take on any form he wishes | He can look like anything he wants | He is always a cat | He looks just like Uncle Henry
+? What must everyone wear in the Emerald City? | wear spectacles night and day | Green spectacles | Silver gloves | Tall red hats
+
+== oz-11 | 43936 | The Wonderful City of Oz | L. Frank Baum | 1900 | i138_edit
+set The Wonderful Wizard of Oz
+chapter 11
+auto 520-629
+max 70
+place i138_edit@520 i140_edit@520 i142_edit@524 i143_edit@533 i144_edit@538 i152_edit@546 i148_edit@572 i150_edit@577 i154_edit@591 i155_edit@604
+skip 594 629
+? What did Dorothy see on the big throne? | an enormous Head | An enormous Head | A little gray mouse | A sleeping bear
+? What did the Scarecrow see when it was his turn? | most lovely lady | A lovely Lady | A talking tree | A snowman
+? What does Oz want them to do before he will help? | Kill the wicked Witch of the West | Get rid of the Wicked Witch of the West | Clean his palace | Bake him a cake
+
+== oz-12 | 43936 | The Search for the Wicked Witch | L. Frank Baum | 1900 | i160_edit
+set The Wonderful Wizard of Oz
+chapter 12
+auto 630-715
+max 70
+place i160_edit@630 i158_edit@630 i162_edit@630 i163_edit@640 i167_edit@657 i168_edit@660 i169_edit@666 i170_edit@666 i174_edit@673 i172_edit@678 i174_edit@687 i178_edit@698 i180_edit@707
+skip 682
+sub 642: and tear them to pieces => and drive them out of my country
+sub 644: so you may tear them into small pieces => so you may chase them as far as you please
+rep 648: He seized his axe, which he had made very bright and shiny, and as the leader of the wolves came on the Tin Woodman swung it round and round his head until it whistled in the wind and flashed in the moonlight. The leader stopped short, tucked his tail between his legs, and ran. As soon as he was gone another wolf came up, and he also took one look at the Tin Woodman and ran away howling. There were forty wolves, and forty times a wolf was sent running; so that at last they were all hiding far away in the forest.
+sub 651: when she saw the great pile of shaggy wolves => when she saw the footprints of the shaggy wolves
+sub 652: She saw all her wolves lying dead => She saw all her wolves hiding in the forest
+sub 654: peck out their eyes and tear them to pieces => pull their hair and peck at them until they run away
+sub 658: I will peck his eyes out. => I will pull out all his straw.
+rep 659: The King Crow flew at the Scarecrow, who waved his arms and shouted "Boo!" so loudly that the King Crow lost three feathers and flew away. And then another crow flew at him, and the Scarecrow shouted "Boo!" at it also. There were forty crows, and forty times the Scarecrow shouted, until at last there was not one crow left in the sky. Then he called to his companions to rise, and again they went upon their journey.
+sub 660: saw all her crows lying in a heap => saw that all her crows had flown away
+sub 661: and sting them to death!" => and sting them all!"
+rep 663: The bees came and found no one but the Woodman to sting, so they flew at him and broke off all their stings against the tin, without hurting the Woodman at all. And as bees cannot fight when their stings are broken that was the end of the battle, and the black bees flew slowly home again, buzzing sadly.
+sub 665: saw her black bees in little heaps like fine coal => saw her black bees come buzzing sadly home
+sub 667: beat them well with a strap, and sent => scolded them well, and sent
+sub 698: threatened to beat her with => shook at her
+sub 698: struck Toto a blow with => gave Toto a poke with
+sub 700: were lying in heaps and drying up => had all been chased away
+? How does the Scarecrow beat the crows? | shouted "Boo!" so loudly | He scares them away | He gives them corn | He hides under a rock
+? What does the Witch want to take from Dorothy? | longing to have for her own the Silver Shoes | Her Silver Shoes | Her basket | Her blue dress
+? What makes the Wicked Witch melt away? | picked up the bucket of water | A bucket of water | A hot fire | A loud song
+
+== oz-13 | 43936 | The Rescue | L. Frank Baum | 1900 | i182_edit
+set The Wonderful Wizard of Oz
+chapter 13
+auto 716-747
+max 70
+place i182_edit@716 i184_edit@716 i186_edit@726 i190_edit@735
+skip 726
+? Who helps Dorothy look for her friends? | asked them if they would help to rescue | The Winkies | The Kalidahs | The crows
+? Who mends the Tin Woodman? | tinsmiths looked the Woodman over | The Winkie tinsmiths | A doctor | The Stork
+? What do they do to make the Scarecrow as good as ever? | stuffed with nice, clean straw | Stuff his clothes with clean straw | Give him a bath | Paint him yellow
+
+== oz-14 | 43936 | The Winged Monkeys | L. Frank Baum | 1900 | i192_edit
+set The Wonderful Wizard of Oz
+chapter 14
+auto 748-791
+max 70
+place i192_edit@748 i194_edit@748 i195-196_combo@749 i198_edit@771 i202_edit@782 i204_edit@787
+skip 771
+? Why did the friends get lost? | no road | There was no road to follow | It was snowing | The Lion ate the map
+? What calls the Winged Monkeys? | charm of the Cap | The magic of the Golden Cap | A silver bell | A drum
+? How do they get back to the Emerald City? | rode through the air | The Winged Monkeys carry them through the air | They ride on a train | They sail on a ship
+
+== oz-15 | 43936 | The Discovery of Oz, the Terrible | L. Frank Baum | 1900 | i206_edit
+set The Wonderful Wizard of Oz
+chapter 15
+auto 792-886
+max 70
+place i206_edit@792 i208_edit@792 i210_edit@806 i212_edit@825 i214_edit@839 i218_edit@860 i220_edit@870 i221_edit@880 i222_edit@883
+skip 843
+? Who tips over the screen? | tipped over the screen | Toto | The Lion | The green girl
+? Who was hiding behind the screen? | little, old man, with a bald | A little old man | A dragon | The Witch of the North
+? How did Oz first come to this land? | balloon | In a balloon | On a horse | In a rowboat
+
+== oz-16 | 43936 | The Magic Art of the Great Humbug | L. Frank Baum | 1900 | i224_edit
+set The Wonderful Wizard of Oz
+chapter 16
+auto 887-929
+max 70
+place i224_edit@887 i226_edit@887 i228_edit@901 i230_edit@905 i231_edit@920
+skip 901
+? What does Oz put in the Scarecrow's head for brains? | great many pins and needles | Bran, pins and needles | Marbles | Popcorn
+? What is the Tin Woodman's new heart made of? | made entirely of silk and stuffed with sawdust | Silk, stuffed with sawdust | Gold | Chocolate
+? How does Oz give the Lion courage? | Drink | He has him drink from a green dish | He gives him a sword | He sings him a song
+
+== oz-17 | 43936 | How the Balloon Was Launched | L. Frank Baum | 1900 | i234_edit
+set The Wonderful Wizard of Oz
+chapter 17
+auto 930-962
+max 70
+place i234_edit@930 i236_edit@930 i238_edit@943 i240_edit@949 i236_edit@955
+? What do Dorothy and Oz make the balloon out of? | strips of silk | Strips of green silk | Paper bags | Leaves
+? Why does Dorothy miss the balloon? | run into the crowd to bark at a kitten | She was looking for Toto | She fell asleep | She was eating lunch
+? What happens to the balloon? | crack! went the ropes | The ropes break and it flies off with Oz | It turns into a bird | It gets stuck in a tree
+
+== oz-18 | 43936 | Away to the South | L. Frank Baum | 1900 | i242_edit
+set The Wonderful Wizard of Oz
+chapter 18
+auto 963-1011
+max 70
+place i242_edit@963 i244_edit@963 i246_edit@968 i251_edit@978 i249_edit@989
+skip 972
+? Who rules the Emerald City now that Oz is gone? | ruler of the Emerald City | The Scarecrow | Toto | The soldier
+? Why can't the Winged Monkeys take Dorothy to Kansas? | cannot leave it | They cannot leave their own country | They are too tired | They do not like her
+? Who might know how to get Dorothy home? | Glinda | Glinda, the Witch of the South | Boq the Munchkin | The King Crow
+
+== oz-19 | 43936 | Attacked by the Fighting Trees | L. Frank Baum | 1900 | i252_edit
+set The Wonderful Wizard of Oz
+chapter 19
+auto 1012-1040
+max 70
+place i252_edit@1012 i254_edit@1012 i256_edit@1028 i259_edit@1034
+skip 1020
+? What do the trees do to the Scarecrow? | flung headlong | They pick him up and throw him | They give him apples | They tell him a story
+? How does the Tin Woodman get past the trees? | cut it in two | He chops the branch that grabs at him | He tickles them | He digs a tunnel
+? What do they find on the other side of the forest? | high wall | A high wall made of white china | A river of milk | A train station
+
+== oz-20 | 43936 | The Dainty China Country | L. Frank Baum | 1900 | i262_edit
+set The Wonderful Wizard of Oz
+chapter 20
+auto 1041-1094
+max 70
+place i262_edit@1041 i264_edit@1041 i266_edit@1053 i270_edit@1076 i272_edit@1091
+skip 1052
+verse 1078-1083
+? What are the little people in this country made of? | made of china | China | Snow | Candy
+? Why won't the china princess go home with Dorothy? | our joints at once stiffen | She would get stiff and couldn't move | She is afraid of dogs | She has to go to school
+? What does the Lion break by accident? | china church | A china church | A china cow | A window
+
+== oz-21 | 43936 | The Lion Becomes the King of Beasts | L. Frank Baum | 1900 | i274_edit
+set The Wonderful Wizard of Oz
+chapter 21
+auto 1095-1118
+max 70
+place i274_edit@1095 i276_edit@1095 i278_edit@1102
+sub 1106: and drags it to his mouth, where he eats it as a spider does a fly => and drags it off to his web as a spider does a fly
+sub 1106: while this fierce creature is alive => while this fierce creature is here
+sub 1109: but the monster has eaten them all => but the monster has frightened them all away
+sub 1110: If I put an end to your enemy => If I rid you of your enemy
+rep 1116: The great spider was lying asleep when the Lion found him, and it looked so ugly that its foe turned up his nose in disgust. Its legs were quite as long as the tiger had said, and its body covered with coarse black hair. It had a great mouth, with a row of sharp teeth a foot long; but its ears were large and thin, like a bat's. This gave the Lion a hint of the best way to attack the creature, and as he knew it was easier to fight it asleep than awake, he crept up close beside it. Then, right into its ear, he gave the very loudest roar of his whole life. The spider sprang up in such a fright that it tripped over all eight of its legs. Then it scrambled away through the trees, and over the hills, and the Lion watched it until it was only a black speck, when he knew it would never come back.
+? What is scaring all the animals in the forest? | like a great spider | A giant spider | A loud thunderstorm | A Kalidah
+? How does the Lion get rid of the spider? | loudest roar of his whole life | He roars into its ear | He gives it a cake | He ties up its legs
+? What do the animals make the Lion? | bowed down to the Lion as their King | Their King | Their cook | Their teacher
+
+== oz-22 | 43936 | The Country of the Quadlings | L. Frank Baum | 1900 | i282_edit
+set The Wonderful Wizard of Oz
+chapter 22
+auto 1119-1152
+max 70
+place i282_edit@1119 i286_edit@1119 i284_edit@1128 i290_edit@1150
+skip 1119
+? What is strange about the Hammer-Heads? | he had no arms at all | They have no arms, and their heads shoot out | They have three legs | They are made of tin
+? How do the friends finally get over the hill? | Hammer-Heads yelled with vexation | The Winged Monkeys carry them | They dig under it | They roll a big ball
+? What is the Quadlings' favorite color? | painted bright red | Red | Yellow | Blue
+
+== oz-23 | 43936 | The Good Witch Grants Dorothy's Wish | L. Frank Baum | 1900 | i292_edit
+set The Wonderful Wizard of Oz
+chapter 23
+auto 1153-1198
+max 70
+place i292_edit@1153 i296_edit@1153 i294_edit@1159 i299_edit@1179 i301_edit@1191
+skip 1153
+? What does Glinda ask Dorothy to give her? | give me the Golden Cap | The Golden Cap | The Silver Shoes | Her basket
+? What will the Silver Shoes do? | carry you to any place in the world | Carry her anywhere in three steps | Make her very tall | Turn her into a bird
+? What does Dorothy do to make the shoes work? | clapped the heels of her shoes together three times | She claps her heels together three times | She spins around once | She throws them in a well
+
+== oz-24 | 43936 | Home Again | L. Frank Baum | 1900 | i304_edit
+set The Wonderful Wizard of Oz
+chapter 24
+auto 1199-1201
+max 70
+place i304_edit@1199
+? What was Aunt Em doing when she saw Dorothy? | water the cabbages | Going to water the cabbages | Milking a cow | Baking bread
+? Where did Dorothy tell Aunt Em she had been? | From the Land of Oz | In the Land of Oz | At school | On the moon
+? How does Dorothy feel at the end of the story? | so glad to be at home again | Glad to be home | Angry | Hungry

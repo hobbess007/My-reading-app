@@ -1,0 +1,26 @@
+id: oz-24
+src: 43936
+title: Home Again
+by: L. Frank Baum
+year: 1900
+cover: i304_edit.jpg
+laid: yes
+set: The Wonderful Wizard of Oz
+chapter: 24
+@i304_edit.jpg
+Aunt Em had just come out of the house to water the cabbages when she looked up and saw Dorothy running toward her.
+"My darling child!" she cried, folding the little girl in her arms and covering her face with kisses; "where in the world did you come from?"
+@i304_edit.jpg
+"From the Land of Oz," said Dorothy, gravely. "And here is Toto, too. And oh, Aunt Em! I'm so glad to be at home again!"
+? What was Aunt Em doing when she saw Dorothy? | i304_edit.jpg:1 | 2
+Going to water the cabbages
+Milking a cow
+Baking bread
+? Where did Dorothy tell Aunt Em she had been? | i304_edit.jpg:2 | 1
+In the Land of Oz
+At school
+On the moon
+? How does Dorothy feel at the end of the story? | i304_edit.jpg:2 | 2
+Glad to be home
+Angry
+Hungry

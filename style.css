@@ -17,6 +17,7 @@ svg{width:1.5em;height:1.5em;fill:none;stroke:currentColor;stroke-width:2.6;stro
 #shelf{overflow-y:auto}
 #shelf header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px clamp(18px,4vw,48px) 6px;color:#fff}
 h1{font-size:clamp(30px,5vw,48px)}
+#shelf h1{flex:1}
 #total{margin:0;display:flex;align-items:center;gap:8px;font-weight:700;font-size:24px;white-space:nowrap}
 #shelf header div{display:flex;align-items:center;gap:18px}#slash{display:none}.off #slash{display:block}.off{opacity:.65}
 .star{width:1.1em;height:1.1em;fill:#0003;stroke:none}.star.on{fill:var(--sun)}
@@ -30,6 +31,7 @@ h1{font-size:clamp(30px,5vw,48px)}
 .plank{align-self:stretch;margin:0 -14px;height:18px;background:linear-gradient(#d08a4a,var(--wood) 45%,#8a5226)}
 .book:last-child .plank{margin-right:-100vw}
 .book strong{font-size:18px;line-height:1.25;margin-top:10px;min-height:2.500em}
+.book em{font-size:15px;line-height:1.2;opacity:.8}
 .book small{display:flex;align-items:center;gap:3px;font-size:16px;margin-top:2px;min-height:28px}
 .mark{position:absolute;right:12%;top:auto;bottom:0;background:var(--berry);color:#fff;font-size:15px;font-weight:700;padding:3px 9px 3px 12px;border-radius:6px 0 0 6px;bottom:16px;right:0}
 

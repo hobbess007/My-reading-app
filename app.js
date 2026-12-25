@@ -11,7 +11,7 @@ const Store = {
 const STAR = on => `<svg class="star ${on ? 'on' : ''}" viewBox="0 0 24 24"><path d="m12 1.800 3.100 6.600 7.200.9-5.300 5 1.400 7.200-6.400-3.600-6.400 3.600L7 14.300l-5.300-5 7.200-.9z"/></svg>`;
 const SIZES = [26, 32, 38];
 const LENGTHS = [['Quick stories', 900], ['Medium stories', 1500], ['Long stories', Infinity]];
-let scrolled = 0;
+let scrolled = {}, inside = '';   // inside = the chapter book whose chapters are on the shelf, or '' for every book
 let marks = Store.get('marks', {}), stars = Store.get('stars', {}), size = Store.get('size', 1);
 let list = [], book = null, page = 0, q = 0, got = 0, looking = false;
 
@@ -46,35 +46,57 @@ document.addEventListener('click', () => { if (song.paused) music(); });   // br
 document.addEventListener('visibilitychange', music);
 
 // ---- shelf ----
+const chapters = set => list.filter(b => b.set === set).sort((a, b) => a.n - b.n);
+const named = b => b.n ? `${b.n}. ${b.title}` : b.title;
+function card(b, showSet){
+  const m = marks[b.id], s = stars[b.id];
+  return `<button class="book" data-id="${esc(b.id)}"><span class="cover"><img src="books/${b.id}/cover.jpg" alt="" loading="lazy">${m ? `<span class="mark">page ${m + 1}</span>` : ''}</span>
+    <span class="plank"></span><strong>${esc(named(b))}</strong>${showSet && b.set ? `<em>${esc(b.set)}</em>` : ''}<small>${[1, 2, 3].map(i => STAR(s >= i)).join('')}&nbsp; ${b.pages} pages</small></button>`;
+}
+// A chapter book is one card; opening it shows its chapters.
+function setCard(set){
+  const all = chapters(set), read = all.filter(b => b.id in stars).length;
+  return `<button class="book" data-set="${esc(set)}"><span class="cover"><img src="books/${all[0].id}/cover.jpg" alt="" loading="lazy">${read ? `<span class="mark">${read} read</span>` : ''}</span>
+    <span class="plank"></span><strong>${esc(set)}</strong><small>${all.length} chapters</small></button>`;
+}
 function shelf(){
   hush(); book = null; looking = false; $('back')?.remove(); show('shelf');
   const sum = Object.values(stars).reduce((a, b) => a + b, 0);
   $('total').innerHTML = STAR(true) + sum;
-  const card = b => {
-    const m = marks[b.id], s = stars[b.id];
-    return `<button class="book" data-id="${esc(b.id)}"><span class="cover"><img src="books/${b.id}/cover.jpg" alt="" loading="lazy">${m ? `<span class="mark">page ${m + 1}</span>` : ''}</span>
-      <span class="plank"></span><strong>${esc(b.title)}</strong><small>${[1, 2, 3].map(i => STAR(s >= i)).join('')}&nbsp; ${b.pages} pages</small></button>`;
-  };
-  // Started books first, then every book by how much there is to read.
-  const rows = [['Keep reading', list.filter(b => marks[b.id])]];
-  LENGTHS.forEach(([name, max], i) => rows.push([name, list.filter(b => b.words < max && b.words >= (LENGTHS[i - 1]?.[1] || 0))]));
-  $('books').innerHTML = rows.filter(r => r[1].length).map(([name, l]) => `<h2>${name}</h2><div class="row">${l.map(card).join('')}</div>`).join('');
-  $('shelf').scrollTop = scrolled; showSaved();
+  $('title').textContent = inside || 'My Story Shelf'; $('up').hidden = !inside;
+  let rows;
+  if (inside) rows = [['Chapters', chapters(inside).map(b => card(b))]];
+  else {
+    // Started books first, then chapter books, then every short book by how much there is to read.
+    const short = list.filter(b => !b.set), sets = [...new Set(list.map(b => b.set).filter(Boolean))];
+    rows = [['Keep reading', list.filter(b => marks[b.id]).map(b => card(b, true))], ['Chapter books', sets.map(setCard)]];
+    LENGTHS.forEach(([name, max], i) => rows.push([name, short.filter(b => b.words < max && b.words >= (LENGTHS[i - 1]?.[1] || 0)).map(b => card(b))]));
+  }
+  $('books').innerHTML = rows.filter(r => r[1].length).map(([name, l]) => `<h2>${name}</h2><div class="row">${l.join('')}</div>`).join('');
+  $('shelf').scrollTop = scrolled[inside] || 0; showSaved();
 }
+function goTo(set){ scrolled[inside] = $('shelf').scrollTop; inside = set; shelf(); }
+$('up').onclick = () => goTo('');
 $('books').onclick = async e => {
   const b = e.target.closest('.book'); if (!b) return;
-  scrolled = $('shelf').scrollTop;
-  const id = b.dataset.id;
+  if (b.dataset.set) return goTo(b.dataset.set);
+  scrolled[inside] = $('shelf').scrollTop;
+  b.classList.add('opening');
+  await openBook(b.dataset.id, 'shelf');
+  b.classList.remove('opening');
+};
+// Open a book at its bookmark, unless the reader has left the screen it was asked for on.
+async function openBook(id, from){
   // A book that isn't on the tablet yet needs the internet, which Samsung Kids can leave hanging: don't wait for ever.
   const late = saved && !saved.has(id) ? new Promise((_, no) => setTimeout(no, 8000)) : new Promise(() => {});
-  b.classList.add('opening');
-  try { book = await Promise.race([load(id), late]); }
+  let b;
+  try { b = await Promise.race([load(id), late]); }
   catch { return tell('This book isn’t on the tablet yet. Pick another one!'); }
-  finally { b.classList.remove('opening'); }
-  if ($('shelf').hidden) return;
+  if ($(from).hidden) return;
+  book = b; inside = book.set || '';
   page = Math.min(marks[book.id] || 0, book.pages.length - 1);
-  $('rtitle').textContent = book.title; show('reader'); draw();
-};
+  $('rtitle').textContent = named(book); show('reader'); draw();
+}
 
 // ---- reader ----
 function draw(){
@@ -160,9 +182,10 @@ function done(){
   const best = Math.max(stars[book.id] || 0, got); stars[book.id] = best; Store.set('stars', stars);
   delete marks[book.id]; Store.set('marks', marks);
   $('qcount').textContent = 'The end'; $('qlisten').hidden = true;
-  $('qbody').innerHTML = `<h3>${got === 3 ? 'You remembered everything!' : got ? 'Good reading!' : 'You finished the book!'}</h3><div class="stars">${[1, 2, 3].map(i => STAR(got >= i)).join('')}</div><div id="say"><button class="big">Pick another book</button><button class="big alt">Read it again</button></div>`;
+  const next = book.set && chapters(book.set).find(b => b.n === book.n + 1), thing = book.set ? 'chapter' : 'book';
+  $('qbody').innerHTML = `<h3>${book.set && !next ? 'You finished the whole book!' : got === 3 ? 'You remembered everything!' : got ? 'Good reading!' : `You finished the ${thing}!`}</h3><div class="stars">${[1, 2, 3].map(i => STAR(got >= i)).join('')}</div><div id="say"><button class="big">${next ? 'Next chapter' : 'Pick another book'}</button><button class="big alt">Read it again</button></div>`;
   const [a, b] = $('say').querySelectorAll('button');
-  a.onclick = shelf; b.onclick = () => { page = 0; show('reader'); draw(); };
+  a.onclick = () => { if (next) return openBook(next.id, 'quiz'); inside = ''; shelf(); }; b.onclick = () => { page = 0; show('reader'); draw(); };
 }
 
 // ---- books kept on this tablet ----
@@ -176,9 +199,9 @@ function tell(words){
 }
 function showSaved(){
   if (!saved) return;
-  for (const b of $('books').querySelectorAll('.book')) b.classList.toggle('wait', !saved.has(b.dataset.id));
+  for (const b of $('books').querySelectorAll('[data-id]')) b.classList.toggle('wait', !saved.has(b.dataset.id));
   $('saving').hidden = !left;
-  $('saving').textContent = `${list.length - left} of ${list.length} books are saved on this tablet. ` +
+  $('saving').textContent = `${list.length - left} of ${list.length} stories are saved on this tablet. ` +
     (stuck ? 'For the rest, open this app outside Samsung Kids, on Wi-Fi.' : 'Saving the rest now. Keep this app open.');
 }
 // Download one file completely, or give up after 30 seconds. "missing" means the site answered but had no such file.
@@ -228,7 +251,7 @@ async function saveBook(c, b){
   await c.put(dir + 'book.json', res); await c.put(dir + 'saved', new Response(b.v));
 }
 
-fetch('books/list.json').then(r => r.json()).then(l => { list = l; shelf(); if (live) saveBooks(); });
+fetch('books/list.json').then(r => r.json()).then(l => { list = l.sort((a, b) => (a.n || 0) - (b.n || 0)); shelf(); if (live) saveBooks(); });
 try { navigator.storage?.persist?.(); } catch {}
 if (live) navigator.serviceWorker.register('sw.js').catch(() => {});
 

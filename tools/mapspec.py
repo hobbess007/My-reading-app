@@ -35,7 +35,7 @@ for f in sorted(glob.glob(R+'maps/*.txt')):
         if m:
             P[int(m[1])]=re.sub(r'\s+',' ',m[2].replace('“','"').replace('”','"').replace('’',"'").replace('‘',"'")).replace('——','—').replace('. . .','...').strip(); seq.append(('p',int(m[1])))
     names={n.rsplit('.',1)[0]:n for t,n in seq if t=='i'}
-    mx=60;auto=body=None;verse=[];cuts={};skip=set();adds={};edited=False;quiz=[]
+    mx=60;auto=body=None;verse=[];cuts={};skip=set();adds={};edited=False;quiz=[];head=[]
     for l in L[1:]:
         k,_,r=l.partition(' ')
         if k=='?': quiz.append([x.strip() for x in r.split('|')])
@@ -47,6 +47,14 @@ for f in sorted(glob.glob(R+'maps/*.txt')):
             for n in P: P[n]=re.sub(r'^[A-Z]{2,}\b',lambda m:m[0].capitalize(),P[n])
         elif k=='number':
             for n in P: P[n]=re.sub(r'^\d\. ','',P[n])
+        elif k=='rep': n,_,t=r.partition(': '); assert int(n) in P,l; P[int(n)]=t
+        elif k=='dropimg': seq=[x for x in seq if not(x[0]=='i' and x[1].split('.')[0] in r.split())]
+        elif k=='place':   # name@paragraph ...: say where each picture belongs instead of using the printed book's order
+            at={}
+            for x in r.split(): n,_,q=x.partition('@'); at.setdefault(int(q),[]).append(names[n])
+            assert set(at)<=set(P),l
+            seq=[y for t,n in seq if t=='p' for y in [('i',i) for i in at.get(n,[])]+[(t,n)]]
+        elif k in('set','chapter'): head.append(f'{k}: {r}')
         elif k=='add': n,_,t=r.partition(': '); adds[int(n)]=t
         elif k=='glue':
             for n in reversed(rng(r)): P[n-1]+=' '+P.pop(n)
@@ -99,7 +107,7 @@ for f in sorted(glob.glob(R+'maps/*.txt')):
     for a,h in units:
         pk=pack(h,mx); 
         for i,p in enumerate(pk): pages.append((a[i*len(a)//len(pk)] if len(pk)>=len(a) else a[i],p))
-    o=[f'id: {id}',f'src: {src}',f'title: {title}',f'by: {by}',f'year: {year}',f'cover: {names[cover]}','laid: yes']+(['edited: yes'] if edited else [])
+    o=[f'id: {id}',f'src: {src}',f'title: {title}',f'by: {by}',f'year: {year}',f'cover: {names[cover]}','laid: yes']+head+(['edited: yes'] if edited else [])
     for a,p in pages: o+=['@'+a]+p
     if len(quiz)!=3: print('QUIZ',id,len(quiz))
     for q,ph,*an in quiz:

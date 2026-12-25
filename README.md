@@ -1,6 +1,6 @@
 # My Story Shelf
 
-A reading app for kids: classic public domain picture books, a "Read to me" button on every page, and three questions at the end of each story.
+A reading app for kids: classic public domain picture books, a "Read to me" button on every page, and three questions at the end of each story. Long books are split into chapters, each saved and read like a short book.
 
 - Plain HTML, CSS and JavaScript. `books/list.json` is the shelf, and each book is a folder in `books/`.
 - `tools/maps/*.txt` says which paragraphs and picture go on each page, plus the questions and any reworded lines. `tools/mapspec.py` turns that into `tools/spec/*.txt`, and `tools/build.py` turns those into the book folders (pictures, voice clips, sentence timings).
@@ -45,7 +45,8 @@ Books, all public domain in the United States, from Project Gutenberg:
 - The Velveteen Rabbit, Margery Williams, pictures by William Nicholson (1922)
 - The Dinky Ducklings, Lang Campbell (1928)
 - The Tale of Mr. Tod, Beatrix Potter (1912)
+- The Wonderful Wizard of Oz, L. Frank Baum, pictures by W. W. Denslow (1900), in 24 chapters: `books/oz-01` to `books/oz-24`
 
-A few lines are reworded to be gentler or to drop words that are offensive today. In Fierce Bad Rabbit the gun is now a net, in the words and in five pictures (`tools/net.py`).
+A few lines are reworded to be gentler or to drop words that are offensive today. In Fierce Bad Rabbit the gun is now a net, in the words and in five pictures (`tools/net.py`). In the Wizard of Oz the axe, wolf, crow, bee, wildcat and spider scenes are gentler (see the `rep` and `sub` lines in `tools/maps/oz.txt`).
 
 Voice: Kokoro (Apache 2.0). Fonts: Andika and Caprasimo (SIL Open Font License).
