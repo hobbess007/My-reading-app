@@ -10,6 +10,8 @@ const Store = {
 };
 const STAR = on => `<svg class="star ${on ? 'on' : ''}" viewBox="0 0 24 24"><path d="m12 1.800 3.100 6.600 7.200.9-5.300 5 1.400 7.200-6.400-3.600-6.400 3.600L7 14.300l-5.300-5 7.200-.9z"/></svg>`;
 const SIZES = [26, 32, 38];
+const LENGTHS = [['Quick stories', 900], ['Medium stories', 1500], ['Long stories', Infinity]];
+let scrolled = 0;
 let marks = Store.get('marks', {}), stars = Store.get('stars', {}), size = Store.get('size', 1);
 let list = [], book = null, page = 0, q = 0, got = 0, looking = false;
 
@@ -48,14 +50,20 @@ function shelf(){
   hush(); book = null; looking = false; $('back')?.remove(); show('shelf');
   const sum = Object.values(stars).reduce((a, b) => a + b, 0);
   $('total').innerHTML = STAR(true) + sum;
-  $('books').innerHTML = list.map(b => {
+  const card = b => {
     const m = marks[b.id], s = stars[b.id];
-    return `<button class="book" data-id="${esc(b.id)}"><span class="cover"><img src="books/${b.id}/cover.jpg" alt="">${m ? `<span class="mark">page ${m + 1}</span>` : ''}</span>
+    return `<button class="book" data-id="${esc(b.id)}"><span class="cover"><img src="books/${b.id}/cover.jpg" alt="" loading="lazy">${m ? `<span class="mark">page ${m + 1}</span>` : ''}</span>
       <span class="plank"></span><strong>${esc(b.title)}</strong><small>${[1, 2, 3].map(i => STAR(s >= i)).join('')}&nbsp; ${b.pages} pages</small></button>`;
-  }).join('');
+  };
+  // Started books first, then every book by how much there is to read.
+  const rows = [['Keep reading', list.filter(b => marks[b.id])]];
+  LENGTHS.forEach(([name, max], i) => rows.push([name, list.filter(b => b.words < max && b.words >= (LENGTHS[i - 1]?.[1] || 0))]));
+  $('books').innerHTML = rows.filter(r => r[1].length).map(([name, l]) => `<h2>${name}</h2><div class="row">${l.map(card).join('')}</div>`).join('');
+  $('shelf').scrollTop = scrolled;
 }
 $('books').onclick = async e => {
   const b = e.target.closest('.book'); if (!b) return;
+  scrolled = $('shelf').scrollTop;
   book = await load(b.dataset.id);
   page = Math.min(marks[book.id] || 0, book.pages.length - 1);
   $('rtitle').textContent = book.title; show('reader'); draw();
@@ -152,4 +160,26 @@ function done(){
 
 fetch('books/list.json').then(r => r.json()).then(l => { list = l; shelf(); });
 try { navigator.storage?.persist?.(); } catch {}
-if ('serviceWorker' in navigator && location.hostname.endsWith('github.io')) navigator.serviceWorker.register('sw.js');
+if ('serviceWorker' in navigator && location.hostname.endsWith('github.io')) navigator.serviceWorker.register('sw.js').then(saveBooks);
+
+// Save the books on this device for reading without internet, one file at a time, starting with books already begun.
+// It carries on where it left off the next time the app opens. A book is saved again only when its version changes.
+async function saveBooks(){
+  try {
+    const c = await caches.open('my-story-shelf-books-1'), all = await (await fetch('books/list.json')).json();
+    for (const b of all.sort((x, y) => !!marks[y.id] - !!marks[x.id])){
+      const dir = `books/${b.id}/`, done = await c.match(dir + 'saved');
+      if (done && await done.text() === b.v) continue;
+      const res = await fetch(dir + 'book.json', { cache: 'reload' }), data = await res.clone().json();
+      const files = new Set(['cover.jpg', 'q1.mp3', 'q2.mp3', 'q3.mp3']);
+      for (const p of data.pages){ files.add(p.img); files.add(p.audio); }
+      const from = await c.match(dir + 'saving'), resume = from && await from.text() === b.v;
+      if (!resume){ for (const k of await c.keys()) if (k.url.includes(`/books/${b.id}/`)) await c.delete(k); await c.put(dir + 'saving', new Response(b.v)); }
+      for (const f of files) if (!await c.match(dir + f)){
+        const r = await fetch(dir + f, { cache: 'reload' }); if (!r.ok) throw r.status;
+        await c.put(dir + f, r);
+      }
+      await c.put(dir + 'book.json', res); await c.put(dir + 'saved', new Response(b.v));
+    }
+  } catch {}
+}

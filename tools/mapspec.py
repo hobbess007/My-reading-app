@@ -1,0 +1,111 @@
+# maps/*.txt + num/<src>.txt -> spec/<id>.txt : lays the original text out on pages without retyping it
+import re,sys,glob
+R='/home/user/reader/'
+def sents(t):
+    s=re.sub(r'\b(Mr|Mrs|Dr|St)\. ',r'\1.~',t)
+    return [x.replace('~',' ') for x in re.split(r'(?<=[.!?])\s+(?=["A-Z(])|(?<=[.!?]")\s+(?=["A-Z(])|(?<=[.!?]\))\s+(?=["A-Z(])',s)]
+W=lambda t:len(t.split())
+def rng(t):
+    out=[]
+    for x in re.split(r'[ ,]+',t.strip()):
+        a,_,b=x.partition('-'); out+=range(int(a),int(b or a)+1)
+    return out
+def pack(paras,mx):   # paras: list of text; verse has '/ ' line marks and stays whole
+    pages=[[]];n=0
+    total=sum(map(W,paras)); k=max(1,-(-total//mx)); goal=total/k
+    for p in paras:
+        first=True
+        for s in ([p] if ' / ' in p else sents(p)):
+            w=W(s)
+            if n and (n+w>mx*1.12 or (n+w/2>goal and len(pages)<k)): pages.append([]);n=0;first=True
+            if first: pages[-1].append(s); first=False
+            else: pages[-1][-1]+=' '+s
+            n+=w
+    if len(pages)>1 and sum(map(W,pages[-1]))<9: l=pages.pop(); pages[-1]+=l
+    return pages
+slot=0; only=sys.argv[1:]
+for f in sorted(glob.glob(R+'maps/*.txt')):
+  for b in open(f,encoding='utf-8').read().split('== ')[1:]:
+    L=[l for l in b.strip().split('\n') if l.strip()]; id,src,title,by,year,cover=[x.strip() for x in L[0].split('|')]
+    P={};imgs=[];cur=[];seq=[]
+    for l in open(f'{R}num/{src}.txt',encoding='utf-8').read().split('\n'):
+        l=l.strip()
+        if re.match(r'\[[^ ]+\]$',l): seq.append(('i',l[1:-1].split('/')[-1])); continue
+        m=re.match(r'(\d+) (.*)',l)
+        if m:
+            P[int(m[1])]=re.sub(r'\s+',' ',m[2].replace('“','"').replace('”','"').replace('’',"'").replace('‘',"'")).replace('——','—').replace('. . .','...').strip(); seq.append(('p',int(m[1])))
+    names={n.rsplit('.',1)[0]:n for t,n in seq if t=='i'}
+    mx=60;auto=body=None;verse=[];cuts={};skip=set();adds={};edited=False;quiz=[]
+    for l in L[1:]:
+        k,_,r=l.partition(' ')
+        if k=='?': quiz.append([x.strip() for x in r.split('|')])
+        elif k=='auto': auto=rng(r)
+        elif k=='max': mx=int(r)
+        elif k=='verse': verse=[x for x in r.split()]
+        elif k=='skip': skip=set(rng(r))
+        elif k=='decap':
+            for n in P: P[n]=re.sub(r'^[A-Z]{2,}\b',lambda m:m[0].capitalize(),P[n])
+        elif k=='number':
+            for n in P: P[n]=re.sub(r'^\d\. ','',P[n])
+        elif k=='add': n,_,t=r.partition(': '); adds[int(n)]=t
+        elif k=='glue':
+            for n in reversed(rng(r)): P[n-1]+=' '+P.pop(n)
+        elif k=='cut': n,_,t=r.partition(': '); n=int(n); i=P[n].index(t); cuts[f'{n}a']=P[n][:i].strip(); cuts[f'{n}b']=P[n][i:]
+        elif k=='sub':
+            n,_,t=r.partition(': '); a,b_=t.split(' => '); hit=0
+            for q in (P if n=='*' else [int(n)]):
+                if a in P[q]: P[q]=P[q].replace(a,b_,1 if n!='*' else -1); hit=1
+            if not hit: print('NO SUB',id,l)
+            if re.search('snatch|travellers|do no such|blackberry|motley|sprang out|ran from the house|running still',b_): edited=True
+        else: body=l
+    used=[]
+    def get(t):
+        out=[]
+        for x in t.split(','):
+            if x[0]=='v': r=[n for n in rng(x[1:]) if n in P]; used.extend(r); out.append(' / '.join(P[n] for n in r))
+            elif x in cuts: used.append(int(x[:-1])); out.append(cuts[x])
+            else:
+                for n in rng(x):
+                    if n in P and n not in skip: used.append(n); out.append(P[n])
+        return out
+    units=[]
+    if auto:
+        A=set(auto); V={rng(v)[0]:rng(v) for v in verse}; inV={n for v in V.values() for n in v}; pend=[];have=[];stale=False
+        for t,n in seq:
+            if t=='i':
+                if have: units.append((pend,have)); pend=[];have=[]
+                if stale: pend=[]; stale=False
+                pend.append(n)
+            elif n in A and n in P and n not in skip:
+                used.append(n)
+                if n in V: stale=False; have.append(' / '.join(P[q] for q in V[n] if q in P))
+                elif n not in inV:
+                    if n in adds: have.append(adds[n])
+                    have.append(P[n])
+            elif not have: stale=True
+        if have: units.append((pend,have))
+        last=None
+        for i,(a,h) in enumerate(units):
+            if not a: units[i]=(last,h)
+            last=units[i][0]
+        want=[n for n in auto if n in P]
+    else:
+        for u in body.split():
+            a,_,t=u.partition(':'); units.append(([names[x] for x in a.split(',')],get(t)))
+        want=[n for n in range(min(used),max(used)+1) if n in P]
+    miss=[n for n in want if n not in used and n not in skip and not re.match(r'Audio content|[IVX]+\.$|\* \*',P[n])]
+    if miss: print('MISSED',id,[(n,P[n][:50]) for n in miss])
+    pages=[]
+    for a,h in units:
+        pk=pack(h,mx); 
+        for i,p in enumerate(pk): pages.append((a[i*len(a)//len(pk)] if len(pk)>=len(a) else a[i],p))
+    o=[f'id: {id}',f'src: {src}',f'title: {title}',f'by: {by}',f'year: {year}',f'cover: {names[cover]}','laid: yes']+(['edited: yes'] if edited else [])
+    for a,p in pages: o+=['@'+a]+p
+    if len(quiz)!=3: print('QUIZ',id,len(quiz))
+    for q,ph,*an in quiz:
+        hit=[i for i,(a,p) in enumerate(pages) if ph.lower() in ' '.join(p).replace(' / ',' ').lower()]
+        if not hit: print('NO PHRASE',id,ph); continue
+        i=hit[0]; k=sum(1 for a,_ in pages[:i+1] if a==pages[i][0]); assert len(an)==3,(id,q)
+        o+=[f'? {q} | {pages[i][0]}:{k} | {slot%3}']+an; slot=slot+[1,1,2,1,2][slot%5]
+    open(f'{R}spec/{id}.txt','w',encoding='utf-8').write('\n'.join(o)+'\n')
+    ws=[sum(map(W,p)) for a,p in pages]; print(f'{id:30}{len(pages):4} pages {sum(ws):6} words, max {max(ws)}, min {min(ws)}')

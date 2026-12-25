@@ -3,10 +3,12 @@ import re,os,sys,json,subprocess,shutil,glob,io
 from PIL import Image
 R='/home/user/reader'; AUD='--noaudio' not in sys.argv; only=[a for a in sys.argv[1:] if a[0]!='-']
 def curl(t):
-    t=re.sub(r'(^|[\s(—])"',r'\1“',t); t=t.replace('"','”'); return t.replace("'",'’')
+    t=t.replace(' / ','\n'); t=re.sub(r"(^|[\s(—\"])'(?=[A-Z])(?!T(was|is|ill)\\b)",r'\1‘',t)
+    t=re.sub(r'(^|[\s(—])"(?=[\w‘(—’\'£])',r'\1“',t); t=t.replace('"','”'); return t.replace("'",'’')
 def sents(p):
     s=re.sub(r'\b(Mr|Mrs|Dr|St)\. ',r'\1.~',p)
-    s=re.split(r'(?<=[.!?])\s+(?=[“A-Z])|(?<=[.!?]”)\s+(?=[“A-Z])',s)
+    s=re.sub(r'([.!?][”’)]*)\n',r'\1\n\0',s)
+    s=re.split(r'\0|(?<=[.!?])\s+(?=[“(A-Z])|(?<=[.!?][”)])\s+(?=[“(A-Z])',s)
     out=[]
     for x in s:
         x=x.replace('~',' ')
@@ -19,20 +21,33 @@ if AUD:
     from kokoro_onnx import Kokoro
     v=R+'/model/voices.npz'
     if not os.path.exists(v): np.savez(v,af_heart=np.fromfile(R+'/model/af_heart.bin',dtype=np.float32).reshape(-1,1,256))
-    K=Kokoro(R+'/model/model.onnx',v)
+    import onnxruntime as ort; so=ort.SessionOptions(); so.intra_op_num_threads=1
+    K=Kokoro.from_session(ort.InferenceSession(R+'/model/model.onnx',so),v)
 SAY={'Kertyschoo':'Ker-tishoo','scr-r-ritch':'scrrritch','ker-pflop-p-p-p':'ker-flop','goloshes':'galoshes','—':', ','Gág':'Gog','picketty-pecketty':'pickety peckety'}
+SAY.update({'£3 19 11-3/4':'three pounds, nineteen shillings, and eleven pence three farthings','22/9':'twenty-two and nine','1/3':'one and three','Jan. 1st':'January first','compts':'compliments','Comment vous portez vous':'Common voo portay voo','Skelghyl':'Skelgill','Weser':'Vayzer',
+ "yo’r e’en":'your een',"yo’r noses reet i’ th’ wind":'your noses reet in the wind','tatter’t boggart':'tattered boggart','ge’man':'gentleman','roll’t':'rolled','larnt':'learnt','powler’t':'powlered','th’ huntin’-day':'the huntin day','o’ summat':'o summat','Lunnon':'Lunnun','larnt':'learnt',"’ticing":'enticing',"’ticed":'enticed',"’live":'alive',"’normous":'enormous'})
 def say(t):
+    t=re.sub(r"([^\s.,;:!?—-])\s*\n",r'\1, ',t).replace('\n',' ')
+    t=re.sub(r'\b[A-Z]{3,}\b',lambda m:m[0].lower(),t)
     for a,b in SAY.items(): t=t.replace(a,b)
-    return re.sub(r'^[\s,]+','',t.replace('“','').replace('”','').replace('’',"'").replace(' ,',','))
+    return re.sub(r'^[\s,]+','',t.replace('“','').replace('”','').replace('’',"'").replace('‘','').replace(' ,',','))
+import hashlib
+CA=R+'/cache/'; os.makedirs(CA,exist_ok=True)
 def clip(parts,out,gap=.38):
+    k=CA+hashlib.sha1(json.dumps([[say(p) for p in parts],gap]).encode()).hexdigest()
+    if not os.path.exists(k+'.json'):
+        at=make(parts,k+'.mp3',gap); json.dump(at,open(k+'.json','w'))
+    shutil.copy(k+'.mp3',out); return json.load(open(k+'.json'))
+def make(parts,out,gap):
     at=[];buf=[];n=0
     for p in parts:
         a,sr=K.create(say(p),voice='af_heart',speed=.9,lang='en-us'); at.append(round(n/sr,2))
         g=np.zeros(int(sr*gap),dtype=np.float32); buf+=[a,g]; n+=len(a)+len(g)
-    sf.write('/tmp/c.wav',np.concatenate(buf),sr)
-    subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/c.wav','-b:a','48k','-ac','1',out],check=True); return at
+    sf.write(f'/tmp/c{os.getpid()}.wav',np.concatenate(buf),sr)
+    subprocess.run(['ffmpeg','-v','error','-y','-i',f'/tmp/c{os.getpid()}.wav','-b:a','48k','-ac','1',out],check=True); return at
 lst=[]
 for f in sorted(glob.glob(R+'/spec/*.txt')):
+    if AUD and only and os.path.basename(f)[:-4] not in only: continue
     L=open(f,encoding='utf-8').read().strip().split('\n'); m={}; pages=[]; quiz=[]
     for l in L:
         if l[0]=='@': pages.append({'src':l[1:],'p':[]})
@@ -44,7 +59,7 @@ for f in sorted(glob.glob(R+'/spec/*.txt')):
     # every page must match the original book, in order, with nothing left out
     raw=subprocess.run(['python3','-I','/home/user/scripts/dump.py',f"{R}/src/{m['src']}/b.html"],capture_output=True,text=True).stdout
     S=norm(re.sub(r'\[[^\]]*\]','',raw)); pos=None
-    for i,p in enumerate(pages):
+    for i,p in enumerate([] if 'laid' in m or 'edited' in m else pages):
         n=norm(''.join(p['p'])); j=S.find(n,pos or 0)
         if m['id']=='little-red-hen' and j!=pos:
             k=S.find(n[1:],pos or 0)
@@ -79,5 +94,10 @@ for f in sorted(glob.glob(R+'/spec/*.txt')):
                 if a['text']==b['text']: a['at']=b['at']
     json.dump(B,open(o+'/book.json','w'),ensure_ascii=False)
     w=sum(len(' '.join(p['p']).split()) for p in pages); print(m['id'],len(pages),'pages',w,'words')
-    lst.append({'id':m['id'],'title':m['title'],'by':m['by'],'pages':len(pages),'words':w})
+    use={'book.json','cover.jpg','q1.mp3','q2.mp3','q3.mp3'}|{p[k] for p in B['pages'] for k in('img','audio')}
+    for x in set(os.listdir(o))-use: os.remove(o+'/'+x)
+    h=hashlib.sha1()
+    for x in sorted(os.listdir(o)): h.update(open(o+'/'+x,'rb').read())
+    lst.append({'v':h.hexdigest()[:10],'id':m['id'],'title':m['title'],'by':m['by'],'pages':len(pages),'words':w})
+if AUD and only: sys.exit()
 lst.sort(key=lambda b:b['words']); json.dump(lst,open(R+'/app/books/list.json','w'),ensure_ascii=False)

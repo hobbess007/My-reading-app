@@ -1,0 +1,47 @@
+id: miss-moppet
+src: 14848
+title: The Story of Miss Moppet
+by: Beatrix Potter
+year: 1906
+cover: m06.jpg
+laid: yes
+@m10.jpg
+This is a Pussy called Miss Moppet, she thinks she has heard a mouse!
+@m13.jpg
+This is the Mouse peeping out behind the cupboard, and making fun of Miss Moppet. He is not afraid of a kitten.
+@m14.jpg
+This is Miss Moppet jumping just too late; she misses the Mouse and hits her own head.
+@m17.jpg
+She thinks it is a very hard cupboard!
+@m18.jpg
+The Mouse watches Miss Moppet from the top of the cupboard.
+@m21.jpg
+Miss Moppet ties up her head in a duster, and sits before the fire.
+@m23.jpg
+The Mouse thinks she is looking very ill. He comes sliding down the bell-pull.
+@m24.jpg
+Miss Moppet looks worse and worse. The Mouse comes a little nearer.
+@m26.jpg
+Miss Moppet holds her poor head in her paws, and looks at him through a hole in the duster. The Mouse comes very close.
+@m29.jpg
+And then all of a sudden—Miss Moppet jumps upon the Mouse!
+@m30.jpg
+And because the Mouse has teased Miss Moppet—Miss Moppet thinks she will tease the Mouse; which is not at all nice of Miss Moppet.
+@m33.jpg
+She ties him up in the duster, and tosses it about like a ball.
+@m35.jpg
+But she forgot about that hole in the duster; and when she untied it—there was no Mouse!
+@m36.jpg
+He has wriggled out and run away; and he is dancing a jig on the top of the cupboard!
+? What did Miss Moppet tie around her head? | m21.jpg:1 | 1
+A duster
+A red ribbon
+A sock
+? How did the Mouse come down to look at Miss Moppet? | m23.jpg:1 | 0
+He slid down the bell-pull
+He jumped onto a chair
+He rode on a broom
+? How did the Mouse get away? | m35.jpg:1 | 1
+Through a hole in the duster
+He hid in a teapot
+Miss Moppet let him go

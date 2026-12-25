@@ -1,0 +1,51 @@
+id: house-that-jack-built
+src: 12109
+title: The House That Jack Built
+by: Randolph Caldecott
+year: 1878
+cover: 2.jpg
+laid: yes
+@2.jpg
+This is the House that Jack built.
+@6.jpg
+This is the Malt, / That lay in the House that Jack built.
+@8.jpg
+This is the Rat, / That ate the Malt, / That lay in the House that Jack built.
+@11.jpg
+This is the Cat, / That killed the Rat, / That ate the Malt, / That lay in the House that Jack built.
+@15.jpg
+This is the Dog, / That worried the Cat, / That killed the Rat, / That ate the Malt, / That lay in the House that Jack built.
+@20.jpg
+This is the Cow with the crumpled horn, / That tossed the Dog, / That worried the Cat, / That killed the Rat, / That ate the Malt, / That lay in the House that Jack built.
+@22.jpg
+This is the Maiden all forlorn, / That milked the Cow with the crumpled horn,
+@23.jpg
+That tossed the Dog, / That worried the Cat, / That killed the Rat, / That ate the Malt, / That lay in the House that Jack built.
+@25.jpg
+This is the Man all tattered and torn, / That kissed the Maiden all forlorn, / That milked the Cow with the crumpled horn,
+@26.jpg
+That tossed the Dog, / That worried the Cat, / That killed the Rat, / That ate the Malt, / That lay in the House that Jack built.
+@28.jpg
+This is the Priest, all shaven and shorn, / That married the Man all tattered and torn, / That kissed the Maiden all forlorn, / That milked the Cow with the crumpled horn,
+@31.jpg
+That tossed the Dog, / That worried the Cat, / That killed the Rat, / That ate the Malt, / That lay in the House that Jack built.
+@30.jpg
+This is the Cock that crowed in the morn / That waked the Priest all shaven and shorn, / That married the Man all tattered and torn, / That kissed the Maiden all forlorn, / That milked the Cow with the crumpled horn,
+@29.jpg
+That tossed the Dog, / That worried the Cat, / That killed the Rat, / That ate the Malt, / That lay in the House that Jack built.
+@34.jpg
+This is the Farmer who sowed the corn, / That fed the Cock that crowed in the morn, / That waked the Priest all shaven and shorn, / That married the Man all tattered and torn, / That kissed the Maiden all forlorn, / That milked the Cow with the crumpled horn,
+@33.jpg
+That tossed the Dog, / That worried the Cat, / That killed the Rat, / That ate the Malt, / That lay in the House that Jack built.
+? What did the Rat eat? | 8.jpg:1 | 1
+The malt
+The cheese
+The corn
+? What did the Cow do to the Dog? | 20.jpg:1 | 0
+She tossed him
+She licked him
+She raced him
+? Who woke up the Priest in the morning? | 30.jpg:1 | 1
+The Cock that crowed
+The Farmer
+The Cat

@@ -1,0 +1,52 @@
+id: three-jovial-huntsmen
+src: 14081
+title: The Three Jovial Huntsmen
+by: Randolph Caldecott
+year: 1880
+cover: pg3.gif
+laid: yes
+edited: yes
+@pg3.gif
+It's of three jovial huntsmen, an' a hunting they did go; / An' they hunted, an' they hollo'd, an' they blew their horns also; / Look ye there!
+@pg5.gif
+An' one said, "Mind yo'r e'en, an' keep yo'r noses reet i' th' wind; / An' then, by scent or seet, we'll leet o' summat to our mind." / Look ye there!
+@pg7.gif
+They hunted, an' they hollo'd, an' the first thing they did find / Was a tatter't boggart, in a field, an' that they left behind. / Look ye there!
+@pg9.gif
+One said it was a boggart, an' another he said "Nay; / It's just a ge'man-farmer, that has gone an' lost his way." / Look ye there!
+@pg11.gif
+They hunted, an' they hollo'd, an' the next thing they did find / Was a gruntin', grindin' grindlestone, an' that they left behind. / Look ye there!
+@pg13.gif
+One said it was a grindlestone, another he said "Nay; / It's nought but an' owd fossil cheese, that somebody's roll't away." / Look ye there!
+@pg15.gif
+They hunted, an' they hollo'd, an' the next thing they did find / Was a bull-calf in a pin-fold, an' that, too, they left behind. / Look ye there!
+@pg17.gif
+One said it was a bull-calf, an' another he said "Nay; / It's just a painted jackass, that has never larnt to bray." / Look ye there!
+@pg20.gif
+They hunted, an' they hollo'd, an' the next thing they did find / Was a two-three children leaving school, an' these they left behind. / Look ye there!
+@pg21.gif
+One said that they were children, but another he said "Nay; / They're no' but little angels, so we'll leave 'em to their play." / Look ye there!
+@pg24.gif
+They hunted, an' they hollo'd, an' the next thing they did find / Was a fat pig smiling in a ditch, an' that, too, they left behind. / Look ye there!
+@pg25-1.gif
+One said it was a fat pig, but another he said "Nay; / It's just a Lunnon Alderman, whose clothes are stole away." / Look ye there!
+@pg28.gif
+They hunted, an' they hollo'd, an' the next thing they did find / Was two young lovers in a lane, an' these they left behind. / Look ye there!
+@pg29.gif
+One said that they were lovers, but another he said "Nay; / They're two poor wanderin' travellers—come, let us go away." / Look ye there!
+@pg32.gif
+So they hunted, and they hollo'd, till the setting of the sun; / An' they'd nought to bring away at last, when th' huntin'-day was done. / Look ye there!
+@pg31.gif
+Then one unto the other said, "This huntin' doesn't pay; / But we'n powler't up an' down a bit, an' had a rattlin' day." / Look ye there!
+? What was the fat pig doing in the ditch? | pg24.gif:1 | 0
+Smiling
+Singing
+Digging
+? What did one huntsman think the grindlestone was? | pg13.gif:1 | 2
+A big old cheese
+A wagon wheel
+The moon
+? What did the huntsmen bring home at the end of the day? | pg32.gif:1 | 0
+Nothing at all
+A bull-calf
+Three foxes

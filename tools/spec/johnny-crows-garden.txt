@@ -1,0 +1,65 @@
+id: johnny-crows-garden
+src: 10469
+title: Johnny Crow's Garden
+by: L. Leslie Brooke
+year: 1903
+cover: image002.jpg
+laid: yes
+@image06.jpg
+Johnny Crow / Would dig and sow
+@image07.jpg
+Till he made a little Garden.
+@image09.jpg
+And the Lion / Had a green and yellow Tie on / In Johnny Crow's Garden.
+@image11.jpg
+And the Rat / Wore a Feather in his Hat
+@image12.jpg
+But the Bear / Had nothing to wear / In Johnny Crow's Garden.
+@image15.jpg
+So the Ape / Took his Measure with a Tape / In Johnny Crow's Garden.
+@image18.jpg
+Then the Crane / Was caught in the Rain / In Johnny Crow's Garden.
+@image20.jpg
+And the Beaver / Was afraid he had a Fever
+@image21.jpg
+But the Goat / Said: / "It's nothing but his Throat!" / In Johnny Crow's Garden.
+@image24.jpg
+And the Pig / Danced a Jig / In Johnny Crow's Garden.
+@image26.jpg
+Then the Stork / Gave a Philosophic Talk
+@image27.jpg
+Till the Hippopotami / Said: "Ask no further 'What am I?'"
+@image28.jpg
+While the Elephant / Said something quite irrelevant / In Johnny Crow's Garden.
+@image30.jpg
+And the Goose— / Well,
+@image31.jpg
+the Goose was a Goose / In Johnny Crow's Garden.
+@image33.jpg
+And the Mouse / Built himself a little House
+@image36.jpg
+Where the Cat / Sat down beside the Mat / In Johnny Crow's Garden.
+@image39.jpg
+And the Whale / Told a very long Tale / In Johnny Crow's Garden.
+@image41.jpg
+And the Owl / Was a funny old Fowl
+@image43.jpg
+And the Fox / Put them all in the Stocks / In Johnny Crow's Garden.
+@image45.jpg
+But Johnny Crow / He let them go
+@image46.jpg
+And they all sat down / to their dinner in a row / In Johnny Crow's Garden.
+@image47.jpg
+"Good-bye!"
+? What did the Lion wear? | image09.jpg:1 | 0
+A green and yellow tie
+A big black hat
+A pair of boots
+? What did the Pig do in the garden? | image24.jpg:1 | 2
+He danced a jig
+He dug a hole
+He went to sleep
+? Who let everyone out of the stocks? | image45.jpg:1 | 0
+Johnny Crow
+The Whale
+The Mouse

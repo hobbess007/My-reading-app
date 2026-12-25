@@ -1,0 +1,114 @@
+== mrs-tiggy-winkle | 15137 | The Tale of Mrs. Tiggy-Winkle | Beatrix Potter | 1905 | 4-tb
+auto 23-86
+verse 39-42
+sub 74: "Then => Then
+? What had Lucie lost? | Three handkins and a pinny | Three handkerchiefs and a pinafore | Her kitten | Her shoes
+? What was Mrs. Tiggy-winkle's job? | excellent clear-starcher | Washing and ironing clothes | Baking bread | Fixing clocks
+? What was Mrs. Tiggy-winkle really? | nothing but a HEDGEHOG | A hedgehog | A rabbit | A fairy
+
+== little-small-red-hen | 25650 | The Little Small Red Hen and the Fox | John B. Gruelle | 1917 | frontis-s
+ill-07b-s:v37-40,v41-44 ill-09-s:v45-48 ill-11-s:v49-52 ill-12-s:v53-56,v57-60 ill-41-s:v61-64 ill-13-s:v65-68,v69-72 ill-16-s:v73-76 ill-18-s:v77-80,v81-84 ill-21-s:v85-88 ill-19-s:v89-92 ill-20-s:v93-96,v97-100 ill-23-s:v101-104,v105-108 ill-24-s:v109-112 ill-28-s:v113-116,v117-120 ill-26-s:v121-124,v125-128 ill-28-s:v129-132 ill-30-s:v133-136,v137-140 ill-30-s:v141-144 ill-31-s:v145-148 ill-33-s:v149-152,v153-156 ill-33-s:v157-160 ill-36-s:v161-164 ill-37-s:v165-168,v169-172 frontis-s:v173-176,v177-180 ill-35-s:v181-184,v185-188 ill-41-s:v189-192 ill-40-s:v193-196,v197-200 ill-45-s:v201-204,v205-208 ill-45-s:v209-212 ill-45-s:v213-216,v217-220 ill-16-s:v221-224 ill-09-s:v225-228
+max 62
+sub 111: sprang full at her throat. => sprang out at her.
+sub 159: jolts' => jolts
+sub 172: 'Till => Till
+sub 215: And terribly scalded the Wicked Old Fox, => And the Wicked Old Fox and Old Mother Fox
+sub 216: And Old Mother Fox, and they died. => They ran from the house, and cried.
+sub 217: There they lay, all still and stark, => Away they ran, all wet and sore,
+sub 218: Up in the house on the hill; => Away right over the hill;
+sub 219: There they lay, => Away they ran,
+sub 220: There they are lying still. => They both are running still.
+? How did the Hen get out of the sack? | little scissors | She cut a hole with her scissors | She bit through it | A bird helped her
+? What did the Hen put in the sack to trick the Fox? | knobby stone | A big stone | A bag of corn | A pumpkin
+? What happened when the Fox tipped out his sack? | went in the great big stone | There was a great big splash | The Hen jumped out | The sack was empty
+
+== golden-goose | 15661 | The Golden Goose | L. Leslie Brooke | 1905 | g0012
+g005,g0006,g007:24 g008:25 g011,g0009,g0012:26 g013:27 g0015,g0016:28 g017,g018:29 g0019,g020:30 g021:31-32 g0022,g023:33 g024:34-35 g0025:36 g020:37-38 g026:39-40 g026,g027:41
+? What did the youngest son do for the little grey man? | sit down and eat together | He shared his food | He cut his hair | He gave him a coat
+? What happened to everyone who touched the goose or the others? | hand stuck fast | They got stuck | They turned to gold | They fell asleep
+? What did the Princess do when she saw them all? | she began to laugh | She laughed and laughed | She cried | She ran away
+
+== three-bears | 15661 | The Three Bears | L. Leslie Brooke | 1905 | g0030
+g029,g0030:43 g0033,g034,g035:44 g0036:45 g038:46 g0039:47 g0040:48-49 g041:50-51 g042:52-53 g0043:54-55 g044:56-57 g045:58-59 g0046:60-61 g047,g048:62-63 g0049,g050:64
+? Why did the Three Bears go out for a walk? | while the porridge was cooling | Their porridge was too hot | They were looking for honey | They heard a noise
+? Which porridge did Goldenlocks eat all up? | she ate it all up | The Little, Small, Wee Bear's | The Great, Huge Bear's | The Middle Bear's
+? How did Goldenlocks get out of the house? | Out Goldenlocks jumped | She jumped out of the window | She hid in the chimney | The Bears carried her out
+
+== tom-thumb | 15661 | Tom Thumb | L. Leslie Brooke | 1905 | g0094
+g077,g0078,g079:94 g080,g0081:95 g082,g083,g0084,g085,g086:96 g0087,g0088:97 g089,g090,g0091,g092:98 g093:v99-102,103 g0094:104 g095:v105-108,109 g096,g0097,g098:110 g0094:111 g099:v112-115 g099:v116-119
+? How big was Tom Thumb? | no bigger than his father's thumb | As big as his father's thumb | As big as a dog | As tall as a door
+? What did Tom fall into in the kitchen? | Tom fell into the bowl | The pudding bowl | The sink | A sack of flour
+? What did Tom ride up into the air? | large butterfly | A butterfly | A kite | A balloon
+
+== pied-piper | 18343 | The Pied Piper of Hamelin | Robert Browning, pictures by Kate Greenaway | 1888 | img41th
+img18th:v19-27 img06th:v30-32 img07th:33 img08th:34 img09th:v35-36 img10th:37 img11th:v38-40 img12th:v43-49 img12th:v50-56 img05th:v59-66 img05th:v67-75 img05th:v76-78 img15th:v81-86 img15th:v87-95 img15th:v98-107 img15th:v108-115 img16th:v116-120 img16th:v121-125 img17th:v128-137 img18th:v138-148 img18th:v149-156 img18th:v157-164 img18th:v165-175 img20th:v178-181 img21th:v182-186 img23th:v189-196 img23th:v197-201 img23th:v202-207 img21th:v210-220 img23th:v223-228 img25th:v231-233 img26th:234 img27th:v235-237 img28th:238 img29th:239 img30th:240 img31th:241 img32th:242 img33th:243 img34th:244 img35th:245 img36th:246 img37th:247 img39th:248-250 img41th:251 img42th:v254-259 img42th:v260-264 img41th:v265-271 img41th:v272-277 img44th:v278-287 img44th:v288-294 img44th:v295-301 img47th:v304-308 img42th:v309-314 img42th:v315-323 img42th:v324-328 img42th:v329-336 img02th:v337-347 img02th:v350-353
+glue 249 250
+sub 45: "Tis => "'Tis
+sub 196: a gipsy coat => a motley coat
+? What was the trouble in Hamelin Town? | fought the dogs | Too many rats | Too much rain | No food
+? How did the Piper make the rats follow him? | blow the pipe his lips | He played music on his pipe | He gave them cheese | He shouted at them
+? What did the Mayor do wrong? | Come, take fifty | He would not pay what he promised | He broke the pipe | He stole the Piper's coat
+
+== uncle-wiggilys-funny-auto | 70783 | Uncle Wiggily's Funny Auto | Howard R. Garis | 1920 | i007
+auto 58-66 73-81 88-96
+max 80
+number
+add 73: Story Two. Uncle Wiggily and His Snow Plow.
+add 88: Story Three. Uncle Wiggily Waters the Garden.
+add 58: Story One. Uncle Wiggily's Funny Auto.
+? What did the funny auto do to the Alligator? | flying over the trees | It chased him and bumped him away | It gave him a ride | It sprayed him with water
+? How did Uncle Butter the goat get out of the snow? | butted my way through | He butted his way through with his horns | He waited for the sun | He climbed up the chimney
+? What did Uncle Wiggily do to the Bear? | sozzled the Bear | He sprayed him with the hose | He gave him a pie | He hid from him
+
+== samuel-whiskers | 15575 | The Tale of Samuel Whiskers | Beatrix Potter | 1908 | pic64
+auto 18-138
+sub 76: little mark * in => little mark in
+? Where did Tom Kitten hide? | he fixed upon the chimney | Up the chimney | In the flour barrel | Under the bed
+? What did the rats want to make out of Tom Kitten? | kitten dumpling | A roly-poly pudding | A pair of mittens | A new friend
+? Who found Tom Kitten under the floor? | John Joiner had got the plank up | John Joiner, the dog | Moppet and Mittens | Farmer Potatoes
+
+== tailor-of-gloucester | 14868 | The Tailor of Gloucester | Beatrix Potter | 1903 | 8-tb
+auto 25-145
+verse 89-90 93-99 101-104 107-112 114-117 119-122
+sub 140: NO MORE TWIST => "No more twist"
+? Who was the tailor making the coat for? | for the Mayor of Gloucester | The Mayor of Gloucester | A king | His cat
+? Why did the mice help the tailor? | Was it right to let loose those mice | He let them out from under the teacups | He gave them cheese | He asked them to
+? What did Simpkin the cat hide in the tea-pot? | hid a little parcel | The cherry-coloured silk | A mouse | A sausage
+
+== adventures-of-uncle-wiggily | 71185 | The Adventures of Uncle Wiggily | Howard R. Garis | 1924 | i007
+i003:17 i004-1,i004-2,i005:18 i006-1,i006-2,i007:20 i008-1,i008-2,i009:22 i010-1,i010-2,i011:24 i012-1,i012-2,i013:26 i014-1,i014-2,i015:28 i016-1,i016-2,i017:30 i018-1,i018-2,i019:32 i020-1,i020-2,i021:34 i022-1,i022-2,i023:36 i024-1,i024-2,i025:38 i026-1,i026-2,i027:40 i028-1,i028-2,i029:42 i030-1,i030-2,i031:44 i032-1,i032-2:46
+max 75
+skip 19 21 23 25 27 29 31 33 35 37 39 41 43 45
+? What did the little cub Goopy fall into? | big pitcher of lemonade | A pitcher of lemonade | A pot of honey | The brook
+? Who moved the play house for Susie and Nannie? | lifted the play house up | The Elephant | The Fox | The turtle
+? What happened to the Alligator at the end? | nipped the Alligator | He swam into the Hippo's mouth | He ate the lunch | He won the ball game
+
+== pie-and-the-patty-pan | 15234 | The Pie and the Patty-Pan | Beatrix Potter | 1905 | piecover
+auto 24-141
+? What was Duchess afraid that Ribby's pie was made of? | afraid it will be mouse | Mouse | Fish | Apples
+? What did Duchess think she had swallowed? | I have swallowed a patty-pan! Oh, my | A tin patty-pan | A spoon | A sugar lump
+? Where was Duchess's own pie all the time? | glimpse of a little tin | In the top oven | At her house | In Ribby's basket
+
+== velveteen-rabbit | 11757 | The Velveteen Rabbit | Margery Williams, pictures by William Nicholson | 1922 | spring
+christmas:21-22,24 horse:25-32,34-40 spring:41,43-48 summer:49-50,52-75 anxious:76-84,86-88 fairy:89-95,97-101 last:102-104,106-108
+max 75
+skip 23 33 42 51 85 96 105
+sub 21: HERE was => There was
+sub *: – => —
+? How does a toy become Real? | REALLY loves you | When a child loves it for a long time | When it is wound up | When it is brand new
+? Why did the Boy have to stay in bed? | the Boy was ill | He was ill | It was raining | He broke a toy
+? Who turned the Rabbit into a real rabbit? | nursery magic Fairy | The nursery magic Fairy | The doctor | The Skin Horse
+
+== dinky-ducklings | 76014 | The Dinky Ducklings | Lang Campbell | 1928 | cover
+title:v19-22,23 i005:24-25 i006:26-28 i007:29-33 i008:34-36 i009:37-44 i010:45-47 i011:48-49 i012:50-52 i013:53-57 i014:58 i015:59-60 i016:61-62 i014:63 i017:64-66 i018:67 i017:68-76 i019:77-78 i020:79-80 i021:81-86 i022:87-89 i025:90-91 i024:92-95 i028:96-104 i029:105-107 i030:108-110 i031:111-113 i032:114-118 i033:119 i037:120 endpaper:121-122 i034:123-124 i036:125-130 i032:131 i038:132 i004:133 i040:v134-137
+sub 23: black as a tar baby => black as a blackberry
+sub 92: black as a tar baby => black as a blackberry
+? Where were Peter and Puddle going? | We are going to visit Uncle Daffy | To visit Uncle Daffy and Aunt Dilly | To school | To the seaside
+? Who was the stranger with the red coat and bushy tail? | nothing of the bad fox | A fox | A squirrel | A rabbit
+? What did the ducklings give Toby Turtle? | give you our new shiny toy duck | Their toy duck, Red Pepper | Their wagon | A strawberry pie
+
+== mr-tod | 19805 | The Tale of Mr. Tod | Beatrix Potter | 1912 | image001_thumb
+auto 22-176
+? What did Tommy Brock take in his sack? | He's bagged my family | The rabbit babies | Mr. Tod's plates | Cabbages
+? What did Mr. Tod hang over the bed? | The pail was full of water | A pail of water | A lamp | A sack
+? How did Peter and Benjamin get the babies back? | felt inside, and found something warm | They got them while the others were fighting | They paid for them | Flopsy went to fetch them

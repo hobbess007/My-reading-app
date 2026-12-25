@@ -1,0 +1,47 @@
+id: night-before-christmas
+src: 17135
+title: The Night Before Christmas
+by: Clement C. Moore
+year: 1912
+cover: img025.jpg
+laid: yes
+@img007.jpg
+'Twas the night before Christmas, when all through the house / Not a creature was stirring, not even a mouse; / The stockings were hung by the chimney with care / In hopes that St. Nicholas soon would be there;
+@img009.jpg
+The children were nestled all snug in their beds, / While visions of sugar-plums danced in their heads; / And mamma in her kerchief, and I in my cap, / Had just settled our brains for a long winter's nap,—
+@img011.jpg
+When out on the lawn there arose such a clatter, / I sprang from the bed to see what was the matter. / Away to the window I flew like a flash, / Tore open the shutters and threw up the sash.
+@img013.jpg
+The moon on the breast of the new-fallen snow / Gave the lustre of mid-day to objects below, / When, what to my wondering eyes should appear, / But a miniature sleigh, and eight tiny reindeer,
+@img016.jpg
+With a little old driver, so lively and quick, / I knew in a moment it must be St. Nick. / More rapid than eagles his coursers they came, / And he whistled, and shouted, and called them by name:
+@img016.jpg
+"Now, Dasher! now, Dancer! now, Prancer and Vixen! / On, Comet! on, Cupid! on, Donder and Blitzen! / To the top of the porch! to the top of the wall! / Now dash away! dash away! dash away all!"
+@img017.jpg
+As dry leaves that before the wild hurricane fly, / When they meet with an obstacle, mount to the sky; / So up to the house-top the coursers they flew, / With the sleigh full of Toys, and St. Nicholas too.
+@img017.jpg
+And then, in a twinkling, I heard on the roof / The prancing and pawing of each little hoof. / As I drew in my head, and was turning around, / Down the chimney St. Nicholas came with a bound.
+@img021.jpg
+He was dressed all in fur, from his head to his foot, / And his clothes were all tarnished with ashes and soot; / A bundle of Toys he had flung on his back, / And he looked like a peddler just opening his pack.
+@img023.jpg
+His eyes—how they twinkled! his dimples how merry! / His cheeks were like roses, his nose like a cherry! / His droll little mouth was drawn up like a bow, / And the beard of his chin was as white as the snow;
+@img025.jpg
+The stump of a pipe he held tight in his teeth, / And the smoke it encircled his head like a wreath; / He had a broad face and a little round belly, / That shook when he laughed, like a bowlful of jelly.
+@img027.jpg
+He was chubby and plump, a right jolly old elf, / And I laughed when I saw him, in spite of myself; / A wink of his eye and a twist of his head, / Soon gave me to know I had nothing to dread;
+@img029.jpg
+He spoke not a word, but went straight to his work, / And filled all the stockings; then turned with a jerk, / And laying his finger aside of his nose, / And giving a nod, up the chimney he rose;
+@img031.jpg
+He sprang to his sleigh, to his team gave a whistle, / And away they all flew like the down of a thistle. / But I heard him exclaim, ere he drove out of sight, / "Happy Christmas to all, and to all a good-night."
+? What was hung by the chimney? | img007.jpg:1 | 1
+Stockings
+A wreath
+Coats
+? How many reindeer pulled the sleigh? | img013.jpg:1 | 0
+Eight
+Three
+Twelve
+? What shook when St. Nicholas laughed? | img025.jpg:1 | 1
+His little round belly
+His hat
+The windows

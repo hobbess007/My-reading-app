@@ -1,0 +1,67 @@
+id: johnny-crows-party
+src: 10557
+title: Johnny Crow's Party
+by: L. Leslie Brooke
+year: 1907
+cover: 002.jpg
+laid: yes
+@006.jpg
+Johnny Crow / Plied Rake and Hoe
+@007.jpg
+And improved his little Garden.
+@009.jpg
+And the Eagle / Looked quite regal / In Johnny Crow's Garden
+@011.jpg
+And the Cockatoo / Said "Comment vous portez vous?"
+@013.jpg
+And the Gander / Didn't understand her;
+@015.jpg
+But the Flamingo / Talked the same lingo / In Johnny Crow's Garden.
+@017.jpg
+And the Bear / Sang a sentimental Air,
+@018.jpg
+But the Giraffe / Was inclined to laugh;
+@019.jpg
+Even the Duckling / Couldn't help chuckling / In Johnny Crow's Garden.
+@021.jpg
+Then the Snake / Got entangled with the rake / In Johnny Crow's Garden.
+@023.jpg
+And the Cock / Had a very nasty knock;
+@025.jpg
+So the Hen / Said: / "We'll never come again / To Johnny Crow's Garden!"
+@029.jpg
+And the Sheep / Went to sleep,
+@031.jpg
+And the Armadillo / Used him for a pillow;
+@033.jpg
+And the Porcupine / Said: "Wake me if for talk you pine!" / In Johnny Crow's Garden.
+@037.jpg
+And the Kangaroo / Tried to paint the Roses blue
+@038.jpg
+Till the Camel / Swallowed the Enamel.
+@039.jpg
+And the Reindeer / Said: "I'm sorry for your pain, dear!" / In Johnny Crow's Garden.
+@041.jpg
+So the Chimpanzee / Put the Kettle on for Tea;
+@042.jpg
+And the Seal / Made a very big Meal;
+@044.jpg
+While the Sole / Shared a Muffin with the Mole / In Johnny Crow's Garden.
+@045.jpg
+Then they picked the Flowers, and wandered in the Maze, / And before they went their several ways
+@046.jpg
+They all joined together / In a Hearty Vote of Praise
+@047.jpg
+Of Johnny Crow and his Garden.
+? What did the Bear do at the party? | 017.jpg:1 | 2
+He sang a song
+He baked a cake
+He painted a fence
+? Who used the Sheep for a pillow? | 031.jpg:1 | 1
+The Armadillo
+The Snake
+The Eagle
+? What color did the Kangaroo try to paint the roses? | 037.jpg:1 | 2
+Blue
+Green
+Orange

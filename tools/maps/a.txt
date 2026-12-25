@@ -1,0 +1,135 @@
+== fierce-bad-rabbit | 45265 | The Story of a Fierce Bad Rabbit | Beatrix Potter | 1906 | frontis
+i008:18 i013:19 i016:20 i019:21 i022:22 i025:23 i029:24 i032:25 i036:26 i039:27 i042:28 i045:29 i049:30 i052:31
+decap
+? What did the good Rabbit's mother give him? | given him a carrot | A carrot | A cabbage | A red coat
+? What did the man with the gun think the bad Rabbit was? | very funny bird | A very funny bird | A fox | A nice gentle dog
+? How did the bad Rabbit look when he ran away? | tearing past | He had no tail or whiskers | He was covered in mud | He was wearing a hat
+
+== miss-moppet | 14848 | The Story of Miss Moppet | Beatrix Potter | 1906 | m06
+m10:15 m13:16 m14:17 m17:18 m18:19 m21:20 m23:21 m24:22 m26:23 m29:24 m30:25 m33:26 m35:27 m36:28
+? What did Miss Moppet tie around her head? | ties up her head | A duster | A red ribbon | A sock
+? How did the Mouse come down to look at Miss Moppet? | bell-pull | He slid down the bell-pull | He jumped onto a chair | He rode on a broom
+? How did the Mouse get away? | hole in the duster; | Through a hole in the duster | He hid in a teapot | Miss Moppet let him go
+
+== johnny-crows-garden | 10469 | Johnny Crow's Garden | L. Leslie Brooke | 1903 | image002
+image06:v9-10 image07:11 image09:v12-14 image11:v15-16 image12:v17-19 image15:v20-22 image18:v23-25 image20:v26-27 image21:v28-31 image24:v32-34 image26:v35-36 image27:v37-38 image28:v39-41 image30:v42-43 image31:v44-45 image33:v46-47 image36:v48-50 image39:v51-53 image41:v54-55 image43:v56-58 image45:v59-60 image46:v61-63 image47:64
+sub 42: -- => —
+sub 64: "GOOD-BYE!" => "Good-bye!"
+? What did the Lion wear? | Tie on | A green and yellow tie | A big black hat | A pair of boots
+? What did the Pig do in the garden? | Danced a Jig | He danced a jig | He dug a hole | He went to sleep
+? Who let everyone out of the stocks? | He let them go | Johnny Crow | The Whale | The Mouse
+
+== johnny-crows-party | 10557 | Johnny Crow's Party | L. Leslie Brooke | 1907 | 002
+006:v7-8 007:9 009:v10-12 011:v13-14 013:v15-16 015:v17-19 017:v20-21 018:v22-23 019:v24-26 021:v27-29 023:v30-31 025:v32-35 029:v36-37 031:v38-39 033:v40-43 037:v44-45 038:v46-47 039:v48-50 041:v51-52 042:v53-54 044:v55-57 045:v58-60 046:v61-62 047:63
+glue 43 59
+? What did the Bear do at the party? | sentimental Air | He sang a song | He baked a cake | He painted a fence
+? Who used the Sheep for a pillow? | Used him for a pillow | The Armadillo | The Snake | The Eagle
+? What color did the Kangaroo try to paint the roses? | Roses blue | Blue | Green | Orange
+
+== house-that-jack-built | 12109 | The House That Jack Built | Randolph Caldecott | 1878 | 2
+2:6 6:v7-8 8:v9-11 11:v12-15 15:v16-20 20:v21-27 22:v28-29 23:v30-35 25:v36-39 26:v40-45 28:v46-50 31:v51-56 30:v57-62 29:v63-68 34:v69-74 33:v75-80
+glue 27 35 39 45 50 56 62 68 80
+? What did the Rat eat? | That ate the Malt | The malt | The cheese | The corn
+? What did the Cow do to the Dog? | That tossed the Dog | She tossed him | She licked him | She raced him
+? Who woke up the Priest in the morning? | waked the Priest | The Cock that crowed | The Farmer | The Cat
+
+== three-jovial-huntsmen | 14081 | The Three Jovial Huntsmen | Randolph Caldecott | 1880 | pg3
+pg3:v4-6 pg5:v7-9 pg7:v10-12 pg9:v13-15 pg11:v16-18 pg13:v19-21 pg15:v22-24 pg17:v25-27 pg20:v28-30 pg21:v31-33 pg24:v34-36 pg25-1:v37-39 pg28:v40-42 pg29:v43-45 pg32:v46-48 pg31:v49-51
+sub 5: horns also => horns also;
+sub 7: th' wind => th' wind;
+sub 44: lunatics => travellers
+
+? What was the fat pig doing in the ditch? | fat pig smiling | Smiling | Singing | Digging
+? What did one huntsman think the grindlestone was? | fossil cheese | A big old cheese | A wagon wheel | The moon
+? What did the huntsmen bring home at the end of the day? | nought to bring away | Nothing at all | A bull-calf | Three foxes
+
+== humpty-dumpty | 25883 | Humpty Dumpty | W. W. Denslow | 1903 | cover
+cover:7-9 pic03:10,v11-14,15 pic04:16-18 pic05:19 pic06:20-21 pic07a:22 pic08:23 pic10:25 pic11:26-27 pic12:28
+glue 27
+sub 7: UMPTY-DUMPTY => Humpty-Dumpty
+sub 28: OTHERS => others
+? Who told Humpty what to do about his thin skin? | Black Hen for advice | The Black Hen | The king | A circus clown
+? How did Humpty get hard all the way through? | dropped him into the copper kettle | He was boiled in a kettle | He sat in the sun | He was baked in a pie
+? What color were the spots the calico left on Humpty? | bright, red spots | Red | Blue | Yellow
+
+== night-before-christmas | 17135 | The Night Before Christmas | Clement C. Moore | 1912 | img025
+img007:v23-26 img009:v27-30 img011:v31-34 img013:v35-38 img016:v39-42 img016:v43-46 img017:v47-50 img017:v51-54 img021:v55-58 img023:v59-62 img025:v63-66 img027:v67-70 img029:v71-74 img031:v75-78
+sub 23: was the night => 'Twas the night
+sub 27: he children => The children
+sub 30: nap, => nap,—
+sub 31: hen out => When out
+sub 35: he moon => The moon
+sub 39: ith a => With a
+sub 43: ow, Dasher => "Now, Dasher
+sub 47: s dry => As dry
+sub 51: nd then => And then
+sub 55: e was => He was
+sub 59: is eyes => His eyes
+sub 63: he stump => The stump
+sub 67: e was => He was
+sub 71: e spoke => He spoke
+sub 75: e sprang => He sprang
+? What was hung by the chimney? | stockings were hung | Stockings | A wreath | Coats
+? How many reindeer pulled the sleigh? | eight tiny reindeer | Eight | Three | Twelve
+? What shook when St. Nicholas laughed? | bowlful of jelly | His little round belly | His hat | The windows
+
+== tom-kitten | 14837 | The Tale of Tom Kitten | Beatrix Potter | 1907 | tom04
+tom08:18-19 tom11:20 tom12:21 tom15:22 tom16:23-24 tom19:25 tom20:26 tom23:27-28 tom24:29-30 tom27:31-32 tom28:33-34 tom31:35 tom32:36 tom35:37 tom36:38 tom39:39-40 tom40:41-42 tom43:43 tom44:44 tom47:45 tom48:46-47 tom51:48 tom52:49-50 tom55:51 tom57:52-53 tom58:54
+? Why did Mrs. Tabitha dress the kittens in clean clothes? | expected friends to tea | Friends were coming to tea | They were going to school | It was snowing
+? What happened to the buttons on Tom Kitten's clothes? | several buttons burst off | They burst off | He ate them | They were painted blue
+? Who put on the kittens' clothes? | he put them on himself | The Puddle-Ducks | Three mice | Mrs. Tabitha's friends
+
+== benjamin-bunny | 14407 | The Tale of Benjamin Bunny | Beatrix Potter | 1904 | 04-tb
+auto 15-71
+? Who was wearing Peter's lost clothes? | The scarecrow in Mr. McGregor's | The scarecrow | Mr. McGregor | The cat
+? What did Benjamin and Peter hide under? | underneath a large basket | A large basket | A wheelbarrow | A pile of leaves
+? How long did the cat sit on top of the basket? | for five hours | Five hours | One minute | All week
+
+== flopsy-bunnies | 14220 | The Tale of the Flopsy Bunnies | Beatrix Potter | 1909 | image006-thumbnail
+auto 13-68
+sub 61: I shall skin them and cut off their heads. => You shall do no such thing.
+? What made the Flopsy Bunnies so sleepy? | simply stuffed lettuces | Eating too much lettuce | Running a race | Drinking warm milk
+? How did Mrs. Tittlemouse help the bunnies? | nibbled a hole | She nibbled a hole in the sack | She called a policeman | She bit Mr. McGregor
+? What was in the sack when Mr. McGregor carried it home? | stuffed the empty sack | Old vegetables and a brush | Six rabbits | Coal
+
+== ginger-and-pickles | 14877 | The Tale of Ginger and Pickles | Beatrix Potter | 1909 | ginger_fig04
+grayp11:21-22 ginger_fig13:23-27 grayp14:28-29 grayp17:30-33 ginger_fig18:34-36 ginger_fig22:37 grayp21:38 ginger_fig22:39-40 grayp24:41-43 grayp26:44-46 ginger_fig29:47 grayp31:48-51 ginger_fig33:52-56 ginger_fig37:57-61 grayp34:62-63 grayp39:64-66 grayp41:67 grayp43:68 ginger_fig44:69 grayp46:70 grayp49:71-72 ginger_fig51:73-74 grayp52:75 grayp53:76 grayp55:77 grayp56:78-79 ginger_fig58:80-81 grayp60:82-83
+sub 78: Henny's Opening => "Henny's Opening
+? What did Ginger and Pickles keep? | people who kept the shop | A shop | A farm | A school
+? Why did they have no money? | she will pay another time | The customers never paid | A mouse stole it | They lost it in the snow
+? Who opened the shop again? | Sally Henny Penny sent out | Sally Henny Penny | The policeman | Peter Rabbit
+
+== squirrel-nutkin | 14872 | The Tale of Squirrel Nutkin | Beatrix Potter | 1903 | 8-tb
+auto 11-98
+verse 21-24 31-35 38-39 45-48 52-56 61-66 73-76 79-83 86-89
+? How did the squirrels get to Owl Island? | made little rafts | They sailed on little rafts | They swam | They walked over a bridge
+? What did Nutkin do instead of being polite to Old Brown? | tickling old Mr. Brown | He sang riddles and teased him | He gave him nuts | He fell asleep
+? What did Nutkin lose at the end? | his tail broke in two | Part of his tail | His hat | His little sack
+
+== jemima-puddle-duck | 14814 | The Tale of Jemima Puddle-Duck | Beatrix Potter | 1908 | 1-tb
+auto 16-76
+? What did Jemima want to do all by herself? | hatch them all by myself | Hatch her own eggs | Bake a cake | Swim across the lake
+? Who was the gentleman with sandy whiskers? | foxy gentleman | A fox | A farmer | A dog
+? Who saved Jemima? | Kep opened the door | Kep the collie-dog | The farmer's wife | Her sister-in-law
+
+== mrs-tittlemouse | 17089 | The Tale of Mrs. Tittlemouse | Beatrix Potter | 1910 | cover
+08:22-23 11:24 12:25-26 15:27-29 16:30-31 19:32-34 20:35-36 23:37-39 24:40-42 27:43-45 28:46-48 31:49-50 32:51-54 35:55-58 36:59-62 39:63-64 40:65-69 43:70 44:71-73 47:74-79 48:80-82 51a:83-85 52:86-87 55:88-89 57:90 58:91-93
+sub *: Mrs. tittlemouse => Mrs. Tittlemouse
+? What did Mrs. Tittlemouse like best? | terribly tidy | A clean, tidy house | Playing in the mud | Singing all night
+? What did Mr. Jackson want to eat? | little dish of honey | Honey | Cherry-stones | Cheese
+? How did Mrs. Tittlemouse keep Mr. Jackson out? | too small for Mr. Jackson | She made the door too small | She hid under the bed | She got a big dog
+
+== johnny-town-mouse | 15284 | The Tale of Johnny Town-Mouse | Beatrix Potter | 1918 | town01
+town02:11 town03:12 town04:13 town05:14 town06:15,16a town07:16b town08:17 town09:18 town10:19 town11:20 town12:21-22 town13:23 town14:24 town15:25 town16:26-30 town17:31 town18:32 town19:33a town20:33b town21:34-35 town22:36-37 town23:38 town24:39-41 town25:42 town26:43 town27:44
+cut 16: Timmy Willie did not wait
+cut 33: When up the sandy path
+? How did Timmy Willie get to town by mistake? | crept in through a hole | He fell asleep in a hamper | He rode a horse | He followed a cat
+? What did Timmy Willie miss about his home? | you should see my garden | His quiet, sunny garden | His big bed | His toys
+? Why did Johnny Town-mouse go back to town? | it was too quiet | The country was too quiet | He lost his tail | It was his birthday
+
+== timmy-tiptoes | 14797 | The Tale of Timmy Tiptoes | Beatrix Potter | 1911 | 4-tb
+auto 17-68
+verse 49-52 55-57
+? Where did Timmy and Goody put their extra nuts? | hole high up a tree | In a hole high up a tree | In a teapot | Under a bridge
+? Why couldn't Timmy get out of the tree? | so fat that he could not get out | He ate too many nuts and got too fat | The door was locked | He was fast asleep
+? How did Timmy get out at last? | blew off the top of the tree | The wind blew off the top of the tree | A bear pulled him out | He dug a tunnel
