@@ -1,10 +1,3 @@
-== fierce-bad-rabbit | 45265 | The Story of a Fierce Bad Rabbit | Beatrix Potter | 1906 | frontis
-i008:18 i013:19 i016:20 i019:21 i022:22 i025:23 i029:24 i032:25 i036:26 i039:27 i042:28 i045:29 i049:30 i052:31
-decap
-? What did the good Rabbit's mother give him? | given him a carrot | A carrot | A cabbage | A red coat
-? What did the man with the gun think the bad Rabbit was? | very funny bird | A very funny bird | A fox | A nice gentle dog
-? How did the bad Rabbit look when he ran away? | tearing past | He had no tail or whiskers | He was covered in mud | He was wearing a hat
-
 == miss-moppet | 14848 | The Story of Miss Moppet | Beatrix Potter | 1906 | m06
 m10:15 m13:16 m14:17 m17:18 m18:19 m21:20 m23:21 m24:22 m26:23 m29:24 m30:25 m33:26 m35:27 m36:28
 ? What did Miss Moppet tie around her head? | ties up her head | A duster | A red ribbon | A sock
