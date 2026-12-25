@@ -7,21 +7,28 @@ for f in('style.css','app.js','icon-192.png'): shutil.copy(A+f,P+f)
 os.makedirs(P+'books'); shutil.copy(A+'books/list.json',P+'books/')
 for d in glob.glob(A+'books/*/'):
     i=d.split('/')[-2]; os.makedirs(P+'books/'+i); shutil.copy(d+'cover.jpg',P+'books/'+i)
-    json.dump({f:base64.b64encode(open(d+f,'rb').read()).decode() for f in sorted(os.listdir(d))},open(P+f'packs/{i}.json','w'))
+    # pictures and text go in the json; voice clips are joined into one mp3 and cut apart again by position
+    fs=sorted(os.listdir(d)); clips=[f for f in fs if f.endswith('.mp3')]; cuts={}; at=0
+    with open(P+f'packs/{i}.mp3','wb') as out:
+        for f in clips: at0=at; at+=out.write(open(d+f,'rb').read()); cuts[f]=[at0,at]
+    pack={f:base64.b64encode(open(d+f,'rb').read()).decode() for f in fs if f not in cuts}
+    json.dump({'cuts':cuts,'files':pack},open(P+f'packs/{i}.json','w'))
 h=open(A+'index.html').read().replace('<link rel="manifest" href="manifest.webmanifest">\n','').replace('<script src="app.js"></script>','<script src="app.js"></script>\n<script src="preview.js"></script>')
 open(P+'index.html','w').write(h)
-open(P+'preview.js','w').write('''// Test page only: each book comes as one packed file, opened on first use.
+open(P+'preview.js','w').write('''// Test page only: each book comes as one pair of packed files, opened on first use.
 const packs = {};
 load = async id => {
   if (!packs[id]){
     const mark = document.querySelector(`[data-id="${id}"] strong`), name = mark?.textContent;
     if (mark) mark.textContent = 'Opening...';
     try {
-      const raw = await (await fetch(`packs/${id}.json`)).json(), out = {};
-      for (const f in raw){
-        const bytes = Uint8Array.from(atob(raw[f]), c => c.charCodeAt(0));
-        out[f] = f === 'book.json' ? JSON.parse(new TextDecoder().decode(bytes)) : URL.createObjectURL(new Blob([bytes], { type: f.endsWith('.mp3') ? 'audio/mpeg' : 'image/jpeg' }));
+      const [pack, voice] = await Promise.all([
+        fetch(`packs/${id}.json`).then(r => r.json()), fetch(`packs/${id}.mp3`).then(r => r.blob())]), out = {};
+      for (const f in pack.files){
+        const bytes = Uint8Array.from(atob(pack.files[f]), c => c.charCodeAt(0));
+        out[f] = f === 'book.json' ? JSON.parse(new TextDecoder().decode(bytes)) : URL.createObjectURL(new Blob([bytes], { type: 'image/jpeg' }));
       }
+      for (const f in pack.cuts) out[f] = URL.createObjectURL(voice.slice(...pack.cuts[f], 'audio/mpeg'));
       packs[id] = out;
     } finally { if (mark) mark.textContent = name; }
   }
