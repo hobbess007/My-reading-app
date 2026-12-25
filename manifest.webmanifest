@@ -2,7 +2,7 @@
   "name": "My Story Shelf",
   "short_name": "Story Shelf",
   "description": "Classic picture books to read, with three questions at the end.",
-  "id": "./", "start_url": "./", "scope": "./",
+  "id": "/My-reading-app/", "start_url": "./", "scope": "./",
   "display": "fullscreen", "orientation": "any",
   "background_color": "#14545c", "theme_color": "#14545c",
   "icons": [

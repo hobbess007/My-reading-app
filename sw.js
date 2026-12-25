@@ -1,5 +1,5 @@
 // Keeps My Story Shelf working offline. Bump VERSION after changing any file.
-const VERSION = 'my-story-shelf-v2', BOOKS = 'my-story-shelf-books-1';
+const VERSION = 'my-story-shelf-v3', BOOKS = 'my-story-shelf-books-1';
 const FILES = ['./', './index.html', './style.css', './app.js', './manifest.webmanifest', './books/list.json', './audio/menu.mp3', './icon-192.png',
   './fonts/andika-latin-400-normal.woff2', './fonts/andika-latin-700-normal.woff2', './fonts/caprasimo-latin-400-normal.woff2'];
 const fresh = u => new Request(u, { cache: 'reload' });

@@ -231,3 +231,9 @@ async function saveBook(c, b){
 fetch('books/list.json').then(r => r.json()).then(l => { list = l; shelf(); if (live) saveBooks(); });
 try { navigator.storage?.persist?.(); } catch {}
 if (live) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+// Chrome says when the app can be installed; show a button then, because its own menu doesn't always list it.
+let offer = null;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); offer = e; $('install').hidden = false; });
+addEventListener('appinstalled', () => { $('install').hidden = true; });
+$('install').onclick = () => { $('install').hidden = true; offer?.prompt(); offer = null; };
