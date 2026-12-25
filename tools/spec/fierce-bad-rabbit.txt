@@ -1,0 +1,47 @@
+id: fierce-bad-rabbit
+src: 45265
+title: The Story of a Fierce Bad Rabbit
+by: Beatrix Potter
+year: 1906
+cover: frontis.jpg
+laid: yes
+@i008.jpg
+This is a fierce bad Rabbit; look at his savage whiskers, and his claws and his turned-up tail.
+@i013.jpg
+This is a nice gentle Rabbit. His mother has given him a carrot.
+@i016.jpg
+The bad Rabbit would like some carrot.
+@i019.jpg
+He doesn't say "Please." He takes it!
+@i022.jpg
+And he scratches the good Rabbit very badly.
+@i025.jpg
+The good Rabbit creeps away, and hides in a hole. It feels sad.
+@i029.jpg
+This is a man with a net.
+@i032.jpg
+He sees something sitting on a bench. He thinks it is a very funny bird!
+@i036.jpg
+He comes creeping up behind the trees.
+@i039.jpg
+And then he swings his net—Swoosh!
+@i042.jpg
+This is what happens—
+@i045.jpg
+But this is all he finds on the bench, when he rushes up with his net.
+@i049.jpg
+The good Rabbit peeps out of its hole,
+@i052.jpg
+And it sees the bad Rabbit tearing past—without any tail or whiskers!
+? What did the good Rabbit's mother give him? | i013.jpg:1 | 0
+A carrot
+A cabbage
+A red coat
+? What did the man with the net think the bad Rabbit was? | i032.jpg:1 | 1
+A very funny bird
+A fox
+A nice gentle dog
+? How did the bad Rabbit look when he ran away? | i052.jpg:1 | 2
+He had no tail or whiskers
+He was covered in mud
+He was wearing a hat

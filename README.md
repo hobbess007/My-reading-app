@@ -45,6 +45,6 @@ Books, all public domain in the United States, from Project Gutenberg:
 - The Dinky Ducklings, Lang Campbell (1928)
 - The Tale of Mr. Tod, Beatrix Potter (1912)
 
-A few lines are reworded to be gentler or to drop words that are offensive today.
+A few lines are reworded to be gentler or to drop words that are offensive today. In Fierce Bad Rabbit the gun is now a net, in the words and in five pictures (`tools/net.py`).
 
 Voice: Kokoro (Apache 2.0). Fonts: Andika and Caprasimo (SIL Open Font License).
