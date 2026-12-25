@@ -8,6 +8,7 @@ A reading app for kids: classic public domain picture books, a "Read to me" butt
 
 Books, all public domain in the United States, from Project Gutenberg:
 
+- The Story of a Fierce Bad Rabbit, Beatrix Potter (1906)
 - The Story of Miss Moppet, Beatrix Potter (1906)
 - Johnny Crow's Garden, L. Leslie Brooke (1903)
 - Johnny Crow's Party, L. Leslie Brooke (1907)
