@@ -90,3 +90,8 @@ footer{padding-top:24px;padding-bottom:14px}
 }
 @media(max-width:520px){#listen{font-size:19px}.turn{width:88px;height:58px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+#saving{margin:8px clamp(18px,4vw,48px) 0;color:#fff;font-size:18px}
+.wait .cover img{opacity:.45}.wait .cover::after{content:"Not saved yet";position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);background:var(--deep);color:#fff;font-size:15px;font-weight:700;padding:4px 12px;border-radius:99px;white-space:nowrap}
+.opening.wait .cover::after{content:"Opening..."}
+#tell{position:fixed;left:50%;bottom:40px;transform:translateX(-50%);margin:0;max-width:90vw;background:var(--page);color:var(--ink);font-size:23px;padding:16px 28px;border-radius:20px;box-shadow:0 8px 24px #0008;z-index:9}

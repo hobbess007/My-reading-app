@@ -1,5 +1,5 @@
 // Keeps My Story Shelf working offline. Bump VERSION after changing any file.
-const VERSION = 'my-story-shelf-v1', BOOKS = 'my-story-shelf-books-1';
+const VERSION = 'my-story-shelf-v2', BOOKS = 'my-story-shelf-books-1';
 const FILES = ['./', './index.html', './style.css', './app.js', './manifest.webmanifest', './books/list.json', './audio/menu.mp3', './icon-192.png',
   './fonts/andika-latin-400-normal.woff2', './fonts/andika-latin-700-normal.woff2', './fonts/caprasimo-latin-400-normal.woff2'];
 const fresh = u => new Request(u, { cache: 'reload' });
@@ -9,7 +9,7 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k.startsWith('my-story-shelf-') && k !== VERSION && k !== BOOKS) await caches.delete(k);
   await self.clients.claim();
 })()));
-// app.js saves the books themselves, a little at a time (see saveBooks there).
+// app.js saves the books themselves, a little at a time (see saveBooks there), never while this worker installs or activates.
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   e.respondWith((async () => {

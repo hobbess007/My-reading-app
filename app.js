@@ -59,12 +59,19 @@ function shelf(){
   const rows = [['Keep reading', list.filter(b => marks[b.id])]];
   LENGTHS.forEach(([name, max], i) => rows.push([name, list.filter(b => b.words < max && b.words >= (LENGTHS[i - 1]?.[1] || 0))]));
   $('books').innerHTML = rows.filter(r => r[1].length).map(([name, l]) => `<h2>${name}</h2><div class="row">${l.map(card).join('')}</div>`).join('');
-  $('shelf').scrollTop = scrolled;
+  $('shelf').scrollTop = scrolled; showSaved();
 }
 $('books').onclick = async e => {
   const b = e.target.closest('.book'); if (!b) return;
   scrolled = $('shelf').scrollTop;
-  book = await load(b.dataset.id);
+  const id = b.dataset.id;
+  // A book that isn't on the tablet yet needs the internet, which Samsung Kids can leave hanging: don't wait for ever.
+  const late = saved && !saved.has(id) ? new Promise((_, no) => setTimeout(no, 8000)) : new Promise(() => {});
+  b.classList.add('opening');
+  try { book = await Promise.race([load(id), late]); }
+  catch { return tell('This book isn’t on the tablet yet. Pick another one!'); }
+  finally { b.classList.remove('opening'); }
+  if ($('shelf').hidden) return;
   page = Math.min(marks[book.id] || 0, book.pages.length - 1);
   $('rtitle').textContent = book.title; show('reader'); draw();
 };
@@ -158,28 +165,69 @@ function done(){
   a.onclick = shelf; b.onclick = () => { page = 0; show('reader'); draw(); };
 }
 
-fetch('books/list.json').then(r => r.json()).then(l => { list = l; shelf(); });
-try { navigator.storage?.persist?.(); } catch {}
-if ('serviceWorker' in navigator && location.hostname.endsWith('github.io')) navigator.serviceWorker.register('sw.js').then(saveBooks);
+// ---- books kept on this tablet ----
+// saved = books that can be read without internet; null means we can't tell (the test page), so nothing is marked.
+const SHELF = 'my-story-shelf-books-1', live = 'serviceWorker' in navigator && location.hostname.endsWith('github.io');
+let saved = null, left = 0, stuck = false, saving = false;
 
-// Save the books on this device for reading without internet, one file at a time, starting with books already begun.
-// It carries on where it left off the next time the app opens. A book is saved again only when its version changes.
-async function saveBooks(){
-  try {
-    const c = await caches.open('my-story-shelf-books-1'), all = await (await fetch('books/list.json')).json();
-    for (const b of all.sort((x, y) => !!marks[y.id] - !!marks[x.id])){
-      const dir = `books/${b.id}/`, done = await c.match(dir + 'saved');
-      if (done && await done.text() === b.v) continue;
-      const res = await fetch(dir + 'book.json', { cache: 'reload' }), data = await res.clone().json();
-      const files = new Set(['cover.jpg', 'q1.mp3', 'q2.mp3', 'q3.mp3']);
-      for (const p of data.pages){ files.add(p.img); files.add(p.audio); }
-      const from = await c.match(dir + 'saving'), resume = from && await from.text() === b.v;
-      if (!resume){ for (const k of await c.keys()) if (k.url.includes(`/books/${b.id}/`)) await c.delete(k); await c.put(dir + 'saving', new Response(b.v)); }
-      for (const f of files) if (!await c.match(dir + f)){
-        const r = await fetch(dir + f, { cache: 'reload' }); if (!r.ok) throw r.status;
-        await c.put(dir + f, r);
-      }
-      await c.put(dir + 'book.json', res); await c.put(dir + 'saved', new Response(b.v));
-    }
-  } catch {}
+function tell(words){
+  $('tell').textContent = words; $('tell').hidden = false;
+  clearTimeout(tell.t); tell.t = setTimeout(() => { $('tell').hidden = true; }, 5000);
 }
+function showSaved(){
+  if (!saved) return;
+  for (const b of $('books').querySelectorAll('.book')) b.classList.toggle('wait', !saved.has(b.dataset.id));
+  $('saving').hidden = !left;
+  $('saving').textContent = `${list.length - left} of ${list.length} books are saved on this tablet. ` +
+    (stuck ? 'For the rest, open this app outside Samsung Kids, on Wi-Fi.' : 'Saving the rest now. Keep this app open.');
+}
+// Download one file completely, or give up after 30 seconds. "missing" means the site answered but had no such file.
+async function grab(u){
+  const stop = new AbortController(), t = setTimeout(() => stop.abort(), 30000);
+  try {
+    const r = await fetch(u, { cache: 'reload', signal: stop.signal });
+    if (!r.ok) throw 'missing';
+    return new Response(await r.blob(), { headers: { 'Content-Type': r.headers.get('Content-Type') || '' } });
+  } finally { clearTimeout(t); }
+}
+// Save every book, starting with books already begun. It carries on where it left off the next time.
+// A book is saved again only when its version changes, and the old copy stays until the new one can be reached.
+async function saveBooks(){
+  if (saving) return; saving = true;
+  try {
+    const c = await caches.open(SHELF), todo = [];
+    saved = new Set();
+    for (const b of list){
+      const done = await c.match(`books/${b.id}/saved`);
+      if (done) saved.add(b.id);
+      if (!done || await done.text() !== b.v) todo.push(b);
+    }
+    left = todo.length; stuck = !!left && stuck; showSaved();
+    todo.sort((x, y) => !!marks[y.id] - !!marks[x.id]);
+    for (const b of todo) try {
+      await saveBook(c, b); saved.add(b.id); left--; stuck = false; showSaved();
+    } catch (e) { if (e !== 'missing'){ stuck = true; break; } }   // one missing file must not hold up the other books
+  } catch {}
+  saving = false; if (left){ stuck = true; setTimeout(saveBooks, 60000); }
+  showSaved();
+}
+async function saveBook(c, b){
+  const dir = `books/${b.id}/`, res = await grab(dir + 'book.json'), data = await res.clone().json();
+  const files = new Set(['cover.jpg', 'q1.mp3', 'q2.mp3', 'q3.mp3']);
+  for (const p of data.pages){ files.add(p.img); files.add(p.audio); }
+  const from = await c.match(dir + 'saving');
+  if (!from || await from.text() !== b.v){
+    saved.delete(b.id); showSaved();
+    for (const k of await c.keys()) if (k.url.includes(`/books/${b.id}/`)) await c.delete(k);
+    await c.put(dir + 'saving', new Response(b.v));
+  }
+  const queue = [...files];
+  await Promise.all([1, 2, 3, 4].map(async () => {
+    for (let f; f = queue.shift();) if (!await c.match(dir + f)) await c.put(dir + f, await grab(dir + f));
+  }));
+  await c.put(dir + 'book.json', res); await c.put(dir + 'saved', new Response(b.v));
+}
+
+fetch('books/list.json').then(r => r.json()).then(l => { list = l; shelf(); if (live) saveBooks(); });
+try { navigator.storage?.persist?.(); } catch {}
+if (live) navigator.serviceWorker.register('sw.js').catch(() => {});
