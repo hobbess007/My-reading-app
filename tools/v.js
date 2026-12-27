@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');const {spawn}=require('child_process');(async()=>{const s=spawn('python3',['-m','http.server','8126','-d','/home/user/reader/app'],{stdio:'ignore'});await new Promise(r=>setTimeout(r,700));const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:800}});p.on('pageerror',e=>console.log('ERR',e.message));
+await p.addInitScript(()=>localStorage.setItem('ss_marks',JSON.stringify({'pied-piper':19,'mr-tod':12})));await p.goto('http://localhost:8126/');await p.waitForSelector('.book');await p.waitForTimeout(500);await p.screenshot({path:'/tmp/v1.png'});await p.click('[data-id=pied-piper]');await p.waitForTimeout(400);await p.screenshot({path:'/tmp/v2.png'});
+await b.close();s.kill()})()

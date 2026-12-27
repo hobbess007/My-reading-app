@@ -1,0 +1,1429 @@
+# pooh-01
+2 narrator | But I thought he was a boy?
+2 robin | So did I,
+2 narrator | Then you can’t call him Winnie?
+3 robin | I don’t.
+3 narrator | But you said—
+3 robin | He’s Winnie-ther-Pooh. Don’t you know what ’ther’ means?
+3 narrator | Ah, yes, now I do,
+4 robin | What about a story?
+4 narrator | What about a story?
+4 robin | Could you very sweetly tell Winnie-the-Pooh one?
+5 narrator | I suppose I could,
+5 narrator | What sort of stories does he like?
+5 robin | About himself. Because he’s that sort of Bear.
+5 narrator | Oh, I see.
+5 robin | So could you very sweetly?
+5 narrator | I’ll try,
+6 robin | What does ’under the name’ mean?
+7 narrator | It means he had the name over the door in gold letters, and
+7 robin | Winnie-the-Pooh wasn’t quite sure,
+7 pooh | Now I am,
+7 narrator | Then I will go on,
+9 pooh | That buzzing-noise means something.
+9 pooh | You don’t get a buzzing-noise like that, just buzzing and bu
+9 pooh | If there’s a buzzing-noise, somebody’s making a buzzing-nois
+10 pooh | And the only reason for being a bee that I know of is making
+10 pooh | And the only reason for making honey is so as I can eat it.
+14 pooh | Oh, help!
+15 pooh | If only I hadn’t—
+15 pooh | You see, what I meant to do,
+15 pooh | what I meant to do—
+16 pooh | Of course, it was rather—
+16 pooh | It all comes, I suppose,
+16 pooh | it all comes of liking honey so much. Oh, help!
+17 robin | Was that me?
+18 narrator | That was you.
+19 pooh | Good morning, Christopher Robin,
+19 robin | Good morning, Winnie-ther-Pooh,
+19 pooh | I wonder if you’ve got such a thing as a balloon about you?
+20 robin | A balloon?
+20 pooh | Yes, I just said to myself coming along: ‘I wonder if Christ
+20 robin | What do you want a balloon for?
+21 pooh | Honey!
+21 robin | But you don’t get honey with balloons!
+21 pooh | I do,
+23 robin | Which one would you like?
+23 pooh | It’s like this,
+23 pooh | When you go after honey with a balloon, the great thing is n
+24 robin | Wouldn’t they notice you underneath the balloon?
+25 pooh | They might or they might not,
+25 pooh | You never can tell with bees.
+25 pooh | I shall try to look like a small black cloud.
+25 pooh | That will deceive them.
+25 robin | Then you had better have the blue balloon,
+28 robin | Hooray!
+28 pooh | Isn’t that fine?
+28 pooh | What do I look like?
+28 robin | You look like a Bear holding on to a balloon,
+28 pooh | Not,
+28 pooh | —not like a small black cloud in a blue sky?
+29 robin | Not very much.
+29 pooh | Ah, well, perhaps from up here it looks different.
+29 pooh | And, as I say, you never can tell with bees.
+30 pooh | Christopher Robin!
+30 robin | Hallo!
+30 pooh | I think the bees suspect something!
+30 robin | What sort of thing?
+30 pooh | I don’t know.
+31 robin | Perhaps they think that you’re after their honey.
+31 pooh | It may be that.
+31 pooh | You never can tell with bees.
+31 pooh | Christopher Robin!
+31 robin | Yes?
+32 pooh | Have you an umbrella in your house?
+32 robin | I think so.
+32 pooh | I wish you would bring it out here, and walk up and down wit
+33 robin | Silly old Bear!
+33 pooh | Oh, there you are!
+33 pooh | I was beginning to get anxious.
+33 pooh | I have discovered that the bees are now definitely Suspiciou
+34 robin | Shall I put my umbrella up?
+34 pooh | Yes, but wait a moment.
+34 pooh | We must be practical.
+34 pooh | The important bee to deceive is the Queen Bee.
+34 pooh | Can you see which is the Queen Bee from down there?
+34 robin | No.
+34 pooh | A pity.
+36 pooh | How sweet to be a Cloud Floating in the Blue!
+37 pooh | Christopher—ow!—Robin,
+37 robin | Yes?
+38 pooh | I have just been thinking, and I have come to a very importa
+38 pooh | These are the wrong sort of bees.
+38 robin | Are they?
+38 pooh | Quite the wrong sort.
+38 pooh | So I should think they would make the wrong sort of honey, s
+38 robin | Would they?
+39 pooh | Yes. So I think I shall come down.
+39 robin | How?
+40 pooh | Christopher Robin, you must pop the balloon with your fishin
+40 pooh | Have you got your fishing-rod?
+40 robin | Of course I have,
+40 robin | But if I do that, it will spoil the balloon,
+40 pooh | But if you don’t,
+40 pooh | I shall have to let go, and that would spoil me.
+41 pooh | Ow!
+41 robin | Did I miss?
+41 pooh | You didn’t exactly miss,
+41 pooh | but you missed the balloon.
+42 robin | I’m so sorry,
+44 robin | Is that the end of the story?
+44 narrator | That’s the end of that one.
+44 narrator | There are others.
+44 robin | About Pooh and Me?
+44 narrator | And Piglet and Rabbit and all of you.
+44 narrator | Don’t you remember?
+44 robin | I do remember, and then when I try to remember, I forget.
+45 narrator | That day when Pooh and Piglet tried to catch the Heffalump—
+45 robin | They didn’t catch it, did they?
+45 narrator | No.
+45 robin | Pooh couldn’t, because he hasn’t any brain.
+45 robin | Did I catch it?
+45 narrator | Well, that comes into the story.
+46 robin | I do remember,
+46 robin | only Pooh doesn’t very well, so that’s why he likes having i
+46 robin | Because then it’s a real story and not just a remembering.
+46 narrator | That’s just how I feel,
+47 robin | Coming to see me have my bath?
+47 narrator | I might,
+48 robin | I didn’t hurt him when I missed, did I?
+48 narrator | Not a bit.
+# pooh-02
+4 pooh | Aha!
+4 pooh | If I know anything about anything, that hole means Rabbit,
+4 pooh | and Rabbit means Company,
+4 pooh | and Company means Food and Listening-to-Me-Humming and such
+5 pooh | Is anybody at home?
+5 pooh | What I said was, ‘Is anybody at home?’
+6 rabbit | No!
+6 rabbit | You needn’t shout so loud.
+6 rabbit | I heard you quite well the first time.
+6 pooh | Bother!
+6 pooh | Isn’t there anybody here at all?
+6 rabbit | Nobody.
+6 pooh | There must be somebody there, because somebody must have sai
+7 pooh | Hallo, Rabbit, isn’t that you?
+7 rabbit | No,
+7 pooh | But isn’t that Rabbit’s voice?
+7 rabbit | I don’t think so,
+7 rabbit | It isn’t meant to be.
+7 pooh | Oh!
+8 pooh | Well, could you very kindly tell me where Rabbit is?
+8 rabbit | He has gone to see his friend Pooh Bear, who is a great frie
+8 pooh | But this is Me!
+9 rabbit | What sort of Me?
+9 pooh | Pooh Bear.
+9 rabbit | Are you sure?
+9 pooh | Quite, quite sure,
+9 rabbit | Oh, well, then, come in.
+10 rabbit | You were quite right,
+10 rabbit | It is you.
+10 rabbit | Glad to see you.
+10 pooh | Who did you think it was?
+10 rabbit | Well, I wasn’t sure.
+11 rabbit | Honey or condensed milk with your bread?
+11 pooh | Both,
+11 pooh | But don’t bother about the bread, please.
+12 rabbit | Must you?
+12 pooh | Well,
+12 pooh | I could stay a little longer if it—if you—
+13 rabbit | As a matter of fact,
+13 rabbit | I was going out myself directly.
+13 pooh | Oh, well, then, I’ll be going on. Good-bye.
+13 rabbit | Well, good-bye, if you’re sure you won’t have any more.
+13 pooh | Is there any more?
+14 rabbit | No, there wasn’t.
+14 pooh | I thought not,
+14 pooh | Well, good-bye.
+14 pooh | I must be going on.
+16 pooh | Oh, help!
+16 pooh | I’d better go back.
+16 pooh | Oh, bother!
+16 pooh | I shall have to go on.
+16 pooh | I can’t do either!
+16 pooh | Oh, help and bother!
+17 rabbit | Hallo, are you stuck?
+17 pooh | N-no,
+17 pooh | Just resting and thinking and humming to myself.
+17 rabbit | Here, give us a paw.
+18 pooh | Ow!
+18 pooh | You’re hurting!
+18 rabbit | The fact is,
+18 rabbit | you’re stuck.
+18 pooh | It all comes,
+18 pooh | of not having front doors big enough.
+18 rabbit | It all comes,
+18 rabbit | of eating too much.
+19 rabbit | only I didn’t like to say anything,
+19 rabbit | that one of us was eating too much,
+19 rabbit | and I knew it wasn’t me,
+19 rabbit | Well, well, I shall go and fetch Christopher Robin.
+19 robin | Silly old Bear,
+20 pooh | I was just beginning to think,
+20 pooh | that Rabbit might never be able to use his front door again.
+20 pooh | And I should hate that,
+20 rabbit | So should I,
+20 robin | Use his front door again?
+20 robin | Of course he’ll use his front door again.
+20 rabbit | Good,
+21 robin | If we can’t pull you out, Pooh, we might push you back.
+21 pooh | You mean I’d never get out?
+22 rabbit | I mean,
+22 rabbit | that having got so far, it seems a pity to waste it.
+22 robin | Then there’s only one thing to be done,
+22 robin | We shall have to wait for you to get thin again.
+22 pooh | How long does getting thin take?
+23 robin | About a week, I should think.
+23 pooh | But I can’t stay here for a week!
+23 robin | You can stay here all right, silly old Bear.
+23 robin | It’s getting you out which is so difficult.
+23 rabbit | We’ll read to you,
+23 rabbit | And I hope it won’t snow,
+24 rabbit | And I say, old fellow, you’re taking up a good deal of room
+24 rabbit | Because, I mean, there they are—doing nothing—and it would b
+24 pooh | A week!
+24 pooh | What about meals?
+24 robin | I’m afraid no meals,
+24 robin | because of getting thin quicker.
+25 pooh | Then would you read a Sustaining Book, such as would help an
+26 robin | Now!
+27 pooh | Ow! ...
+27 pooh | Oh! ...
+27 pooh | Pop!
+28 robin | Silly old Bear!
+# pooh-03
+1 narrator | TRESPASSERS W
+3 robin | I’ve got two names,
+3 piglet | Well, there you are, that proves it,
+4 piglet | Hallo!
+4 piglet | what are you doing?
+4 pooh | Hunting,
+4 piglet | Hunting what?
+4 pooh | Tracking something,
+5 piglet | Tracking what?
+5 pooh | That’s just what I ask myself.
+5 pooh | I ask myself, What?
+5 piglet | What do you think you’ll answer?
+5 pooh | I shall have to wait until I catch up with it,
+5 pooh | Now, look there.
+5 pooh | What do you see there?
+6 piglet | Tracks,
+6 piglet | Paw-marks.
+6 piglet | Oh, Pooh!
+6 piglet | Do you think it’s a—a—a Woozle?
+6 pooh | It may be,
+6 pooh | Sometimes it is, and sometimes it isn’t.
+6 pooh | You never can tell with paw-marks.
+7 piglet | What’s the matter?
+7 pooh | It’s a very funny thing,
+7 pooh | but there seem to be two animals now.
+7 pooh | This—whatever-it-was—has been joined by another—whatever-it-
+7 pooh | Would you mind coming with me, Piglet, in case they turn out
+8 pooh | You mean, in case it really is two Woozles,
+11 pooh | Look!
+11 piglet | What?
+12 pooh | The tracks!
+12 pooh | A third animal has joined the other two!
+12 piglet | Pooh!
+12 piglet | Do you think it is another Woozle?
+12 pooh | No,
+12 pooh | because it makes different marks.
+12 pooh | It is either Two Woozles and one, as it might be, Wizzle, or
+14 pooh | Do you see, Piglet?
+14 pooh | Look at their tracks!
+14 pooh | Three, as it were, Woozles, and one, as it was, Wizzle.
+16 piglet | I think,
+16 piglet | I think that I have just remembered something.
+16 piglet | I have just remembered something that I forgot to do yesterd
+17 pooh | We’ll do it this afternoon, and I’ll come with you,
+17 piglet | It isn’t the sort of thing you can do in the afternoon,
+18 piglet | It’s a very particular morning thing, that has to be done in
+18 pooh | About twelve,
+18 piglet | Between, as I was saying, the hours of twelve and twelve fiv
+18 piglet | So, really, dear old Pooh, if you’ll excuse me—What’s that?
+19 pooh | It’s Christopher Robin,
+20 piglet | Ah, then you’ll be all right,
+20 piglet | You’ll be quite safe with him.
+20 piglet | Good-bye,
+21 robin | Silly old Bear,
+21 robin | what were you doing?
+21 robin | First you went round the spinney twice by yourself, and then
+21 pooh | Wait a moment,
+22 pooh | Yes,
+22 pooh | I see now,
+22 pooh | I have been Foolish and Deluded,
+22 pooh | and I am a Bear of No Brain at All.
+23 robin | You’re the Best Bear in All the World,
+23 pooh | Am I?
+23 pooh | Anyhow,
+23 pooh | it is nearly Luncheon Time.
+# pooh-04
+1 eeyore | Why?
+1 eeyore | Wherefore?
+1 eeyore | Inasmuch as which?
+2 eeyore | How do you do?
+2 pooh | And how are you?
+2 eeyore | Not very how,
+3 eeyore | I don’t seem to have felt at all how for a long time.
+3 pooh | Dear, dear,
+3 pooh | I’m sorry about that.
+3 pooh | Let’s have a look at you.
+4 pooh | Why, what’s happened to your tail?
+4 eeyore | What has happened to it?
+4 pooh | It isn’t there!
+4 eeyore | Are you sure?
+5 pooh | Well, either a tail is there or it isn’t there.
+5 pooh | You can’t make a mistake about it.
+5 pooh | And yours isn’t there!
+5 eeyore | Then what is?
+5 pooh | Nothing.
+6 eeyore | Let’s have a look,
+6 eeyore | I believe you’re right.
+7 pooh | Of course I’m right,
+7 eeyore | That Accounts for a Good Deal,
+7 eeyore | It Explains Everything. No Wonder.
+7 pooh | You must have left it somewhere,
+7 eeyore | Somebody must have taken it,
+7 eeyore | How Like Them,
+8 pooh | Eeyore,
+8 pooh | I, Winnie-the-Pooh, will find your tail for you.
+8 eeyore | Thank you, Pooh,
+8 eeyore | You’re a real friend,
+8 eeyore | Not like Some,
+11 pooh | And if anyone knows anything about anything,
+11 pooh | it’s Owl who knows something about something,
+11 pooh | or my name’s not Winnie-the-Pooh,
+11 pooh | Which it is,
+11 pooh | So there you are.
+14 pooh | Owl!
+14 pooh | I require an answer!
+14 pooh | It’s Bear speaking.
+14 owl | Hallo, Pooh,
+15 owl | How’s things?
+15 pooh | Terrible and Sad,
+15 pooh | because Eeyore, who is a friend of mine, has lost his tail.
+15 pooh | And he’s Moping about it.
+15 pooh | So could you very kindly tell me how to find it for him?
+15 owl | Well,
+15 owl | the customary procedure in such cases is as follows.
+15 pooh | What does Crustimoney Proseedcake mean?
+16 pooh | For I am a Bear of Very Little Brain, and long words Bother
+16 owl | It means the Thing to Do.
+16 pooh | As long as it means that, I don’t mind,
+16 owl | The thing to do is as follows.
+16 owl | First, Issue a Reward. Then—
+16 pooh | Just a moment,
+17 pooh | What do we do to this—what you were saying?
+17 pooh | You sneezed just as you were going to tell me.
+17 owl | I didn’t sneeze.
+17 pooh | Yes, you did, Owl.
+17 owl | Excuse me, Pooh, I didn’t.
+17 owl | You can’t sneeze without knowing it.
+17 pooh | Well, you can’t know it without something having been sneeze
+17 owl | What I said was, ‘First Issue a Reward’.
+17 pooh | You’re doing it again,
+18 owl | A Reward!
+18 owl | We write a notice to say that we will give a large something
+18 pooh | I see, I see,
+18 pooh | Talking about large somethings,
+18 pooh | I generally have a small something about now—about this time
+18 pooh | just a mouthful of condensed milk or whatnot, with perhaps a
+19 owl | Well, then,
+19 owl | we write out this notice, and we put it up all over the fore
+19 pooh | A lick of honey,
+19 pooh | or—or not, as the case may be.
+20 owl | It was he who wrote the ones on my front door for me.
+20 owl | Did you see them, Pooh?
+21 owl | Yes
+21 owl | No
+21 owl | Yes, yes,
+21 owl | No, not at all,
+21 owl | Didn’t you see them?
+21 owl | Come and look at them now.
+22 owl | Handsome bell-rope, isn’t it?
+23 pooh | It reminds me of something,
+23 pooh | but I can’t think what.
+23 pooh | Where did you get it?
+23 owl | I just came across it in the Forest.
+23 owl | It was hanging over a bush, and I thought at first somebody
+24 pooh | Owl,
+24 pooh | you made a mistake.
+24 pooh | Somebody did want it.
+24 owl | Who?
+24 pooh | Eeyore. My dear friend Eeyore.
+24 pooh | He was—he was fond of it.
+24 owl | Fond of it?
+24 pooh | Attached to it,
+26 pooh | I,
+26 pooh | At a quarter to two (Only it was quarter to eleven really),
+# pooh-05
+1 robin | I saw a Heffalump to-day, Piglet.
+1 piglet | What was it doing?
+1 robin | Just lumping along,
+1 robin | I don’t think it saw me.
+1 piglet | I saw one once,
+2 piglet | At least, I think I did,
+2 piglet | Only perhaps it wasn’t.
+2 pooh | So did I,
+2 robin | You don’t often see them,
+2 piglet | Not now,
+2 pooh | Not at this time of year,
+4 piglet | If you see what I mean, Pooh,
+4 pooh | It’s just what I think myself, Piglet,
+4 piglet | But, on the other hand, Pooh, we must remember,
+4 pooh | Quite true, Piglet, although I had forgotten it for the mome
+5 pooh | Piglet, I have decided something.
+5 piglet | What have you decided, Pooh?
+5 pooh | I have decided to catch a Heffalump.
+5 narrator | How?
+5 narrator | Pooh, you couldn’t!
+6 pooh | I shall do it,
+6 pooh | by means of a trap.
+6 pooh | And it must be a Cunning Trap, so you will have to help me,
+6 piglet | Pooh,
+6 piglet | I will.
+6 piglet | How shall we do it?
+6 pooh | That’s just it. How?
+7 piglet | Why?
+7 pooh | Why what?
+7 piglet | Why would he fall in?
+11 pooh | But then he would see us digging it,
+11 piglet | Not if he was looking at the sky.
+11 pooh | He would Suspect,
+11 pooh | if he happened to look down.
+11 pooh | It isn’t as easy as I thought.
+11 pooh | I suppose that’s why Heffalumps hardly ever get caught.
+11 piglet | That must be it,
+12 pooh | If only I could think of something!
+12 pooh | Suppose,
+12 pooh | you wanted to catch me, how would you do it?
+13 piglet | Well,
+13 piglet | I should do it like this.
+13 piglet | I should make a Trap, and I should put a Jar of Honey in the
+14 pooh | And I would go in after it,
+14 pooh | only very carefully so as not to hurt myself, and I would ge
+15 piglet | Yes, well never mind about that.
+15 piglet | There you would be, and there I should catch you.
+15 piglet | Now the first thing to think of is, What do Heffalumps like?
+15 piglet | I should think acorns, shouldn’t you?
+15 piglet | We’ll get a lot of—I say, wake up, Pooh!
+16 piglet | All right, honey then,
+16 pooh | All right, haycorns.
+16 piglet | Honey,
+17 piglet | I’ll dig the pit, while you go and get the honey.
+17 pooh | Very well,
+19 pooh | But you never can tell,
+19 pooh | I remember my uncle saying once that he had seen cheese just
+19 pooh | Yes,
+19 pooh | it is.
+19 pooh | No doubt about that.
+19 pooh | And honey, I should say, right down to the bottom of the jar
+20 pooh | somebody put cheese in at the bottom just for a joke.
+20 pooh | Perhaps I had better go a little further ... just in case ..
+20 pooh | I was right.
+20 pooh | It is honey, right the way down.
+21 piglet | Got it?
+21 pooh | Yes, but it isn’t quite a full jar,
+21 piglet | No, it isn’t!
+22 pooh | Yes.
+23 piglet | Well, good night, Pooh,
+23 piglet | And we meet at six o’clock to-morrow morning by the Pine Tre
+23 pooh | Six o’clock, Piglet.
+23 pooh | And have you got any string?
+23 piglet | No. Why do you want string?
+24 pooh | To lead them home with.
+24 piglet | Oh! ... I think Heffalumps come if you whistle.
+24 pooh | Some do and some don’t.
+24 pooh | You never can tell with Heffalumps.
+24 pooh | Well, good night!
+24 piglet | Good night!
+25 pooh | That’s funny,
+25 pooh | I know I had a jar of honey there.
+28 pooh | Bother!
+28 pooh | It all comes of trying to be kind to Heffalumps.
+29 narrator | Very good honey this, I don’t know when I’ve tasted better,
+32 pooh | Bother!
+32 pooh | A Heffalump has been eating it!
+32 pooh | Oh, no, I did. I forgot.
+33 piglet | Oh!
+33 piglet | Yes,
+33 piglet | Quite so.
+33 narrator | Heffalumps.
+38 piglet | Oh, dear, oh, dear, oh, dear!
+39 pooh | Bother!
+39 pooh | Oh, help!
+39 pooh | Ow!
+41 piglet | Help, help!
+41 piglet | a Heffalump, a Horrible Heffalump!
+41 piglet | Help, help, a Herrible Hoffalump!
+41 piglet | Hoff, Hoff, a Hellible Horralump!
+41 piglet | Holl, Holl, a Hoffable Hellerump!
+42 robin | Whatever’s the matter, Piglet?
+42 piglet | Heff,
+42 piglet | a Heff—a Heff—a Heffalump.
+42 robin | Where?
+42 piglet | Up there,
+43 robin | What did it look like?
+43 piglet | Like—like—It had the biggest head you ever saw, Christopher
+43 piglet | A great enormous thing, like—like nothing.
+43 piglet | A huge big—well, like a—I don’t know—like an enormous big no
+43 piglet | Like a jar.
+43 robin | Well,
+43 robin | I shall go and look at it.
+44 piglet | I can hear it, can’t you?
+44 robin | I can hear something,
+45 piglet | There!
+45 piglet | Isn’t it awful?
+46 robin | Oh, Bear!
+46 robin | How I do love you!
+46 pooh | So do I,
+# pooh-06
+1 eeyore | Pathetic,
+1 eeyore | That’s what it is. Pathetic.
+2 eeyore | As I thought,
+2 eeyore | No better from this side.
+2 eeyore | But nobody minds. Nobody cares.
+2 eeyore | Pathetic, that’s what it is.
+2 pooh | Good morning, Eeyore,
+3 eeyore | Good morning, Pooh Bear,
+3 eeyore | If it is a good morning,
+3 eeyore | Which I doubt,
+3 pooh | Why, what’s the matter?
+3 eeyore | Nothing, Pooh Bear, nothing.
+3 eeyore | We can’t all, and some of us don’t.
+3 eeyore | That’s all there is to it.
+3 pooh | Can’t all what?
+4 eeyore | Gaiety. Song-and-dance. Here we go round the mulberry bush.
+4 pooh | Oh!
+4 pooh | What mulberry bush is that?
+4 eeyore | Bon-hommy,
+4 eeyore | French word meaning bonhommy,
+4 eeyore | I’m not complaining, but There It Is.
+6 pooh | Cottleston, Cottleston, Cottleston Pie.
+7 pooh | Cottleston, Cottleston, Cottleston Pie.
+8 pooh | Cottleston, Cottleston, Cottleston Pie.
+9 eeyore | That’s right,
+9 eeyore | Sing. Umty-tiddly, umty-too.
+9 eeyore | Here we go gathering Nuts and May. Enjoy yourself.
+9 pooh | I am,
+9 eeyore | Some can,
+9 pooh | Why, what’s the matter?
+9 eeyore | Is anything the matter?
+9 pooh | You seem so sad, Eeyore.
+10 eeyore | Sad? Why should I be sad?
+10 eeyore | It’s my birthday.
+10 eeyore | The happiest day of the year.
+10 pooh | Your birthday?
+10 eeyore | Of course it is.
+10 eeyore | Can’t you see?
+10 eeyore | Look at all the presents I have had.
+10 eeyore | Look at the birthday cake.
+10 eeyore | Candles and pink sugar.
+11 pooh | Presents?
+11 pooh | Birthday cake?
+11 pooh | Where?
+11 eeyore | Can’t you see them?
+11 pooh | No,
+11 eeyore | Neither can I,
+11 eeyore | Joke,
+11 eeyore | Ha ha!
+12 pooh | But is it really your birthday?
+12 eeyore | It is.
+12 pooh | Oh! Well, Many happy returns of the day, Eeyore.
+12 eeyore | And many happy returns to you, Pooh Bear.
+12 pooh | But it isn’t my birthday.
+12 eeyore | No, it’s mine.
+13 pooh | But you said ‘Many happy returns’—
+13 eeyore | Well, why not?
+13 eeyore | You don’t always want to be miserable on my birthday, do you
+13 pooh | Oh, I see,
+13 eeyore | It’s bad enough,
+13 eeyore | being miserable myself, what with no presents and no cake an
+14 pooh | Stay there!
+15 pooh | Hallo, Piglet,
+15 piglet | Hallo, Pooh,
+15 pooh | What are you trying to do?
+15 piglet | I was trying to reach the knocker,
+16 pooh | I just came round—
+16 pooh | Let me do it for you,
+16 pooh | I have just seen Eeyore,
+16 pooh | and poor Eeyore is in a Very Sad Condition, because it’s his
+17 piglet | But Pooh,
+17 piglet | it’s your own house!
+17 pooh | Oh!
+17 pooh | So it is,
+17 pooh | Well, let’s go in.
+18 pooh | I’m giving this to Eeyore,
+18 pooh | as a present.
+18 pooh | What are you going to give?
+18 piglet | Couldn’t I give it too?
+19 piglet | From both of us?
+19 pooh | No,
+19 pooh | That would not be a good plan.
+19 piglet | All right, then, I’ll give him a balloon.
+19 piglet | I’ve got one left from my party.
+19 piglet | I’ll go and get it now, shall I?
+19 pooh | That, Piglet, is a very good idea.
+19 pooh | It is just what Eeyore wants to cheer him up.
+19 pooh | Nobody can be uncheered with a balloon.
+21 pooh | Now then, Pooh, time for a little something.
+22 pooh | Dear, dear,
+22 pooh | I didn’t know it was as late as that.
+22 pooh | Lucky I brought this with me,
+22 pooh | Many a bear going out on a warm day like this would never ha
+23 pooh | Now let me see,
+23 pooh | where was I going?
+23 pooh | Ah, yes, Eeyore.
+24 pooh | Bother!
+24 pooh | What shall I do?
+24 pooh | I must give him something.
+24 pooh | Well, it’s a very nice pot, even if there’s no honey in it,
+25 pooh | Good morning, Owl,
+25 owl | Good morning, Pooh,
+25 pooh | Many happy returns of Eeyore’s birthday,
+25 owl | Oh, is that what it is?
+25 pooh | What are you giving him, Owl?
+26 owl | What are you giving him, Pooh?
+26 pooh | I’m giving him a Useful Pot to Keep Things In, and I wanted
+26 owl | Is this it?
+26 pooh | Yes, and I wanted to ask you—
+26 owl | Somebody has been keeping honey in it,
+27 pooh | You can keep anything in it,
+27 pooh | It’s Very Useful like that.
+27 pooh | And I wanted to ask you—
+27 owl | You ought to write ‘A Happy Birthday’ on it.
+27 pooh | That was what I wanted to ask you,
+27 pooh | Because my spelling is Wobbly.
+27 pooh | It’s good spelling but it Wobbles, and the letters get in th
+28 owl | It’s a nice pot,
+28 owl | Couldn’t I give it too?
+28 owl | From both of us?
+28 pooh | No,
+28 pooh | That would not be a good plan.
+28 pooh | Now I’ll just wash it first, and then you can write on it.
+29 narrator | birthday.
+29 owl | Can you read, Pooh?
+29 owl | There’s a notice about knocking and ringing outside my door,
+29 owl | Could you read it?
+29 pooh | Christopher Robin told me what it said, and then I could.
+30 owl | Well, I’ll tell you what this says, and then you’ll be able
+30 owl | I’m just saying ‘A Happy Birthday’,
+31 pooh | It’s a nice long one,
+31 owl | Well, actually, of course, I’m saying ‘A Very Happy Birthday
+31 pooh | Oh, I see,
+34 piglet | Well, even if I’m in the moon, I needn’t be face downwards a
+35 piglet | Well, that’s funny,
+35 piglet | I wonder what that bang was.
+35 piglet | I couldn’t have made such a noise just falling down.
+35 piglet | And where’s my balloon?
+35 piglet | And what’s that small piece of damp rag doing?
+35 piglet | Oh, dear!
+36 piglet | Oh, dear, oh, dearie, dearie, dear!
+36 piglet | Well, it’s too late now.
+36 piglet | I can’t go back, and I haven’t another balloon, and perhaps
+37 piglet | Good morning, Eeyore,
+37 eeyore | Good morning, Little Piglet,
+37 eeyore | If it is a good morning,
+37 eeyore | Which I doubt,
+37 eeyore | Not that it matters,
+37 piglet | Many happy returns of the day,
+38 eeyore | Just say that again,
+38 piglet | Many hap—
+38 eeyore | Wait a moment.
+38 eeyore | I did this yesterday,
+38 eeyore | It’s quite easy.
+39 piglet | Many happy returns of the day,
+39 eeyore | Meaning me?
+39 piglet | Of course, Eeyore.
+39 eeyore | My birthday?
+39 piglet | Yes.
+40 eeyore | Me having a real birthday?
+40 piglet | Yes, Eeyore, and I’ve brought you a present.
+40 eeyore | I must have that in the other ear,
+40 eeyore | Now then.
+41 piglet | A present,
+41 eeyore | Meaning me again?
+41 piglet | Yes.
+41 eeyore | My birthday still?
+41 piglet | Of course, Eeyore.
+41 eeyore | Me going on having a real birthday?
+42 piglet | Yes, Eeyore, and I brought you a balloon.
+42 eeyore | Balloon?
+42 eeyore | You did say balloon?
+42 eeyore | One of those big coloured things you blow up?
+42 eeyore | Gaiety, song-and-dance, here we are and there we are?
+42 piglet | Yes, but I’m afraid—I’m very sorry, Eeyore—but when I was ru
+42 eeyore | Dear, dear, how unlucky!
+43 piglet | No, but I—I—oh, Eeyore, I burst the balloon!
+43 eeyore | My balloon?
+43 eeyore | My birthday balloon?
+43 piglet | Yes, Eeyore,
+44 piglet | Here it is.
+44 piglet | With—with many happy returns of the day.
+44 eeyore | Is this it?
+44 eeyore | My present?
+44 eeyore | The balloon?
+44 piglet | Yes.
+45 eeyore | Thank you, Piglet,
+45 eeyore | You don’t mind my asking,
+45 eeyore | but what colour was this balloon when it—when it was a ballo
+45 piglet | Red.
+45 eeyore | I just wondered....
+45 eeyore | Red,
+45 eeyore | My favourite colour....
+45 eeyore | How big was it?
+45 piglet | About as big as me.
+45 eeyore | I just wondered....
+46 eeyore | My favourite size. Well, well.
+46 pooh | Many happy returns of the day,
+47 eeyore | Thank you, Pooh, I’m having them,
+47 pooh | I’ve brought you a little present,
+47 eeyore | I’ve had it,
+48 pooh | It’s a Useful Pot,
+48 pooh | Here it is.
+48 pooh | And it’s got ‘A Very Happy Birthday with love from Pooh’ wri
+48 pooh | That’s what all that writing is.
+48 pooh | And it’s for putting things in. There!
+48 eeyore | Why!
+49 eeyore | I believe my Balloon will just go into that Pot!
+49 pooh | Oh, no, Eeyore,
+49 pooh | Balloons are much too big to go into Pots.
+49 pooh | What you do with a balloon is, you hold the balloon—
+49 eeyore | Not mine,
+49 eeyore | Look, Piglet!
+50 pooh | So it does!
+50 pooh | It goes in!
+50 piglet | So it does!
+50 piglet | And it comes out!
+51 eeyore | Doesn’t it?
+51 eeyore | It goes in and out like anything.
+51 pooh | I’m very glad,
+51 pooh | that I thought of giving you a Useful Pot to put things in.
+51 piglet | I’m very glad,
+51 piglet | that I thought of giving you Something to put in a Useful Po
+52 robin | And didn’t I give him anything?
+52 narrator | Of course you did,
+52 narrator | You gave him—don’t you remember—a little—a little—
+52 robin | I gave him a box of paints to paint things with.
+52 narrator | That was it.
+53 robin | Why didn’t I give it to him in the morning?
+53 narrator | You were so busy getting his party ready for him.
+53 narrator | He had a cake with icing on the top, and three candles, and
+53 robin | Yes, I remember,
+# pooh-07
+1 pooh | How did they come here?
+1 robin | In the Usual Way, if you know what I mean, Pooh,
+1 pooh | Oh!
+2 pooh | In the Usual Way. Ah!
+2 rabbit | What I don’t like about it is this,
+2 rabbit | Here are we—you, Pooh, and you, Piglet, and Me—and suddenly—
+2 pooh | And Eeyore,
+3 rabbit | And Eeyore—and then suddenly—
+3 pooh | And Owl,
+3 rabbit | And Owl—and then all of a sudden—
+3 pooh | Oh, and Eeyore,
+3 pooh | I was forgetting him.
+3 rabbit | Here—we—are,
+3 rabbit | all—of—us, and then, suddenly, we wake up one morning and, w
+3 rabbit | We find a Strange Animal among us.
+4 piglet | Sixteen,
+4 rabbit | Seventeen, isn’t it?
+4 rabbit | And one more for a handkerchief—that’s eighteen.
+4 rabbit | Eighteen pockets in one suit!
+4 rabbit | I haven’t time.
+5 pooh | I make it fifteen.
+5 rabbit | What?
+5 pooh | Fifteen.
+5 rabbit | Fifteen what?
+5 pooh | Your family.
+5 rabbit | What about them?
+6 rabbit | Did I?
+6 pooh | Yes, you said—
+6 piglet | Never mind, Pooh,
+6 rabbit | The question is, What are we to do about Kanga?
+6 pooh | Oh, I see,
+7 rabbit | The best way,
+7 rabbit | would be this.
+7 rabbit | The best way would be to steal Baby Roo and hide him, and th
+7 pooh | Aha!
+7 pooh | Aha! Aha! ...
+7 pooh | Of course,
+7 pooh | we could say ‘Aha!’ even if we hadn’t stolen Baby Roo.
+7 rabbit | Pooh,
+7 rabbit | you haven’t any brain.
+8 pooh | I know,
+8 rabbit | We say ‘Aha!’ so that Kanga knows that we know where Baby Ro
+9 pooh | I suppose it’s just practice,
+9 pooh | I wonder if Kanga will have to practise too so as to underst
+9 piglet | There’s just one thing,
+9 piglet | I was talking to Christopher Robin, and he said that a Kanga
+10 rabbit | Piglet,
+10 rabbit | you haven’t any pluck.
+10 piglet | It is hard to be brave,
+10 piglet | when you’re only a Very Small Animal.
+11 rabbit | It is because you are a very small animal that you will be U
+12 pooh | What about me?
+13 pooh | I suppose I shan’t be useful?
+13 piglet | Never mind, Pooh,
+13 piglet | Another time perhaps.
+13 rabbit | Without Pooh,
+13 rabbit | the adventure would be impossible.
+13 piglet | Oh!
+13 pooh | Impossible without Me!
+13 pooh | That sort of Bear.
+14 rabbit | Now listen all of you,
+18 piglet | And—Afterwards?
+18 rabbit | How do you mean?
+18 piglet | When Kanga does Discover the Difference?
+18 rabbit | Then we all say ‘Aha!’
+19 piglet | All three of us?
+19 rabbit | Yes.
+19 piglet | Oh!
+19 rabbit | Why, what’s the trouble, Piglet?
+19 piglet | Nothing,
+19 piglet | as long as we all three say it.
+19 piglet | As long as we all three say it,
+19 piglet | I don’t mind,
+19 piglet | but I shouldn’t care to say ‘Aha!’ by myself.
+19 piglet | It wouldn’t sound nearly so well.
+20 piglet | you are quite sure about what you said about the winter mont
+20 rabbit | The winter months?
+20 piglet | Yes, only being Fierce in the Winter Months.
+20 rabbit | Oh, yes, yes, that’s all right. Well, Pooh?
+20 rabbit | You see what you have to do?
+20 pooh | No,
+20 pooh | Not yet,
+20 pooh | What do I do?
+21 rabbit | Well, you just have to talk very hard to Kanga so as she doe
+21 pooh | Oh! What about?
+21 rabbit | Anything you like.
+21 pooh | You mean like telling her a little bit of poetry or somethin
+21 rabbit | That’s it,
+21 rabbit | Splendid.
+21 rabbit | Now come along.
+22 kanga | Just one more jump, dear, and then we must go home.
+22 pooh | Good afternoon, Kanga.
+23 kanga | Good afternoon, Pooh.
+23 roo | Look at me jumping,
+23 pooh | Hallo, Roo, my little fellow!
+23 kanga | We were just going home,
+23 kanga | Good afternoon, Rabbit.
+23 kanga | Good afternoon, Piglet.
+24 rabbit | Good afternoon,
+24 rabbit | Hallo, Roo,
+24 pooh | Oh, Kanga,
+24 pooh | I don’t know if you are interested in Poetry at all?
+25 kanga | Hardly at all,
+25 pooh | Oh!
+25 kanga | Roo, dear, just one more jump and then we must go home.
+25 rabbit | Go on,
+25 pooh | Talking of Poetry,
+25 pooh | I made up a little piece as I was coming along.
+26 kanga | Fancy!
+26 kanga | Now Roo, dear—
+26 rabbit | You’ll like this piece of poetry,
+26 piglet | You’ll love it,
+26 rabbit | You must listen very carefully,
+26 piglet | So as not to miss any of it,
+26 kanga | Oh, yes,
+27 rabbit | How did it go, Pooh?
+32 kanga | Yes, it is, isn’t it?
+32 kanga | Just one more jump, Roo, dear, and then we really must be go
+32 pooh | Talking of Poetry,
+32 pooh | have you ever noticed that tree right over there?
+32 kanga | Where?
+33 kanga | Now, Roo—
+33 pooh | Right over there,
+33 kanga | No,
+33 kanga | Now jump in, Roo, dear, and we’ll go home.
+33 rabbit | You ought to look at that tree right over there,
+33 rabbit | Shall I lift you in, Roo?
+33 pooh | I can see a bird in it from here,
+34 pooh | Or is it a fish?
+34 rabbit | You ought to see that bird from here,
+34 rabbit | Unless it’s a fish.
+34 piglet | It isn’t a fish, it’s a bird,
+34 rabbit | So it is,
+34 pooh | Is it a starling or a blackbird?
+34 rabbit | That’s the whole question,
+35 rabbit | Is it a blackbird or a starling?
+35 rabbit | In you go, Roo!
+35 kanga | Why, where’s Rabbit?
+36 kanga | Are you all right, Roo, dear?
+36 pooh | Rabbit had to go away,
+36 pooh | I think he thought of something he had to go and see about s
+36 kanga | And Piglet?
+36 pooh | I think Piglet thought of something at the same time. Sudden
+37 kanga | Well, we must be getting home,
+37 kanga | Good-bye, Pooh.
+37 pooh | I wish I could jump like that,
+37 pooh | Some can and some can’t.
+37 pooh | That’s how it is.
+38 piglet | If this is flying I shall never really take to it.
+38 piglet | Ooooooo!
+38 piglet | Ow!
+39 piglet | Ooooooo-ow, Ooooooo-ow, Ooooooo-ow
+39 kanga | If they are having a joke with me, I will have a joke with t
+40 kanga | Now then, Roo, dear,
+40 kanga | Bed-time.
+40 piglet | Aha!
+40 piglet | Aha!
+40 kanga | Bath first,
+41 piglet | Aha!
+42 kanga | I am not at all sure,
+42 kanga | that it wouldn’t be a good idea to have a cold bath this eve
+42 kanga | Would you like that, Roo, dear?
+42 piglet | Kanga, I see that the time has come to spleak painly.
+43 kanga | Funny little Roo,
+43 piglet | I am not Roo,
+43 piglet | I am Piglet!
+43 kanga | Yes, dear, yes,
+43 kanga | And imitating Piglet’s voice too!
+43 kanga | So clever of him,
+43 kanga | What will he be doing next?
+44 piglet | Can’t you see?
+44 piglet | Haven’t you got eyes?
+44 piglet | Look at me!
+44 kanga | I am looking, Roo, dear,
+44 kanga | And you know what I told you yesterday about making faces.
+44 kanga | If you go on making faces like Piglet’s, you will grow up to
+44 kanga | Now then, into the bath, and don’t let me have to speak to y
+45 piglet | Ow!
+45 piglet | Let me out! I’m Piglet!
+45 kanga | Don’t open the mouth, dear, or the soap goes in,
+45 kanga | There!
+45 kanga | What did I tell you?
+46 piglet | You—you—you did it on purpose,
+46 kanga | That’s right, dear, don’t say anything,
+46 kanga | Now,
+46 kanga | there’s your medicine, and then bed.
+47 piglet | W-w-what medicine?
+47 kanga | To make you grow big and strong, dear.
+47 kanga | You don’t want to grow up small and weak like Piglet, do you
+47 kanga | Come in,
+48 piglet | Christopher Robin, Christopher Robin!
+48 piglet | Tell Kanga who I am!
+48 piglet | She keeps saying I’m Roo.
+48 piglet | I’m not Roo, am I?
+48 robin | You can’t be Roo,
+48 robin | because I’ve just seen Roo playing in Rabbit’s house.
+48 kanga | Well!
+49 kanga | Fancy that! Fancy my making a mistake like that.
+49 piglet | There you are!
+49 piglet | I told you so. I’m Piglet.
+49 robin | Oh, you’re not Piglet,
+49 robin | I know Piglet well, and he’s quite a different colour.
+51 kanga | I knew it wasn’t Piglet,
+51 kanga | I wonder who it can be.
+51 robin | Perhaps it’s some relation of Pooh’s,
+51 robin | What about a nephew or an uncle or something?
+51 robin | I shall call it Pootel,
+51 robin | Henry Pootel for short.
+# pooh-08
+2 pooh | Sing Ho! for the life of a Bear.
+2 pooh | That’s a very good start for a song, but what about the seco
+2 pooh | Ho,
+2 pooh | Perhaps it would be better,
+2 pooh | if I sang Hi for the life of a Bear.
+3 pooh | Very well, then,
+3 pooh | I shall sing that first line twice, and perhaps if I sing it
+5 pooh | and if I go on singing it much longer,
+5 pooh | it will be time for the little something, and then the last
+6 pooh | Good-morning, Christopher Robin,
+7 robin | Hallo, Pooh Bear.
+7 robin | I can’t get this boot on.
+7 pooh | That’s bad,
+7 robin | Do you think you could very kindly lean against me, ’cos I k
+8 pooh | And that’s that,
+8 pooh | What do we do next?
+8 robin | We are all going on an Expedition,
+8 robin | Thank you, Pooh.
+8 pooh | Going on an Expotition?
+8 pooh | I don’t think I’ve ever been on one of those.
+8 pooh | Where are we going to on this Expotition?
+9 robin | Expedition, silly old Bear.
+9 robin | It’s got an ’x’ in it.
+9 pooh | Oh!
+9 pooh | I know.
+9 robin | We’re going to discover the North Pole.
+9 pooh | Oh!
+9 pooh | What is the North Pole?
+9 robin | It’s just a thing you discover,
+10 pooh | Oh! I see,
+10 pooh | Are bears any good at discovering it?
+10 robin | Of course they are.
+10 robin | And Rabbit and Kanga and all of you.
+10 robin | It’s an Expedition.
+10 robin | That’s what an Expedition means.
+10 robin | A long line of everybody.
+10 robin | You’d better tell the others to get ready, while I see if my
+10 robin | And we must all bring Provisions.
+11 pooh | Bring what?
+11 robin | Things to eat.
+11 pooh | Oh!
+11 pooh | I thought you said Provisions.
+11 pooh | I’ll go and tell them.
+12 pooh | Hallo, Rabbit,
+12 pooh | is that you?
+12 rabbit | Let’s pretend it isn’t,
+12 rabbit | and see what happens.
+12 pooh | I’ve got a message for you.
+12 rabbit | I’ll give it to him.
+13 pooh | We’re all going on an Expotition with Christopher Robin!
+13 rabbit | What is it when we’re on it?
+13 pooh | A sort of boat, I think,
+13 rabbit | Oh! that sort.
+13 pooh | Yes. And we’re going to discover a Pole or something.
+14 rabbit | We are, are we?
+14 pooh | Yes. And we’ve got to bring Pro—things to eat with us.
+14 pooh | In case we want to eat them.
+14 pooh | Now I’m going down to Piglet’s.
+14 pooh | Tell Kanga, will you?
+16 narrator | it
+16 pooh | Oh! Piglet,
+16 pooh | we’re going on an Expotition, all of us, with things to eat.
+16 pooh | To discover something.
+17 piglet | To discover what?
+17 pooh | Oh! just something.
+17 piglet | Nothing fierce?
+17 pooh | Christopher Robin didn’t say anything about fierce.
+17 pooh | He just said it had an ’x’.
+17 piglet | It isn’t their necks I mind,
+17 piglet | It’s their teeth.
+17 piglet | But if Christopher Robin is coming I don’t mind anything.
+18 rabbit | I didn’t ask them,
+18 rabbit | They just came.
+18 rabbit | They always do.
+18 rabbit | They can march at the end, after Eeyore.
+19 eeyore | What I say,
+19 eeyore | is that it’s unsettling.
+19 eeyore | I didn’t want to come on this Expo—what Pooh said.
+19 eeyore | I only came to oblige.
+19 eeyore | But here I am; and if I am the end of the Expo—what we’re ta
+19 eeyore | But if, every time I want to sit down for a little rest, I h
+20 owl | I see what Eeyore means,
+20 owl | If you ask me—
+20 eeyore | I’m not asking anybody,
+20 eeyore | I’m just telling everybody.
+20 eeyore | We can look for the North Pole, or we can play ‘Here we go g
+20 eeyore | It’s all the same to me.
+21 robin | Come on!
+21 pooh | Come on!
+21 owl | Come on!
+21 rabbit | We’re starting,
+21 rabbit | I must go.
+22 eeyore | All right,
+22 eeyore | We’re going.
+22 eeyore | Only Don’t Blame Me.
+22 pooh | This is the first verse,
+23 piglet | First verse of what?
+23 pooh | My song.
+23 piglet | What song?
+23 pooh | This one.
+23 piglet | Which one?
+23 pooh | Well, if you listen, Piglet, you’ll hear it.
+23 piglet | How do you know I’m not listening?
+26 robin | Hush!
+26 robin | we’re just coming to a Dangerous Place.
+26 pooh | Hush!
+26 piglet | Hush!
+26 kanga | Hush!
+26 roo | Hush!
+26 owl | Hush!
+27 eeyore | Hush!
+27 narrator | Hush!
+28 narrator | Hush!
+29 robin | It’s just the place,
+29 robin | for an Ambush.
+29 pooh | What sort of bush?
+29 pooh | A gorse-bush?
+30 owl | My dear Pooh,
+30 owl | don’t you know what an Ambush is?
+30 piglet | Owl,
+30 piglet | Pooh’s whisper was a perfectly private whisper, and there wa
+30 owl | An Ambush,
+30 owl | is a sort of Surprise.
+31 pooh | So is a gorse-bush sometimes,
+31 piglet | An Ambush, as I was about to explain to Pooh,
+31 piglet | is a sort of Surprise.
+31 owl | If people jump out at you suddenly, that’s an Ambush,
+31 piglet | It’s an Ambush, Pooh, when people jump at you suddenly,
+32 owl | We are not talking about gorse-bushes,
+32 pooh | I am,
+33 robin | Halt!
+34 robin | I think,
+34 robin | that we ought to eat all our Provisions now, so that we shan
+34 pooh | Eat all our what?
+34 piglet | All that we’ve brought,
+34 pooh | That’s a good idea,
+35 robin | Have you all got something?
+35 eeyore | All except me,
+35 eeyore | As Usual.
+35 eeyore | I suppose none of you are sitting on a thistle by any chance
+35 pooh | I believe I am,
+35 pooh | Ow!
+35 pooh | Yes, I was.
+35 pooh | I thought so.
+36 eeyore | Thank you, Pooh.
+36 eeyore | If you’ve quite finished with it.
+36 eeyore | It don’t do them any Good, you know, sitting on them,
+36 eeyore | Takes all the Life out of them.
+36 eeyore | Remember that another time, all of you.
+36 eeyore | A little Consideration, a little Thought for Others, makes a
+37 robin | Yes, yes, of course,
+37 robin | I didn’t want the others to hear,
+37 rabbit | Quite so,
+37 robin | It’s—I wondered—It’s only—Rabbit, I suppose you don’t know,
+38 rabbit | Well,
+38 rabbit | Now you’re asking me.
+38 robin | I did know once, only I’ve sort of forgotten,
+38 rabbit | It’s a funny thing,
+38 rabbit | but I’ve sort of forgotten too, although I did know once.
+38 robin | I suppose it’s just a pole stuck in the ground?
+39 rabbit | Sure to be a pole,
+39 rabbit | because of calling it a pole, and if it’s a pole, well, I sh
+39 robin | Yes, that’s what I thought.
+39 rabbit | The only thing,
+39 rabbit | is, where is it sticking?
+39 robin | That’s what we’re looking for,
+40 eeyore | I don’t hold with all this washing,
+41 eeyore | This modern Behind-the-ears nonsense.
+41 eeyore | What do you think, Pooh?
+41 pooh | Well,
+41 pooh | I think—
+41 eeyore | So much for washing,
+41 rabbit | Roo’s fallen in!
+42 roo | Look at me swimming!
+42 kanga | Are you all right, Roo dear?
+42 roo | Yes!
+42 roo | Look at me sw—
+43 piglet | Oo, I say
+43 kanga | Are you sure you’re all right, Roo dear?
+43 roo | Look at me swimming!
+44 eeyore | All this washing; but catch on to my tail, little Roo, and y
+44 robin | All right, Roo, I’m coming,
+45 rabbit | Get something across the stream lower down, some of you fell
+46 roo | Look at me swimming,
+46 roo | Did you see me swimming?
+47 roo | Pooh, did you see me swimming?
+47 roo | That’s called swimming, what I was doing.
+47 roo | Rabbit, did you see what I was doing? Swimming. Hallo, Pigle
+47 roo | I say, Piglet!
+47 roo | What do you think I was doing! Swimming!
+47 roo | Christopher Robin, did you see me—
+47 robin | Pooh,
+47 robin | where did you find that pole?
+48 pooh | I just found it,
+48 pooh | I thought it ought to be useful.
+48 pooh | I just picked it up.
+48 robin | Pooh,
+48 robin | the Expedition is over.
+48 robin | You have found the North Pole!
+48 pooh | Oh!
+49 eeyore | Tell Roo to be quick, somebody,
+49 eeyore | My tail’s getting cold.
+49 eeyore | I don’t want to mention it, but I just mention it.
+49 eeyore | I don’t want to complain but there it is.
+49 eeyore | My tail’s cold.
+49 roo | Here I am!
+50 eeyore | Oh, there you are.
+50 roo | Did you see me swimming?
+50 eeyore | As I expected,
+50 eeyore | Lost all feeling. Numbed it.
+50 eeyore | That’s what it’s done. Numbed it.
+50 eeyore | Well, as long as nobody minds, I suppose it’s all right.
+51 robin | Poor old Eeyore.
+51 robin | I’ll dry it for you,
+51 eeyore | Thank you, Christopher Robin.
+51 eeyore | You’re the only one who seems to understand about tails.
+51 eeyore | They don’t think—that’s what the matter with some of these o
+51 eeyore | They’ve no imagination.
+51 eeyore | A tail isn’t a tail to them, it’s just a Little Bit Extra at
+52 robin | Never mind, Eeyore,
+52 robin | Is that better?
+52 eeyore | It’s feeling more like a tail perhaps.
+52 eeyore | It Belongs again, if you know what I mean.
+52 pooh | Hullo, Eeyore,
+52 eeyore | Hullo, Pooh.
+53 pooh | Use what?
+53 eeyore | What we are talking about.
+53 pooh | I wasn’t talking about anything,
+53 eeyore | My mistake again.
+54 pooh | No,
+54 pooh | That wasn’t me,
+54 pooh | Perhaps it was somebody else.
+54 eeyore | Well, thank him for me when you see him.
+55 robin | Pooh’s found the North Pole,
+55 robin | Isn’t that lovely?
+55 eeyore | Is that it?
+55 robin | Yes,
+55 eeyore | Is that what we were looking for?
+56 pooh | Yes,
+56 eeyore | Oh!
+56 eeyore | Well, anyhow—it didn’t rain,
+# pooh-09
+2 piglet | If only,
+2 piglet | I had been in Pooh’s house, or Christopher Robin’s house, or
+3 piglet | Did you ever see such rain, Pooh?
+3 pooh | Isn’t it awful, Piglet?
+3 piglet | I wonder how it is over Christopher Robin’s way
+3 pooh | I should think poor old Rabbit is about flooded out by this
+4 piglet | It’s a little Anxious,
+4 piglet | to be a Very Small Animal Entirely Surrounded by Water.
+6 piglet | There’s Pooh,
+6 piglet | Pooh hasn’t much Brain, but he never comes to any harm.
+6 piglet | He does silly things and they turn out right. There’s Owl.
+6 piglet | Owl hasn’t exactly got Brain, but he Knows Things.
+6 piglet | He would know the Right Thing to Do when Surrounded by Water
+6 piglet | He hasn’t Learnt in Books, but he can always Think of a Clev
+12 piglet | So now,
+12 piglet | somebody else will have to do something, and I hope they wil
+12 piglet | I wish Pooh were here.
+12 piglet | It’s so much more friendly with two.
+13 robin | There’s a South Pole,
+13 robin | and I expect there’s an East Pole and a West Pole, though pe
+17 pooh | This is Serious,
+17 pooh | I must have an Escape.
+20 pooh | Honey!
+20 pooh | Bother!
+20 pooh | All that wet for nothing.
+20 pooh | What’s that bit of paper doing?
+21 pooh | It’s a Missage,
+21 pooh | that’s what it is.
+21 pooh | And that letter is a ‘P,’ and so is that, and so is that, an
+21 pooh | I must find Christopher Robin or Owl or Piglet, one of those
+21 pooh | Only I can’t swim. Bother!
+22 pooh | If a bottle can float, then a jar can float, and if a jar fl
+23 pooh | All boats have to have a name,
+23 pooh | so I shall call mine The Floating Bear.
+28 owl | How do you do,
+28 robin | I say, Owl,
+28 robin | isn’t this fun?
+28 robin | I’m on an island!
+28 owl | The atmospheric conditions have been very unfavourable latel
+28 robin | The what?
+28 owl | It has been raining,
+29 robin | Yes,
+29 robin | It has.
+29 owl | The flood-level has reached an unprecedented height.
+29 robin | The who?
+29 owl | There’s a lot of water about,
+29 robin | Yes,
+29 robin | there is.
+29 owl | However, the prospects are rapidly becoming more favourable.
+29 owl | At any moment—
+29 robin | Have you seen Pooh?
+30 owl | No. At any moment—
+30 robin | I hope he’s all right,
+30 robin | I’ve been wondering about him.
+30 robin | I expect Piglet’s with him.
+30 robin | Do you think they’re all right, Owl?
+30 owl | I expect so.
+30 owl | You see, at any moment—
+30 robin | Do go and see, Owl.
+30 robin | Because Pooh hasn’t got very much brain, and he might do som
+31 owl | That’s all right,
+31 owl | I’ll go. Back directly.
+31 owl | Pooh isn’t there,
+31 robin | Not there?
+31 owl | Has been there.
+31 owl | He’s been sitting on a branch of his tree outside his house
+31 owl | But he isn’t there now.
+32 robin | Oh, Pooh!
+32 robin | Where are you?
+32 pooh | Here I am,
+32 robin | Pooh!
+32 robin | How did you get here, Pooh?
+33 pooh | On my boat,
+33 pooh | I had a Very Important Missage sent me in a bottle, and owin
+33 pooh | On my boat.
+33 robin | But it’s from Piglet!
+34 pooh | Isn’t there anything about Pooh in it?
+34 pooh | Oh, are those ‘P’s’ piglets?
+34 pooh | I thought they were poohs.
+34 robin | We must rescue him at once!
+34 robin | I thought he was with you, Pooh.
+34 robin | Owl, could you rescue him on your back?
+35 owl | I don’t think so,
+35 owl | It is doubtful if the necessary dorsal muscles—
+35 robin | Then would you fly to him at once and say that Rescue is Com
+35 robin | And Pooh and I will think of a Rescue and come as quick as e
+35 robin | Oh, don’t talk, Owl, go on quick!
+36 robin | Now then, Pooh,
+36 robin | where’s your boat?
+36 pooh | I ought to say,
+36 pooh | that it isn’t just an ordinary sort of boat.
+36 pooh | Sometimes it’s a Boat, and sometimes it’s more of an Acciden
+36 pooh | It all depends.
+36 robin | Depends on what?
+37 pooh | On whether I’m on the top of it or underneath it.
+37 robin | Oh! Well, where is it?
+37 pooh | There!
+38 robin | But it’s too small for two of us,
+38 pooh | Three of us with Piglet.
+38 robin | That makes it smaller still.
+38 robin | Oh, Pooh Bear, what shall we do?
+39 pooh | We might go in your umbrella,
+39 pooh | We might go in your umbrella,
+40 pooh | We might go in your umbrella,
+41 robin | I shall call this boat The Brain of Pooh,
+44 piglet | How interesting, and did she?
+# pooh-10
+3 robin | Owl,
+3 robin | I am going to give a party.
+3 owl | You are, are you?
+3 robin | And it’s to be a special sort of party, because it’s because
+3 owl | Oh, that’s what it’s for, is it?
+4 robin | Yes, so will you tell Pooh as quickly as you can, and all th
+4 owl | Oh, it will, will it?
+4 robin | So will you go and tell them, Owl?
+5 owl | Pooh,
+5 owl | Christopher Robin is giving a party.
+5 pooh | Oh!
+5 pooh | Will there be those little cake things with pink sugar icing
+6 pooh | A party for Me?
+6 pooh | How grand!
+13 owl | Eeyore,
+13 owl | Christopher Robin is giving a party.
+13 eeyore | Very interesting,
+13 eeyore | I suppose they will be sending me down the odd bits which go
+13 eeyore | Kind and Thoughtful.
+13 eeyore | Not at all, don’t mention it.
+14 owl | There is an Invitation for you.
+14 eeyore | What’s that like?
+14 owl | An Invitation!
+14 eeyore | Yes, I heard you.
+14 eeyore | Who dropped it?
+14 owl | This isn’t anything to eat, it’s asking you to the party. To
+15 eeyore | You mean Piglet.
+15 eeyore | The little fellow with the excited ears. That’s Piglet.
+15 eeyore | I’ll tell him.
+16 owl | No, no!
+16 owl | It’s you!
+16 eeyore | Are you sure?
+16 owl | Of course I’m sure.
+16 owl | Christopher Robin said ‘All of them!
+16 owl | Tell all of them.’
+17 eeyore | All of them, except Eeyore?
+17 owl | All of them,
+17 eeyore | Ah!
+17 eeyore | A mistake, no doubt, but still, I shall come.
+17 eeyore | Only don’t blame me if it rains.
+19 roo | Hallo, Pooh!
+20 pooh | Hallo, Roo!
+20 roo | Hallo, Piglet!
+20 roo | Hallo, Eeyore!
+20 eeyore | It will rain soon, you see if it doesn’t,
+21 roo | Hallo, Owl!
+21 owl | Hallo, my little fellow,
+21 kanga | Drink up your milk first, dear, and talk afterwards.
+24 robin | This party,
+24 robin | is a party because of what someone did, and we all know who
+24 robin | Where is it?
+25 eeyore | Friends,
+25 eeyore | including oddments, it is a great pleasure, or perhaps I had
+25 eeyore | What I did was nothing.
+25 eeyore | Any of you—except Rabbit and Owl and Kanga—would have done t
+25 eeyore | Oh, and Pooh.
+25 eeyore | My remarks do not, of course, apply to Piglet and Roo, becau
+25 eeyore | Any of you would have done the same.
+26 eeyore | Try under the table—
+26 eeyore | that I did what I did—but because I feel that we should all
+26 eeyore | I feel that we should all—
+26 roo | H—hup!
+27 kanga | Roo, dear!
+27 roo | Was it me?
+27 piglet | What’s Eeyore talking about?
+27 pooh | I don’t know,
+27 pooh | I thought this was your party.
+27 pooh | I thought it was once.
+28 piglet | I’d sooner it was yours than Eeyore’s,
+28 pooh | So would I,
+28 roo | H—hup!
+28 eeyore | AS—I—WAS—SAYING,
+28 eeyore | as I was saying when I was interrupted by various Loud Sound
+28 robin | Here it is!
+29 robin | Pass it down to silly old Pooh.
+29 robin | It’s for Pooh.
+29 eeyore | For Pooh?
+29 robin | Of course it is.
+29 robin | The best bear in all the world.
+29 eeyore | I might have known,
+29 eeyore | After all, one can’t complain.
+29 eeyore | I have my friends.
+29 eeyore | Somebody spoke to me only yesterday.
+29 eeyore | And was it last week or the week before that Rabbit bumped i
+29 eeyore | Always something going on.
+30 narrator | Open it, Pooh,
+30 narrator | What is it, Pooh?
+30 narrator | I know what it is,
+30 narrator | No, you don’t
+31 narrator | B
+31 narrator | HB
+31 narrator | BB
+33 pooh | Oh!
+33 narrator | Oh, Pooh!
+33 pooh | Thank you,
+33 eeyore | This writing business.
+33 eeyore | Pencils and what-not.
+33 eeyore | Over-rated, if you ask me. Silly stuff.
+33 eeyore | Nothing in it.
+34 narrator | Good-bye
+34 narrator | Thank you
+34 piglet | When you wake up in the morning, Pooh,
+34 piglet | what’s the first thing you say to yourself?
+35 pooh | What’s for breakfast?
+35 pooh | What do you say, Piglet?
+35 piglet | I say, I wonder what’s going to happen exciting to-day?
+35 pooh | It’s the same thing,
+35 robin | And what did happen?
+36 narrator | When?
+36 robin | Next morning.
+36 narrator | I don’t know.
+36 robin | Could you think and tell me and Pooh some time?
+36 narrator | If you wanted it very much.
+36 robin | Pooh does,
+37 robin | Coming to see me have my bath?
+37 narrator | I might,
+38 robin | Was Pooh’s pencil case any better than mine?
+38 narrator | It was just the same,

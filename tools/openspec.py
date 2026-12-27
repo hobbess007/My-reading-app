@@ -1,5 +1,5 @@
 # open/<id>.json + the words read from picture-only books -> spec/<id>.txt, with credit pages. Run before build.py.
-import json,re
+import sys,json,re
 from PIL import Image,ImageChops
 R='/home/user/reader/'
 def trim(im,half=None):   # keep one side of a spread (the other side is only words), then cut off empty margins
@@ -65,6 +65,19 @@ C={ # writer, artist, designer/editor, title, year, where from, extra change
 'small-birds-big-adventure':('Nick Mulgrew','Wesley van Eeden','Design: Jennifer Jacobs. Editor: Bongani Kona.',"Small Bird's Big Adventure",2016,'Cape Town, November 2016',''),
 'the-pumpkin-chase':('Smangaliso Simelane','Amy-Jane Harkess','Design: Arthur Attwell. Editor: Carol Kagezi.','The Pumpkin Chase',2016,'Grahamstown, November 2016',''),
 'the-things-that-really-matter':('Refiloe Moahloli','Subi Bosa','Design: Natalie Pierre-Eugene. Editor: Louis Greenberg.','The Things That Really Matter',2020,'April 2020','')}
+# Matt's rule: explain every foreign word where it first appears, and say what language it is from. (words on the page, words to put there)
+EXPL={
+'ammachi-s-incredible-investigation':[('in Malayalam, a language from India.','in Malayalam, a language from India. Unniappams are little sweet rice cakes.'),('took them?” asked Sooraj.','took them?” asked Sooraj. Appachen means Grandpa in Malayalam.')],
+'ammachi-s-amazing-machines':[('in Malayalam, a language from India.','in Malayalam, a language from India. Barfi is the Hindi word for a soft, sweet treat. Hindi is another language from India.'),('Wait for it to cool, baba!"','Wait for it to cool, baba!" (In India, baba can be a loving way to say “my dear”.)')],
+'the-pig-with-the-runaway-tail':[('Langur replies.','Langur replies. A langur is a monkey with a long tail, and its name comes from Hindi, a language from India.'),('a zigzagging auto ricksha.','a zigzagging auto ricksha, a little taxi with three wheels.')],
+'too-many-bananas':[('a very big pooja.','a very big pooja. Pooja is the Hindi word for a prayer ceremony. Hindi is a language from India.'),('S.S. Farms.”','S.S. Farms.” Halwa is a soft, sweet dessert, and the word is used in Hindi too.')],
+'too-much-noise':[('screeching loudly at 4 am.','screeching loudly at 4 am. Koyal is the Hindi name for a bird with a very loud song. Hindi is a language from India.')],
+'get-down-rocky':[('asked Appa.','asked Appa. Appa means Dad in Kannada and Tamil, two languages from India.'),('Amma corrected her.','Amma corrected her. Amma means Mom in Kannada and Tamil.')],
+'sizwes-smile':[('“Is it for me?”','“Is it for me?” Yoh is how people in South Africa say “Wow!”'),('for a walk, boy!”','for a walk, boy!” (Eish is how people in South Africa say “Oh dear!”)'),('and tatas and brothers and sisters.','and tatas and brothers and sisters. Tata is a kind way to speak to an older man in Xhosa, another language from South Africa.'),('smiled at the mayor…','smiled at the mayor… (Mme means Mrs in Sesotho, one more language from South Africa.)')],
+'amazing-daisy':[('top of the rondavel.','top of the rondavel. Rondavel is the word for a round house in Afrikaans, a language from South Africa.')],
+'a-fish-and-a-gift':[('knew the sea too.','knew the sea too.|Oupa means Grandpa in Afrikaans, a language from South Africa, and Oupagrootjie means Great-Grandpa. A treknet is a big net that people pull in to the beach.'),('for her supper.','for her supper. Ouma means Grandma in Afrikaans.')],
+'the-things-that-really-matter':[('gets away with his headphones.','gets away with his headphones.|A springbok is an animal like a deer that can jump very high. Its name is from Afrikaans, a language from South Africa.'),('buy some mielies.','buy some mielies. Mielies is the Afrikaans word for corn.')],
+}
 Q={}; k=None
 for l in open('/home/user/scripts/openquiz.txt',encoding='utf-8'):
     l=l.strip()
@@ -85,6 +98,12 @@ if __name__=='__main__':
                     t=join(s.split('|'))
                 pages.append((f'p{n if sw else n+1}.jpg',t))
         out=[f'id: {id}',f'src: {id}',f'title: {title}',f'by: {w} and {a}' if w!=a else f'by: {w}',f'year: {year}','cover: cover.jpg','laid: yes']
+        for a1,b1 in EXPL.get(id,[]):   # only the first place
+            for z,(f,t) in enumerate(pages):
+                j='|'.join(t)
+                if a1 in j: pages[z]=(f,j.replace(a1,b1,1).split('|')); break
+            else: sys.exit(f'{id}: not found: {a1}')
+        if id in EXPL: add='the words that explain foreign words'
         for f,t in pages:
             n=int(f[1:-4]); src=I+(f's{n+4:02d}.jpg' if id=='the-elephant-in-the-room' else f)
             trim(Image.open(src),Rt if id=='the-elephant-in-the-room' else CROP.get(id,{}).get(n)).save(I+'t'+f[1:],quality=92)

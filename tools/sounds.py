@@ -51,6 +51,17 @@ RULES=[
  w('Yusuf','jˈuːsʌf','jˈuːsʊf'), w('Oupagrootjie','ˈuːpɐɡɹˌuːtdʒi','ˈoʊpəɡɹˌuːki'), w('Oupa','ˈuːpə','ˈoʊpɑː'), w('Ouma','ˈaʊmə','ˈoʊmɑː'), w('Safiya','sˈæfɪjə','səfˈiːjə'), w('Salie','sˈeɪli','sˈɑːli'),
  w('Ridwaan','ɹˈɪdwɑːn','ɹɪdwˈɑːn'), w('Muizenberg','mjˈuːɪzˌɛnbɜːɡ','mjˈuːzənbˌɜːɡ'), w('rondavel','ɹˈɑːndeɪvəl','ɹɑːndˈɑːvəl'), w('Tando','tˈændoʊ','tˈɑːndoʊ'),
  w('read','ɹ~iːd(?!i)','ɹ~ɛd',r"book she read"), w('use','j~uːs(?!t)','j~uːz',r"Lindi use as"), w('nyum','n~aɪəm','nj~ʌm'), w('Whaaat','w~ʌt','wˈʌːt'), w('Shhh','ˌɛsˌeɪtʃˌeɪtʃˈeɪtʃ','ʃːː'),
+ # Matt's 16 StoryWeaver books: names, years, dinosaurs
+ w('Ajji','ˈædʒi','ˈʌdʒiː'), w('Akka\\b','ˈækə','ˈʌkə'), w('Ammi\\b','ˈæmi','ˈʌmi'), w('Pappa','pˈæpə','pˈɑːpə'), w('Mamma','mˈæmə','mˈɑːmə'), w('Adhania','ɐdhˈeɪniə','ɑːdˈɑːniə'),
+ w('Basant','bˈæsənt','bəsˈʌnt'), w('Chandesara','ʃˌændɪsˈɑːɹɹə','tʃˌʌndɪsˈɑːɹə'), w('Chikkappa','tʃˈɪkæpə','tʃɪkˈʌpə'), w('Drut','dɹˈʌt','dɹˈuːt'), w('Ghabru','ɡˈæbɹuː','ɡˈɑːbɹuː'), w('Jhabru','dʒˈæbɹuː','dʒˈɑːbɹuː'),
+ w('Gol\\b','ɡˈɑːl','ɡˈoʊl'), w('Gumbaz','ɡˈʌmbæz','ɡʊmbˈɑːz'), w('Gumbazes','ɡˈʌmbeɪzᵻz','ɡʊmbˈɑːzᵻz'), w('Gul\\b','ɡˈʌl','ɡˈʊl'), w('Kanyakumari','kˈænɪˌækjuːmɚɹi','kˌʌnjəkʊmˈɑːɹi'), w('Mahesh','mˈæhɛʃ','məhˈeɪʃ'),
+ w('Manju','mˈændʒuː','mˈʌndʒuː'), w('Mithun','mˈɪθʌn','mˈɪtʊn'), w('Munia','mjˈuːniə','mˈuːniə'), w('Ranj','ɹˈændʒ','ɹˈʌndʒ'), w('Ranjita','ɹændʒˈiːɾ[əɚ]','ɹəndʒˈiːtə'), w('Reyhaan','ɹˈeɪhɑːn','ɹeɪhˈɑːn'),
+ w('Saarthi','sˈɑːɹθaɪ','sˈɑːɹti'), w('Sapna','sˈæpn[əɚ]','sˈʌpnə'), w('Vayu','vˈeɪuː','vˈɑːjuː'), w('Vikram','vˈɪkɹæm','vˈɪkɹəm'), w('Champa','tʃˈæmpə','tʃˈʌmpə'), w('babool','bˈæbuːl','bəbˈuːl'),
+ w('datun','dˈætʌn','dɑːtˈuːn'), w('jalebis','dʒˈeɪlbɪs','dʒəlˈeɪbiz'), w('tulsi','tˈʌlsi','tˈʊlsi'), w('mithai','mˈɪɾaɪ','mɪtˈaɪ'), w('Mahi\\b','mˈɑːhaɪ','mˈɑːhi'), w('Ewwwww','jˈuːwə','ˈiːuː'), w('Kannada','kˈɑːnədə','kˈʌnədə'), w('gaillard','ɡˈeɪlɑːɹd','ɡˈæljɚd'), w('Sesotho','sɛsˈɑːθoʊ','sɛsˈuːtuː'), w('icky','ˈaɪki','ˈɪki'), w('Harr+umph','h[ˈæɑː]+ɹʌmf','hɚɹˈʌmf'),
+ w('1870','wˈʌn θˈaʊzənd ˈeɪthˈʌndɹɪd sˈɛvənti','ˌeɪtˈiːn sˈɛvənti'), w('1677','wˈʌn θˈaʊzənd sˈɪkshˈʌndɹɪd sˈɛvənti sˈɛvən','sˌɪkstˈiːn sˌɛvənti sˈɛvən'), w('2563','tˈuː θˈaʊzənd fˈaɪvhˈʌndɹɪd sˈɪksti θɹˈiː','twˈɛnti fˈaɪv sˈɪksti θɹˈiː'), w('Ornithomimus','[ˈˌ]?ɔːɹnɪθ\\S*?mɪməs','ˌɔːɹnɪθəmˈaɪməs'), w('Pentaceratops','pˈɛntɐs\\S*ɑːps','pˌɛntəsˈɛɹətˌɑːps'), w('Quetzalcoatlus','k\\w*ts\\S*l[əʌ]s','kˌɛtsəlkoʊˈætləs'),
+ w('Micropachy','mˌaɪkɹoʊpˌækɪsˌɛfɐləsˈɔːɹəs','mˌaɪkɹoʊpˌækisˌɛfəloʊsˈɔːɹəs'), w('Therizino','ðɚɹˌɪzɪnəsˈɔːɹəs','θˌɛɹəzˌiːnoʊsˈɔːɹəs'), w('Argentinosaurus','ˌɑːɹdʒəntˌɪnəsˈɔːɹəs','ˌɑːɹdʒəntˌiːnoʊsˈɔːɹəs'), w('Shuvuuia','ʃjuːvˈuːiə','ʃuːvˈuːiːə'), 
+ w('close','kl~oʊs(?![ɚt])','kl~oʊz',r"which open and close"), w('use','j~uːs(?!t)','j~uːz',r"Rabbit use for|astronauts use a|India use a|You can use it"),
+ w('or-nith',r'(?<=ðˈɪs: ).*?(?=\.|$)|(?<=ðɪs: ).*?(?=\.|$)','ˌɔːɹ nɪθ oʊ mˈaɪ məs',r"(?i)this: or-nith"), w('HAD-roh',r'(?<=ðˈɪs: ).*?(?=\.|$)|(?<=ðɪs: ).*?(?=\.|$)','hˈæd ɹoʊ sˌɔːɹ',r"(?i)this: HAD-roh"), w('pen-tuh',r'(?<=ðˈɪs: ).*?(?=\.|$)|(?<=ðɪs: ).*?(?=\.|$)','pˌɛn tə sˈɛɹ ə tˌɑːps',r"(?i)this: pen-tuh"), w('ket-sul',r'(?<=ðˈɪs: ).*?(?=\.|$)|(?<=ðɪs: ).*?(?=\.|$)','kˌɛt səl koʊ ˈæt ləs',r"(?i)this: ket-sul"), w('my-kroh',r'(?<=ðˈɪs: ).*?(?=\.|$)|(?<=ðɪs: ).*?(?=\.|$)','mˌaɪ kɹoʊ pˌæk iː sˈɛf ə loʊ sˈɔːɹ əs',r"(?i)this: my-kroh"), w('thair-uh',r'(?<=ðˈɪs: ).*?(?=\.|$)|(?<=ðɪs: ).*?(?=\.|$)','θˌɛɹ ə zˈiːn oʊ sˈɔːɹ əs',r"(?i)this: thair-uh"), w('ar-jen',r'(?<=ðˈɪs: ).*?(?=\.|$)|(?<=ðɪs: ).*?(?=\.|$)','ˌɑːɹ dʒən tˈiːn oʊ sˈɔːɹ əs',r"(?i)this: ar-jen"), w('shoo-VOO',r'(?<=ðˈɪs: ).*?(?=\.|$)|(?<=ðɪs: ).*?(?=\.|$)','ʃuː vˈuː iː ə',r"(?i)this: shoo-VOO"), 
 ]
 # (sentence, sounds) -> right sounds; "done" collects the rules that found their word but not the wrong sound
 def fix(text,ph,done=None):
@@ -60,7 +71,8 @@ def fix(text,ph,done=None):
             if done is not None: done.append((t.pattern,n))
     return ph
 # noises that were being spelled out letter by letter
-NOISES={'scr-r-ritch':'skritch','G-r-r-miaw':'Gurr-miaow','Miaw-ger-r-w-s-s-ch':'Miaow-gurr-wush','sizz-z-zled':'sizzled','Cuck-cuck-cuck-cur-r-r-cuck-k-k':'Cuck-cuck-cuck-cur-cuck',
+NOISES={'Brrrmm! Brrrrrmmmm!':'Brum! Brum!','Bzzz':'Buzz','Ewwwww':'Eww','Harrrrrumph':'Harrumph','Harrrumph':'Harrumph','Shhhh!':'Shhh!','Thooo':'Thoo','Dr. Sheffield':'Doctor Sheffield','A-ha!':'Ah-hah!',
+ 'scr-r-ritch':'skritch','G-r-r-miaw':'Gurr-miaow','Miaw-ger-r-w-s-s-ch':'Miaow-gurr-wush','sizz-z-zled':'sizzled','Cuck-cuck-cuck-cur-r-r-cuck-k-k':'Cuck-cuck-cuck-cur-cuck',
  'H’m’m':'Hmm','HA!':'Ha!','Baa-a-a-a-a':'Baa',
  # Winnie-the-Pooh
  '“?”':'Hmm?','“? ?”':'Hmm? Hmm?','“!!!!!!”':'Oh!','bang!!!???!!!':'Bang!','hipy papy bthuthdth thuthda bthuthdy.':'Hippy pappy buthuthduth, thuthda, buthuthdee.',

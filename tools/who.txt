@@ -1,0 +1,1429 @@
+# pooh-01
+2 ?narrator | But I thought he was a boy?      <<When I first heard his name, I said, just as you are going to say, “”
+2 robin | So did I,
+2 ?narrator | Then you can’t call him Winnie?      <<“”
+3 ?robin | I don’t.      <<“”
+3 ?narrator | But you said—      <<“”
+3 ?robin | He’s Winnie-ther-Pooh. Don’t you know what ’ther’ means?      <<“”
+3 ?narrator | Ah, yes, now I do,      <<“” I said quickly; and I hope you do too, because it is all the explanation you are going 
+4 robin | What about a story?
+4 ?narrator | What about a story?      <<“” I said.
+4 ?robin | Could you very sweetly tell Winnie-the-Pooh one?      <<“”
+5 ?narrator | I suppose I could,      <<“” I said. “”
+5 ?narrator | What sort of stories does he like?      <<“” I said. “”
+5 ?robin | About himself. Because he’s that sort of Bear.      <<“”
+5 ?narrator | Oh, I see.      <<“”
+5 ?robin | So could you very sweetly?      <<“”
+5 ?narrator | I’ll try,      <<“” I said.
+6 robin | What does ’under the name’ mean?
+7 ?narrator | It means he had the name over the door in gold letters, and       <<“”
+7 robin | Winnie-the-Pooh wasn’t quite sure,
+7 ?narrator | Now I am,      <<“” said a growly voice.
+7 ?robin | Then I will go on,      <<“” said I.)
+9 ?narrator | That buzzing-noise means something.      <<First of all he said to himself: “”
+9 ?narrator | You don’t get a buzzing-noise like that, just buzzing and bu      <<First of all he said to himself: “”
+9 ?narrator | If there’s a buzzing-noise, somebody’s making a buzzing-nois      <<First of all he said to himself: “”
+10 ?robin | And the only reason for being a bee that I know of is making      <<Then he thought another long time, and said: “”
+10 ?narrator | And the only reason for making honey is so as I can eat it.      <<And then he got up, and said: “” So he began to climb the tree.
+14 pooh | Oh, help!
+15 ?narrator | If only I hadn’t—      <<“” he said, as he bounced twenty feet on to the next branch.
+15 ?pooh | You see, what I meant to do,      <<“” he explained, as he turned head-over-heels, and crashed on to another branch thirty fee
+15 ?pooh | what I meant to do—      <<“” he explained, as he turned head-over-heels, and crashed on to another branch thirty fee
+16 ?narrator | Of course, it was rather—      <<“” he admitted, as he slithered very quickly through the next six branches.
+16 ?pooh | It all comes, I suppose,      <<“” he decided, as he said good-bye to the last branch, spun round three times, and flew gr
+16 ?pooh | it all comes of liking honey so much. Oh, help!      <<“” he decided, as he said good-bye to the last branch, spun round three times, and flew gr
+17 robin | Was that me?
+18 ?pooh | That was you.      <<“”
+19 ?robin | Good morning, Christopher Robin,      <<“” he said.
+19 robin | Good morning, Winnie-ther-Pooh,
+19 ?pooh | I wonder if you’ve got such a thing as a balloon about you?      <<“”
+20 ?robin | A balloon?      <<“”
+20 ?pooh | Yes, I just said to myself coming along: ‘I wonder if Christ      <<“”
+20 robin | What do you want a balloon for?
+21 pooh | Honey!
+21 ?robin | But you don’t get honey with balloons!      <<“”
+21 pooh | I do,
+23 pooh | Which one would you like?
+23 ?robin | It’s like this,      <<“” he said. “”
+23 ?robin | When you go after honey with a balloon, the great thing is n      <<“” he said. “”
+24 robin | Wouldn’t they notice you underneath the balloon?
+25 pooh | They might or they might not,
+25 pooh | You never can tell with bees.
+25 pooh | I shall try to look like a small black cloud.
+25 pooh | That will deceive them.
+25 robin | Then you had better have the blue balloon,
+28 robin | Hooray!
+28 pooh | Isn’t that fine?
+28 pooh | What do I look like?
+28 robin | You look like a Bear holding on to a balloon,
+28 pooh | Not,
+28 pooh | —not like a small black cloud in a blue sky?
+29 ?robin | Not very much.      <<“”
+29 ?pooh | Ah, well, perhaps from up here it looks different.      <<“”
+29 ?pooh | And, as I say, you never can tell with bees.      <<“”
+30 ?robin | Christopher Robin!      <<“” he said in a loud whisper.
+30 ?pooh | Hallo!      <<“”
+30 ?robin | I think the bees suspect something!      <<“”
+30 ?pooh | What sort of thing?      <<“”
+30 ?robin | I don’t know.      <<“”
+31 ?pooh | Perhaps they think that you’re after their honey.      <<“”
+31 ?robin | It may be that.      <<“”
+31 ?robin | You never can tell with bees.      <<“”
+31 ?pooh | Christopher Robin!      <<“”
+31 ?robin | Yes?      <<“”
+32 ?pooh | Have you an umbrella in your house?      <<“”
+32 ?robin | I think so.      <<“”
+32 ?pooh | I wish you would bring it out here, and walk up and down wit      <<“”
+33 ?robin | Silly old Bear!      <<Well, Christopher Robin laughed to himself, “” but he didn’t say it aloud because he was s
+33 pooh | Oh, there you are!
+33 pooh | I was beginning to get anxious.
+33 pooh | I have discovered that the bees are now definitely Suspiciou
+34 robin | Shall I put my umbrella up?
+34 ?pooh | Yes, but wait a moment.      <<“”
+34 ?pooh | We must be practical.      <<“”
+34 ?pooh | The important bee to deceive is the Queen Bee.      <<“”
+34 ?pooh | Can you see which is the Queen Bee from down there?      <<“”
+34 ?robin | No.      <<“”
+34 ?pooh | A pity.      <<“”
+36 ?robin | How sweet to be a Cloud Floating in the Blue!      <<“” It makes him very proud To be a little cloud.
+37 ?pooh | Christopher—ow!—Robin,      <<“” called out the cloud.
+37 ?robin | Yes?      <<“”
+38 ?pooh | I have just been thinking, and I have come to a very importa      <<“”
+38 ?pooh | These are the wrong sort of bees.      <<“”
+38 ?robin | Are they?      <<“”
+38 ?pooh | Quite the wrong sort.      <<“”
+38 ?pooh | So I should think they would make the wrong sort of honey, s      <<“”
+38 ?robin | Would they?      <<“”
+39 ?pooh | Yes. So I think I shall come down.      <<“”
+39 robin | How?
+40 ?pooh | Christopher Robin, you must pop the balloon with your fishin      <<“”
+40 ?pooh | Have you got your fishing-rod?      <<“”
+40 robin | Of course I have,
+40 robin | But if I do that, it will spoil the balloon,
+40 pooh | But if you don’t,
+40 pooh | I shall have to let go, and that would spoil me.
+41 pooh | Ow!
+41 robin | Did I miss?
+41 pooh | You didn’t exactly miss,
+41 pooh | but you missed the balloon.
+42 robin | I’m so sorry,
+44 robin | Is that the end of the story?
+44 ?pooh | That’s the end of that one.      <<“”
+44 ?pooh | There are others.      <<“”
+44 ?robin | About Pooh and Me?      <<“”
+44 ?pooh | And Piglet and Rabbit and all of you.      <<“”
+44 ?pooh | Don’t you remember?      <<“”
+44 ?robin | I do remember, and then when I try to remember, I forget.      <<“”
+45 ?pooh | That day when Pooh and Piglet tried to catch the Heffalump—      <<“”
+45 ?robin | They didn’t catch it, did they?      <<“”
+45 ?pooh | No.      <<“”
+45 ?robin | Pooh couldn’t, because he hasn’t any brain.      <<“”
+45 ?robin | Did I catch it?      <<“”
+45 ?pooh | Well, that comes into the story.      <<“”
+46 ?robin | I do remember,      <<“” he said, “”
+46 ?robin | only Pooh doesn’t very well, so that’s why he likes having i      <<“” he said, “”
+46 ?robin | Because then it’s a real story and not just a remembering.      <<“” he said, “”
+46 ?pooh | That’s just how I feel,      <<“” I said.
+47 ?robin | Coming to see me have my bath?      <<Christopher Robin gave a deep sigh, picked his Bear up by the leg, and walked off to the d
+47 ?pooh | I might,      <<“” I said.
+48 ?robin | I didn’t hurt him when I missed, did I?      <<“”
+48 ?pooh | Not a bit.      <<“”
+# pooh-02
+4 pooh | Aha!
+4 pooh | If I know anything about anything, that hole means Rabbit,
+4 pooh | and Rabbit means Company,
+4 pooh | and Company means Food and Listening-to-Me-Humming and such 
+5 ?narrator | Is anybody at home?      <<“”
+5 pooh | What I said was, ‘Is anybody at home?’
+6 ?narrator | No!      <<“” said a voice; and then added, “”
+6 ?narrator | You needn’t shout so loud.      <<“” said a voice; and then added, “”
+6 ?narrator | I heard you quite well the first time.      <<“” said a voice; and then added, “”
+6 pooh | Bother!
+6 pooh | Isn’t there anybody here at all?
+6 ?narrator | Nobody.      <<“”
+6 pooh | There must be somebody there, because somebody must have sai
+7 ?narrator | Hallo, Rabbit, isn’t that you?      <<“”
+7 rabbit | No,
+7 ?narrator | But isn’t that Rabbit’s voice?      <<“”
+7 rabbit | I don’t think so,
+7 rabbit | It isn’t meant to be.
+7 pooh | Oh!
+8 ?rabbit | Well, could you very kindly tell me where Rabbit is?      <<“”
+8 ?pooh | He has gone to see his friend Pooh Bear, who is a great frie      <<“”
+8 pooh | But this is Me!
+9 ?rabbit | What sort of Me?      <<“”
+9 ?pooh | Pooh Bear.      <<“”
+9 rabbit | Are you sure?
+9 pooh | Quite, quite sure,
+9 ?rabbit | Oh, well, then, come in.      <<“”
+10 rabbit | You were quite right,
+10 rabbit | It is you.
+10 rabbit | Glad to see you.
+10 ?pooh | Who did you think it was?      <<“”
+10 ?rabbit | Well, I wasn’t sure.      <<“”
+11 pooh | Honey or condensed milk with your bread?
+11 pooh | Both,
+11 pooh | But don’t bother about the bread, please.
+12 rabbit | Must you?
+12 pooh | Well,
+12 pooh | I could stay a little longer if it—if you—
+13 rabbit | As a matter of fact,
+13 rabbit | I was going out myself directly.
+13 ?pooh | Oh, well, then, I’ll be going on. Good-bye.      <<“”
+13 ?rabbit | Well, good-bye, if you’re sure you won’t have any more.      <<“”
+13 pooh | Is there any more?
+14 rabbit | No, there wasn’t.
+14 pooh | I thought not,
+14 pooh | Well, good-bye.
+14 pooh | I must be going on.
+16 pooh | Oh, help!
+16 pooh | I’d better go back.
+16 pooh | Oh, bother!
+16 pooh | I shall have to go on.
+16 pooh | I can’t do either!
+16 pooh | Oh, help and bother!
+17 ?rabbit | Hallo, are you stuck?      <<“” he asked.
+17 pooh | N-no,
+17 pooh | Just resting and thinking and humming to myself.
+17 ?rabbit | Here, give us a paw.      <<“”
+18 pooh | Ow!
+18 pooh | You’re hurting!
+18 rabbit | The fact is,
+18 rabbit | you’re stuck.
+18 pooh | It all comes,
+18 pooh | of not having front doors big enough.
+18 rabbit | It all comes,
+18 rabbit | of eating too much.
+19 rabbit | only I didn’t like to say anything,
+19 rabbit | that one of us was eating too much,
+19 rabbit | and I knew it wasn’t me,
+19 rabbit | Well, well, I shall go and fetch Christopher Robin.
+19 robin | Silly old Bear,
+20 pooh | I was just beginning to think,
+20 pooh | that Rabbit might never be able to use his front door again.
+20 pooh | And I should hate that,
+20 rabbit | So should I,
+20 robin | Use his front door again?
+20 robin | Of course he’ll use his front door again.
+20 rabbit | Good,
+21 ?robin | If we can’t pull you out, Pooh, we might push you back.      <<“”
+21 pooh | You mean I’d never get out?
+22 rabbit | I mean,
+22 rabbit | that having got so far, it seems a pity to waste it.
+22 ?pooh | Then there’s only one thing to be done,      <<“” he said. “”
+22 ?pooh | We shall have to wait for you to get thin again.      <<“” he said. “”
+22 pooh | How long does getting thin take?
+23 ?rabbit | About a week, I should think.      <<“”
+23 ?pooh | But I can’t stay here for a week!      <<“”
+23 ?rabbit | You can stay here all right, silly old Bear.      <<“”
+23 ?rabbit | It’s getting you out which is so difficult.      <<“”
+23 rabbit | We’ll read to you,
+23 rabbit | And I hope it won’t snow,
+24 ?pooh | And I say, old fellow, you’re taking up a good deal of room       <<“”
+24 ?pooh | Because, I mean, there they are—doing nothing—and it would b      <<“”
+24 pooh | A week!
+24 pooh | What about meals?
+24 robin | I’m afraid no meals,
+24 robin | because of getting thin quicker.
+25 ?pooh | Then would you read a Sustaining Book, such as would help an      <<“”
+26 robin | Now!
+27 pooh | Ow! ...
+27 ?robin | Oh! ...      <<And “” ...
+27 ?pooh | Pop!      <<And then, all of a sudden, he said “” just as if a cork were coming out of a bottle.
+28 robin | Silly old Bear!
+# pooh-03
+1 ?narrator | TRESPASSERS W      <<The Piglet lived in a very grand house in the middle of a beech-tree, and the beech-tree w
+3 robin | I’ve got two names,
+3 piglet | Well, there you are, that proves it,
+4 piglet | Hallo!
+4 piglet | what are you doing?
+4 pooh | Hunting,
+4 ?piglet | Hunting what?      <<“”
+4 pooh | Tracking something,
+5 piglet | Tracking what?
+5 ?pooh | That’s just what I ask myself.      <<“”
+5 ?pooh | I ask myself, What?      <<“”
+5 ?piglet | What do you think you’ll answer?      <<“”
+5 pooh | I shall have to wait until I catch up with it,
+5 pooh | Now, look there.
+5 pooh | What do you see there?
+6 piglet | Tracks,
+6 piglet | Paw-marks.
+6 piglet | Oh, Pooh!
+6 piglet | Do you think it’s a—a—a Woozle?
+6 pooh | It may be,
+6 pooh | Sometimes it is, and sometimes it isn’t.
+6 pooh | You never can tell with paw-marks.
+7 piglet | What’s the matter?
+7 pooh | It’s a very funny thing,
+7 pooh | but there seem to be two animals now.
+7 pooh | This—whatever-it-was—has been joined by another—whatever-it-
+7 pooh | Would you mind coming with me, Piglet, in case they turn out
+8 pooh | You mean, in case it really is two Woozles,
+11 ?piglet | Look!      <<Suddenly Winnie-the-Pooh stopped, and pointed excitedly in front of him. “”
+11 piglet | What?
+12 pooh | The tracks!
+12 pooh | A third animal has joined the other two!
+12 piglet | Pooh!
+12 piglet | Do you think it is another Woozle?
+12 pooh | No,
+12 pooh | because it makes different marks.
+12 pooh | It is either Two Woozles and one, as it might be, Wizzle, or
+14 ?piglet | Do you see, Piglet?      <<“”
+14 ?piglet | Look at their tracks!      <<“”
+14 ?piglet | Three, as it were, Woozles, and one, as it was, Wizzle.      <<“”
+16 piglet | I think,
+16 piglet | I think that I have just remembered something.
+16 piglet | I have just remembered something that I forgot to do yesterd
+17 pooh | We’ll do it this afternoon, and I’ll come with you,
+17 piglet | It isn’t the sort of thing you can do in the afternoon,
+18 ?pooh | It’s a very particular morning thing, that has to be done in      <<“”
+18 pooh | About twelve,
+18 ?piglet | Between, as I was saying, the hours of twelve and twelve fiv      <<“”
+18 ?piglet | So, really, dear old Pooh, if you’ll excuse me—What’s that?      <<“”
+19 ?pooh | It’s Christopher Robin,      <<“” he said.
+20 piglet | Ah, then you’ll be all right,
+20 piglet | You’ll be quite safe with him.
+20 piglet | Good-bye,
+21 ?pooh | Silly old Bear,      <<“” he said, “”
+21 ?pooh | what were you doing?      <<“” he said, “”
+21 ?pooh | First you went round the spinney twice by yourself, and then      <<“” he said, “”
+21 pooh | Wait a moment,
+22 pooh | Yes,
+22 pooh | I see now,
+22 ?piglet | I have been Foolish and Deluded,      <<“” said he, “”
+22 ?piglet | and I am a Bear of No Brain at All.      <<“” said he, “”
+23 robin | You’re the Best Bear in All the World,
+23 pooh | Am I?
+23 ?robin | Anyhow,      <<“” he said, “”
+23 ?robin | it is nearly Luncheon Time.      <<“” he said, “”
+# pooh-04
+1 ?narrator | Why?      <<The Old Grey Donkey, Eeyore, stood by himself in a thistly corner of the forest, his front
+1 ?narrator | Wherefore?      <<The Old Grey Donkey, Eeyore, stood by himself in a thistly corner of the forest, his front
+1 ?narrator | Inasmuch as which?      <<The Old Grey Donkey, Eeyore, stood by himself in a thistly corner of the forest, his front
+2 ?narrator | How do you do?      <<So when Winnie-the-Pooh came stumping along, Eeyore was very glad to be able to stop think
+2 pooh | And how are you?
+2 ?narrator | Not very how,      <<“” he said.
+3 ?pooh | I don’t seem to have felt at all how for a long time.      <<“”
+3 pooh | Dear, dear,
+3 pooh | I’m sorry about that.
+3 pooh | Let’s have a look at you.
+4 ?narrator | Why, what’s happened to your tail?      <<“” he said in surprise.
+4 eeyore | What has happened to it?
+4 ?narrator | It isn’t there!      <<“”
+4 ?eeyore | Are you sure?      <<“”
+5 ?narrator | Well, either a tail is there or it isn’t there.      <<“”
+5 ?narrator | You can’t make a mistake about it.      <<“”
+5 ?narrator | And yours isn’t there!      <<“”
+5 ?eeyore | Then what is?      <<“”
+5 ?narrator | Nothing.      <<“”
+6 eeyore | Let’s have a look,
+6 eeyore | I believe you’re right.
+7 pooh | Of course I’m right,
+7 eeyore | That Accounts for a Good Deal,
+7 eeyore | It Explains Everything. No Wonder.
+7 pooh | You must have left it somewhere,
+7 eeyore | Somebody must have taken it,
+7 eeyore | How Like Them,
+8 ?pooh | Eeyore,      <<“” he said solemnly, “”
+8 ?pooh | I, Winnie-the-Pooh, will find your tail for you.      <<“” he said solemnly, “”
+8 eeyore | Thank you, Pooh,
+8 eeyore | You’re a real friend,
+8 eeyore | Not like Some,
+11 pooh | And if anyone knows anything about anything,
+11 pooh | it’s Owl who knows something about something,
+11 pooh | or my name’s not Winnie-the-Pooh,
+11 pooh | Which it is,
+11 pooh | So there you are.
+14 ?eeyore | Owl!      <<Winnie-the-Pooh read the two notices very carefully, first from left to right, and afterwa
+14 ?eeyore | I require an answer!      <<Winnie-the-Pooh read the two notices very carefully, first from left to right, and afterwa
+14 ?eeyore | It’s Bear speaking.      <<Winnie-the-Pooh read the two notices very carefully, first from left to right, and afterwa
+14 ?pooh | Hallo, Pooh,      <<“” he said.
+15 ?eeyore | How’s things?      <<“”
+15 pooh | Terrible and Sad,
+15 pooh | because Eeyore, who is a friend of mine, has lost his tail.
+15 pooh | And he’s Moping about it.
+15 pooh | So could you very kindly tell me how to find it for him?
+15 owl | Well,
+15 owl | the customary procedure in such cases is as follows.
+15 pooh | What does Crustimoney Proseedcake mean?
+16 ?owl | For I am a Bear of Very Little Brain, and long words Bother       <<“”
+16 ?pooh | It means the Thing to Do.      <<“”
+16 pooh | As long as it means that, I don’t mind,
+16 ?owl | The thing to do is as follows.      <<“”
+16 ?owl | First, Issue a Reward. Then—      <<“”
+16 pooh | Just a moment,
+17 ?owl | What do we do to this—what you were saying?      <<“”
+17 ?owl | You sneezed just as you were going to tell me.      <<“”
+17 ?pooh | I didn’t sneeze.      <<“”
+17 ?owl | Yes, you did, Owl.      <<“”
+17 ?pooh | Excuse me, Pooh, I didn’t.      <<“”
+17 ?pooh | You can’t sneeze without knowing it.      <<“”
+17 ?owl | Well, you can’t know it without something having been sneeze      <<“”
+17 ?pooh | What I said was, ‘First Issue a Reward’.      <<“”
+17 pooh | You’re doing it again,
+18 owl | A Reward!
+18 owl | We write a notice to say that we will give a large something
+18 pooh | I see, I see,
+18 pooh | Talking about large somethings,
+18 pooh | I generally have a small something about now—about this time
+18 pooh | just a mouthful of condensed milk or whatnot, with perhaps a
+19 owl | Well, then,
+19 owl | we write out this notice, and we put it up all over the fore
+19 pooh | A lick of honey,
+19 pooh | or—or not, as the case may be.
+20 ?owl | It was he who wrote the ones on my front door for me.      <<“”
+20 ?owl | Did you see them, Pooh?      <<“”
+21 owl | Yes
+21 owl | No
+21 owl | Yes, yes,
+21 owl | No, not at all,
+21 owl | Didn’t you see them?
+21 owl | Come and look at them now.
+22 owl | Handsome bell-rope, isn’t it?
+23 ?pooh | It reminds me of something,      <<“” he said, “”
+23 ?pooh | but I can’t think what.      <<“” he said, “”
+23 ?pooh | Where did you get it?      <<“” he said, “”
+23 ?owl | I just came across it in the Forest.      <<“”
+23 ?owl | It was hanging over a bush, and I thought at first somebody       <<“”
+24 pooh | Owl,
+24 pooh | you made a mistake.
+24 pooh | Somebody did want it.
+24 ?owl | Who?      <<“”
+24 ?pooh | Eeyore. My dear friend Eeyore.      <<“”
+24 ?pooh | He was—he was fond of it.      <<“”
+24 ?owl | Fond of it?      <<“”
+24 pooh | Attached to it,
+26 pooh | I,
+26 pooh | At a quarter to two (Only it was quarter to eleven really), 
+# pooh-05
+1 robin | I saw a Heffalump to-day, Piglet.
+1 piglet | What was it doing?
+1 robin | Just lumping along,
+1 robin | I don’t think it saw me.
+1 piglet | I saw one once,
+2 ?robin | At least, I think I did,      <<“” he said. “”
+2 ?robin | Only perhaps it wasn’t.      <<“” he said. “”
+2 pooh | So did I,
+2 robin | You don’t often see them,
+2 piglet | Not now,
+2 pooh | Not at this time of year,
+4 piglet | If you see what I mean, Pooh,
+4 piglet | It’s just what I think myself, Piglet,
+4 piglet | But, on the other hand, Pooh, we must remember,
+4 piglet | Quite true, Piglet, although I had forgotten it for the mome
+5 ?pooh | Piglet, I have decided something.      <<“”
+5 ?piglet | What have you decided, Pooh?      <<“”
+5 ?pooh | I have decided to catch a Heffalump.      <<“”
+5 pooh | How?
+5 pooh | Pooh, you couldn’t!
+6 pooh | I shall do it,
+6 pooh | by means of a trap.
+6 pooh | And it must be a Cunning Trap, so you will have to help me, 
+6 piglet | Pooh,
+6 piglet | I will.
+6 piglet | How shall we do it?
+6 piglet | That’s just it. How?
+7 piglet | Why?
+7 pooh | Why what?
+7 ?piglet | Why would he fall in?      <<“”
+11 pooh | But then he would see us digging it,
+11 ?piglet | Not if he was looking at the sky.      <<“”
+11 pooh | He would Suspect,
+11 pooh | if he happened to look down.
+11 pooh | It isn’t as easy as I thought.
+11 pooh | I suppose that’s why Heffalumps hardly ever get caught.
+11 piglet | That must be it,
+12 ?pooh | If only I could think of something!      <<They sighed and got up; and when they had taken a few gorse prickles out of themselves the
+12 piglet | Suppose,
+12 piglet | you wanted to catch me, how would you do it?
+13 piglet | Well,
+13 piglet | I should do it like this.
+13 piglet | I should make a Trap, and I should put a Jar of Honey in the
+14 pooh | And I would go in after it,
+14 pooh | only very carefully so as not to hurt myself, and I would ge
+15 ?piglet | Yes, well never mind about that.      <<“”
+15 ?piglet | There you would be, and there I should catch you.      <<“”
+15 ?piglet | Now the first thing to think of is, What do Heffalumps like?      <<“”
+15 ?piglet | I should think acorns, shouldn’t you?      <<“”
+15 ?piglet | We’ll get a lot of—I say, wake up, Pooh!      <<“”
+16 piglet | All right, honey then,
+16 piglet | All right, haycorns.
+16 piglet | Honey,
+17 ?pooh | I’ll dig the pit, while you go and get the honey.      <<“”
+17 pooh | Very well,
+19 pooh | But you never can tell,
+19 pooh | I remember my uncle saying once that he had seen cheese just
+19 pooh | Yes,
+19 pooh | it is.
+19 pooh | No doubt about that.
+19 pooh | And honey, I should say, right down to the bottom of the jar
+20 ?piglet | somebody put cheese in at the bottom just for a joke.      <<Unless, of course,” he said, “” And he gave a deep sigh. “”
+20 ?piglet | Perhaps I had better go a little further ... just in case ..      <<Unless, of course,” he said, “” And he gave a deep sigh. “”
+20 ?piglet | I was right.      <<Unless, of course,” he said, “” And he gave a deep sigh. “”
+20 ?piglet | It is honey, right the way down.      <<Unless, of course,” he said, “” And he gave a deep sigh. “”
+21 piglet | Got it?
+21 piglet | Yes, but it isn’t quite a full jar,
+21 piglet | No, it isn’t!
+22 pooh | Yes.
+23 piglet | Well, good night, Pooh,
+23 piglet | And we meet at six o’clock to-morrow morning by the Pine Tre
+23 ?pooh | Six o’clock, Piglet.      <<“”
+23 ?pooh | And have you got any string?      <<“”
+23 ?piglet | No. Why do you want string?      <<“”
+24 ?pooh | To lead them home with.      <<“”
+24 ?piglet | Oh! ... I think Heffalumps come if you whistle.      <<“”
+24 ?pooh | Some do and some don’t.      <<“”
+24 ?pooh | You never can tell with Heffalumps.      <<“”
+24 ?pooh | Well, good night!      <<“”
+24 ?piglet | Good night!      <<“”
+25 ?pooh | That’s funny,      <<“” he thought. “”
+25 ?pooh | I know I had a jar of honey there.      <<“” he thought. “”
+28 pooh | Bother!
+28 pooh | It all comes of trying to be kind to Heffalumps.
+29 ?piglet | Very good honey this, I don’t know when I’ve tasted better,      <<For some minutes he lay there miserably, but when the five hundred and eighty-seventh Heff
+32 pooh | Bother!
+32 pooh | A Heffalump has been eating it!
+32 pooh | Oh, no, I did. I forgot.
+33 ?piglet | Oh!      <<By and by Piglet woke up. As soon as he woke he said to himself, “” Then he said bravely, 
+33 ?piglet | Yes,      <<By and by Piglet woke up. As soon as he woke he said to himself, “” Then he said bravely, 
+33 ?piglet | Quite so.      <<By and by Piglet woke up. As soon as he woke he said to himself, “” Then he said bravely, 
+33 ?piglet | Heffalumps.      <<By and by Piglet woke up. As soon as he woke he said to himself, “” Then he said bravely, 
+38 piglet | Oh, dear, oh, dear, oh, dear!
+39 ?pooh | Bother!      <<“” he said, inside the jar, and “” and, mostly, “”
+39 ?pooh | Oh, help!      <<“” he said, inside the jar, and “” and, mostly, “”
+39 ?pooh | Ow!      <<“” he said, inside the jar, and “” and, mostly, “”
+41 piglet | Help, help!
+41 piglet | a Heffalump, a Horrible Heffalump!
+41 piglet | Help, help, a Herrible Hoffalump!
+41 piglet | Hoff, Hoff, a Hellible Horralump!
+41 piglet | Holl, Holl, a Hoffable Hellerump!
+42 robin | Whatever’s the matter, Piglet?
+42 piglet | Heff,
+42 piglet | a Heff—a Heff—a Heffalump.
+42 ?robin | Where?      <<“”
+42 piglet | Up there,
+43 ?robin | What did it look like?      <<“”
+43 ?piglet | Like—like—It had the biggest head you ever saw, Christopher       <<“”
+43 ?piglet | A great enormous thing, like—like nothing.      <<“”
+43 ?piglet | A huge big—well, like a—I don’t know—like an enormous big no      <<“”
+43 ?piglet | Like a jar.      <<“”
+43 robin | Well,
+43 robin | I shall go and look at it.
+44 piglet | I can hear it, can’t you?
+44 robin | I can hear something,
+45 piglet | There!
+45 piglet | Isn’t it awful?
+46 robin | Oh, Bear!
+46 robin | How I do love you!
+46 pooh | So do I,
+# pooh-06
+1 ?narrator | Pathetic,      <<“” he said. “”
+1 ?narrator | That’s what it is. Pathetic.      <<“” he said. “”
+2 ?narrator | As I thought,      <<“” he said. “”
+2 ?narrator | No better from this side.      <<“” he said. “”
+2 ?narrator | But nobody minds. Nobody cares.      <<“” he said. “”
+2 ?narrator | Pathetic, that’s what it is.      <<“” he said. “”
+2 pooh | Good morning, Eeyore,
+3 eeyore | Good morning, Pooh Bear,
+3 eeyore | If it is a good morning,
+3 eeyore | Which I doubt,
+3 ?pooh | Why, what’s the matter?      <<“”
+3 ?eeyore | Nothing, Pooh Bear, nothing.      <<“”
+3 ?eeyore | We can’t all, and some of us don’t.      <<“”
+3 ?eeyore | That’s all there is to it.      <<“”
+3 pooh | Can’t all what?
+4 ?eeyore | Gaiety. Song-and-dance. Here we go round the mulberry bush.      <<“”
+4 pooh | Oh!
+4 pooh | What mulberry bush is that?
+4 eeyore | Bon-hommy,
+4 eeyore | French word meaning bonhommy,
+4 eeyore | I’m not complaining, but There It Is.
+6 ?pooh | Cottleston, Cottleston, Cottleston Pie.      <<Cottleston, Cottleston, Cottleston Pie, A fly can’t bird, but a bird can fly. Ask me a rid
+7 ?eeyore | Cottleston, Cottleston, Cottleston Pie.      <<Cottleston, Cottleston, Cottleston Pie, A fish can’t whistle and neither can I. Ask me a r
+8 ?pooh | Cottleston, Cottleston, Cottleston Pie.      <<Cottleston, Cottleston, Cottleston Pie, Why does a chicken, I don’t know why. Ask me a rid
+9 eeyore | That’s right,
+9 eeyore | Sing. Umty-tiddly, umty-too.
+9 eeyore | Here we go gathering Nuts and May. Enjoy yourself.
+9 pooh | I am,
+9 eeyore | Some can,
+9 ?pooh | Why, what’s the matter?      <<“”
+9 ?eeyore | Is anything the matter?      <<“”
+9 ?pooh | You seem so sad, Eeyore.      <<“”
+10 ?eeyore | Sad? Why should I be sad?      <<“”
+10 ?eeyore | It’s my birthday.      <<“”
+10 ?eeyore | The happiest day of the year.      <<“”
+10 pooh | Your birthday?
+10 ?eeyore | Of course it is.      <<“” He waved a foot from side to side. “”
+10 ?eeyore | Can’t you see?      <<“” He waved a foot from side to side. “”
+10 ?eeyore | Look at all the presents I have had.      <<“” He waved a foot from side to side. “”
+10 ?eeyore | Look at the birthday cake.      <<“” He waved a foot from side to side. “”
+10 ?eeyore | Candles and pink sugar.      <<“” He waved a foot from side to side. “”
+11 pooh | Presents?
+11 pooh | Birthday cake?
+11 pooh | Where?
+11 ?eeyore | Can’t you see them?      <<“”
+11 pooh | No,
+11 eeyore | Neither can I,
+11 eeyore | Joke,
+11 eeyore | Ha ha!
+12 ?pooh | But is it really your birthday?      <<“” he asked.
+12 ?eeyore | It is.      <<“”
+12 ?pooh | Oh! Well, Many happy returns of the day, Eeyore.      <<“”
+12 ?eeyore | And many happy returns to you, Pooh Bear.      <<“”
+12 ?pooh | But it isn’t my birthday.      <<“”
+12 ?eeyore | No, it’s mine.      <<“”
+13 ?pooh | But you said ‘Many happy returns’—      <<“”
+13 ?eeyore | Well, why not?      <<“”
+13 ?eeyore | You don’t always want to be miserable on my birthday, do you      <<“”
+13 pooh | Oh, I see,
+13 eeyore | It’s bad enough,
+13 eeyore | being miserable myself, what with no presents and no cake an
+14 eeyore | Stay there!
+15 ?pooh | Hallo, Piglet,      <<“” he said.
+15 piglet | Hallo, Pooh,
+15 ?pooh | What are you trying to do?      <<“”
+15 piglet | I was trying to reach the knocker,
+16 ?pooh | I just came round—      <<“”
+16 pooh | Let me do it for you,
+16 pooh | I have just seen Eeyore,
+16 pooh | and poor Eeyore is in a Very Sad Condition, because it’s his
+17 piglet | But Pooh,
+17 piglet | it’s your own house!
+17 pooh | Oh!
+17 pooh | So it is,
+17 pooh | Well, let’s go in.
+18 ?piglet | I’m giving this to Eeyore,      <<“” he explained, “”
+18 ?piglet | as a present.      <<“” he explained, “”
+18 ?piglet | What are you going to give?      <<“” he explained, “”
+18 piglet | Couldn’t I give it too?
+19 ?pooh | From both of us?      <<“”
+19 pooh | No,
+19 pooh | That would not be a good plan.
+19 ?piglet | All right, then, I’ll give him a balloon.      <<“”
+19 ?piglet | I’ve got one left from my party.      <<“”
+19 ?piglet | I’ll go and get it now, shall I?      <<“”
+19 ?pooh | That, Piglet, is a very good idea.      <<“”
+19 ?pooh | It is just what Eeyore wants to cheer him up.      <<“”
+19 ?pooh | Nobody can be uncheered with a balloon.      <<“”
+21 ?piglet | Now then, Pooh, time for a little something.      <<He hadn’t gone more than half-way when a sort of funny feeling began to creep all over him
+22 pooh | Dear, dear,
+22 pooh | I didn’t know it was as late as that.
+22 pooh | Lucky I brought this with me,
+22 pooh | Many a bear going out on a warm day like this would never ha
+23 ?piglet | Now let me see,      <<“” he thought, as he took his last lick of the inside of the jar, “” He got up slowly.
+23 ?piglet | where was I going?      <<“” he thought, as he took his last lick of the inside of the jar, “” He got up slowly.
+23 ?piglet | Ah, yes, Eeyore.      <<“” he thought, as he took his last lick of the inside of the jar, “” He got up slowly.
+24 pooh | Bother!
+24 pooh | What shall I do?
+24 pooh | I must give him something.
+24 ?piglet | Well, it’s a very nice pot, even if there’s no honey in it,       <<For a little while he couldn’t think of anything. Then he thought: “”
+25 ?pooh | Good morning, Owl,      <<“” he said.
+25 owl | Good morning, Pooh,
+25 pooh | Many happy returns of Eeyore’s birthday,
+25 ?owl | Oh, is that what it is?      <<“”
+25 ?pooh | What are you giving him, Owl?      <<“”
+26 ?owl | What are you giving him, Pooh?      <<“”
+26 ?pooh | I’m giving him a Useful Pot to Keep Things In, and I wanted       <<“”
+26 owl | Is this it?
+26 ?pooh | Yes, and I wanted to ask you—      <<“”
+26 owl | Somebody has been keeping honey in it,
+27 pooh | You can keep anything in it,
+27 pooh | It’s Very Useful like that.
+27 pooh | And I wanted to ask you—
+27 ?owl | You ought to write ‘A Happy Birthday’ on it.      <<“”
+27 pooh | That was what I wanted to ask you,
+27 pooh | Because my spelling is Wobbly.
+27 pooh | It’s good spelling but it Wobbles, and the letters get in th
+28 owl | It’s a nice pot,
+28 owl | Couldn’t I give it too?
+28 owl | From both of us?
+28 pooh | No,
+28 pooh | That would not be a good plan.
+28 pooh | Now I’ll just wash it first, and then you can write on it.
+29 ?owl | birthday.      <<Well, he washed the pot out, and dried it, while Owl licked the end of his pencil, and won
+29 ?pooh | Can you read, Pooh?      <<“” he asked a little anxiously. “”
+29 ?pooh | There’s a notice about knocking and ringing outside my door,      <<“” he asked a little anxiously. “”
+29 ?pooh | Could you read it?      <<“” he asked a little anxiously. “”
+29 ?owl | Christopher Robin told me what it said, and then I could.      <<“”
+30 ?pooh | Well, I’ll tell you what this says, and then you’ll be able       <<“”
+30 owl | I’m just saying ‘A Happy Birthday’,
+31 pooh | It’s a nice long one,
+31 ?owl | Well, actually, of course, I’m saying ‘A Very Happy Birthday      <<“”
+31 pooh | Oh, I see,
+34 ?owl | Well, even if I’m in the moon, I needn’t be face downwards a      <<At first he thought that the whole world had blown up; and then he thought that perhaps on
+35 ?pooh | Well, that’s funny,      <<“” he thought. “”
+35 ?pooh | I wonder what that bang was.      <<“” he thought. “”
+35 ?pooh | I couldn’t have made such a noise just falling down.      <<“” he thought. “”
+35 ?pooh | And where’s my balloon?      <<“” he thought. “”
+35 ?pooh | And what’s that small piece of damp rag doing?      <<“” he thought. “”
+35 piglet | Oh, dear!
+36 ?pooh | Oh, dear, oh, dearie, dearie, dear!      <<“”
+36 ?pooh | Well, it’s too late now.      <<“”
+36 ?pooh | I can’t go back, and I haven’t another balloon, and perhaps       <<“”
+37 piglet | Good morning, Eeyore,
+37 eeyore | Good morning, Little Piglet,
+37 eeyore | If it is a good morning,
+37 eeyore | Which I doubt,
+37 eeyore | Not that it matters,
+37 piglet | Many happy returns of the day,
+38 ?eeyore | Just say that again,      <<“” he said.
+38 ?piglet | Many hap—      <<“”
+38 ?eeyore | Wait a moment.      <<“”
+38 ?piglet | I did this yesterday,      <<Balancing on three legs, he began to bring his fourth leg very cautiously up to his ear. “
+38 ?piglet | It’s quite easy.      <<Balancing on three legs, he began to bring his fourth leg very cautiously up to his ear. “
+39 piglet | Many happy returns of the day,
+39 ?eeyore | Meaning me?      <<“”
+39 ?piglet | Of course, Eeyore.      <<“”
+39 ?eeyore | My birthday?      <<“”
+39 ?piglet | Yes.      <<“”
+40 ?eeyore | Me having a real birthday?      <<“”
+40 ?piglet | Yes, Eeyore, and I’ve brought you a present.      <<“”
+40 ?eeyore | I must have that in the other ear,      <<“” he said. “”
+40 ?eeyore | Now then.      <<“” he said. “”
+41 piglet | A present,
+41 ?eeyore | Meaning me again?      <<“”
+41 ?piglet | Yes.      <<“”
+41 ?eeyore | My birthday still?      <<“”
+41 ?piglet | Of course, Eeyore.      <<“”
+41 ?eeyore | Me going on having a real birthday?      <<“”
+42 ?piglet | Yes, Eeyore, and I brought you a balloon.      <<“”
+42 eeyore | Balloon?
+42 eeyore | You did say balloon?
+42 eeyore | One of those big coloured things you blow up?
+42 eeyore | Gaiety, song-and-dance, here we are and there we are?
+42 ?piglet | Yes, but I’m afraid—I’m very sorry, Eeyore—but when I was ru      <<“”
+42 ?eeyore | Dear, dear, how unlucky!      <<“”
+43 ?piglet | No, but I—I—oh, Eeyore, I burst the balloon!      <<“”
+43 eeyore | My balloon?
+43 ?piglet | My birthday balloon?      <<“”
+43 piglet | Yes, Eeyore,
+44 ?eeyore | Here it is.      <<“” And he gave Eeyore the small piece of damp rag.
+44 ?eeyore | With—with many happy returns of the day.      <<“” And he gave Eeyore the small piece of damp rag.
+44 eeyore | Is this it?
+44 ?piglet | My present?      <<“”
+44 ?eeyore | The balloon?      <<“”
+44 ?piglet | Yes.      <<“”
+45 eeyore | Thank you, Piglet,
+45 eeyore | You don’t mind my asking,
+45 eeyore | but what colour was this balloon when it—when it was a ballo
+45 ?piglet | Red.      <<“”
+45 ?eeyore | I just wondered....      <<“” he murmured to himself. “”
+45 ?eeyore | Red,      <<“” he murmured to himself. “”
+45 ?eeyore | My favourite colour....      <<“” he murmured to himself. “”
+45 ?eeyore | How big was it?      <<“” he murmured to himself. “”
+45 ?piglet | About as big as me.      <<“”
+45 ?eeyore | I just wondered....      <<“”
+46 ?piglet | My favourite size. Well, well.      <<About as big as Piglet,” he said to himself sadly. “”
+46 pooh | Many happy returns of the day,
+47 eeyore | Thank you, Pooh, I’m having them,
+47 pooh | I’ve brought you a little present,
+47 eeyore | I’ve had it,
+48 pooh | It’s a Useful Pot,
+48 pooh | Here it is.
+48 pooh | And it’s got ‘A Very Happy Birthday with love from Pooh’ wri
+48 pooh | That’s what all that writing is.
+48 pooh | And it’s for putting things in. There!
+48 ?eeyore | Why!      <<“” he said.
+49 ?pooh | I believe my Balloon will just go into that Pot!      <<“”
+49 pooh | Oh, no, Eeyore,
+49 pooh | Balloons are much too big to go into Pots.
+49 pooh | What you do with a balloon is, you hold the balloon—
+49 eeyore | Not mine,
+49 eeyore | Look, Piglet!
+50 pooh | So it does!
+50 pooh | It goes in!
+50 piglet | So it does!
+50 piglet | And it comes out!
+51 eeyore | Doesn’t it?
+51 eeyore | It goes in and out like anything.
+51 pooh | I’m very glad,
+51 pooh | that I thought of giving you a Useful Pot to put things in.
+51 piglet | I’m very glad,
+51 piglet | that I thought of giving you Something to put in a Useful Po
+52 robin | And didn’t I give him anything?
+52 ?piglet | Of course you did,      <<“” I said. “”
+52 ?piglet | You gave him—don’t you remember—a little—a little—      <<“” I said. “”
+52 ?robin | I gave him a box of paints to paint things with.      <<“”
+52 ?piglet | That was it.      <<“”
+53 ?robin | Why didn’t I give it to him in the morning?      <<“”
+53 ?piglet | You were so busy getting his party ready for him.      <<“”
+53 ?piglet | He had a cake with icing on the top, and three candles, and       <<“”
+53 robin | Yes, I remember,
+# pooh-07
+1 robin | How did they come here?
+1 robin | In the Usual Way, if you know what I mean, Pooh,
+1 robin | Oh!
+2 ?narrator | In the Usual Way. Ah!      <<Then he nodded his head twice and said, “” Then he went to call upon his friend Piglet to 
+2 rabbit | What I don’t like about it is this,
+2 rabbit | Here are we—you, Pooh, and you, Piglet, and Me—and suddenly—
+2 pooh | And Eeyore,
+3 ?rabbit | And Eeyore—and then suddenly—      <<“”
+3 pooh | And Owl,
+3 ?rabbit | And Owl—and then all of a sudden—      <<“”
+3 pooh | Oh, and Eeyore,
+3 pooh | I was forgetting him.
+3 rabbit | Here—we—are,
+3 rabbit | all—of—us, and then, suddenly, we wake up one morning and, w
+3 rabbit | We find a Strange Animal among us.
+4 piglet | Sixteen,
+4 rabbit | Seventeen, isn’t it?
+4 rabbit | And one more for a handkerchief—that’s eighteen.
+4 rabbit | Eighteen pockets in one suit!
+4 rabbit | I haven’t time.
+5 pooh | I make it fifteen.
+5 rabbit | What?
+5 ?pooh | Fifteen.      <<“”
+5 ?rabbit | Fifteen what?      <<“”
+5 ?pooh | Your family.      <<“”
+5 ?rabbit | What about them?      <<“”
+6 rabbit | Did I?
+6 ?pooh | Yes, you said—      <<“”
+6 piglet | Never mind, Pooh,
+6 ?pooh | The question is, What are we to do about Kanga?      <<“”
+6 pooh | Oh, I see,
+7 rabbit | The best way,
+7 rabbit | would be this.
+7 rabbit | The best way would be to steal Baby Roo and hide him, and th
+7 pooh | Aha!
+7 pooh | Aha! Aha! ...
+7 pooh | Of course,
+7 pooh | we could say ‘Aha!’ even if we hadn’t stolen Baby Roo.
+7 rabbit | Pooh,
+7 rabbit | you haven’t any brain.
+8 pooh | I know,
+8 ?rabbit | We say ‘Aha!’ so that Kanga knows that we know where Baby Ro      <<“”
+9 ?pooh | I suppose it’s just practice,      <<Sometimes it seemed to him that it did mean what Rabbit said, and sometimes it seemed to h
+9 ?pooh | I wonder if Kanga will have to practise too so as to underst      <<Sometimes it seemed to him that it did mean what Rabbit said, and sometimes it seemed to h
+9 piglet | There’s just one thing,
+9 piglet | I was talking to Christopher Robin, and he said that a Kanga
+10 rabbit | Piglet,
+10 rabbit | you haven’t any pluck.
+10 piglet | It is hard to be brave,
+10 piglet | when you’re only a Very Small Animal.
+11 ?rabbit | It is because you are a very small animal that you will be U      <<“”
+12 pooh | What about me?
+13 ?rabbit | I suppose I shan’t be useful?      <<“”
+13 piglet | Never mind, Pooh,
+13 piglet | Another time perhaps.
+13 rabbit | Without Pooh,
+13 rabbit | the adventure would be impossible.
+13 piglet | Oh!
+13 piglet | Impossible without Me!
+13 piglet | That sort of Bear.
+14 rabbit | Now listen all of you,
+18 ?piglet | And—Afterwards?      <<“”
+18 ?rabbit | How do you mean?      <<“”
+18 ?piglet | When Kanga does Discover the Difference?      <<“”
+18 ?rabbit | Then we all say ‘Aha!’      <<“”
+19 ?piglet | All three of us?      <<“”
+19 ?rabbit | Yes.      <<“”
+19 ?piglet | Oh!      <<“”
+19 ?rabbit | Why, what’s the trouble, Piglet?      <<“”
+19 piglet | Nothing,
+19 piglet | as long as we all three say it.
+19 piglet | As long as we all three say it,
+19 piglet | I don’t mind,
+19 piglet | but I shouldn’t care to say ‘Aha!’ by myself.
+19 piglet | It wouldn’t sound nearly so well.
+20 ?rabbit | you are quite sure about what you said about the winter mont      <<By the way,” he said, “”
+20 ?piglet | The winter months?      <<“”
+20 ?rabbit | Yes, only being Fierce in the Winter Months.      <<“”
+20 ?piglet | Oh, yes, yes, that’s all right. Well, Pooh?      <<“”
+20 ?piglet | You see what you have to do?      <<“”
+20 pooh | No,
+20 pooh | Not yet,
+20 pooh | What do I do?
+21 ?piglet | Well, you just have to talk very hard to Kanga so as she doe      <<“”
+21 ?pooh | Oh! What about?      <<“”
+21 ?piglet | Anything you like.      <<“”
+21 ?pooh | You mean like telling her a little bit of poetry or somethin      <<“”
+21 rabbit | That’s it,
+21 rabbit | Splendid.
+21 rabbit | Now come along.
+22 ?pooh | Just one more jump, dear, and then we must go home.      <<Kanga and Roo were spending a quiet afternoon in a sandy part of the Forest. Baby Roo was 
+22 ?rabbit | Good afternoon, Kanga.      <<“”
+23 ?pooh | Good afternoon, Pooh.      <<“”
+23 roo | Look at me jumping,
+23 ?pooh | Hallo, Roo, my little fellow!      <<“”
+23 kanga | We were just going home,
+23 kanga | Good afternoon, Rabbit.
+23 kanga | Good afternoon, Piglet.
+24 rabbit | Good afternoon,
+24 rabbit | Hallo, Roo,
+24 pooh | Oh, Kanga,
+24 pooh | I don’t know if you are interested in Poetry at all?
+25 kanga | Hardly at all,
+25 pooh | Oh!
+25 ?kanga | Roo, dear, just one more jump and then we must go home.      <<“”
+25 rabbit | Go on,
+25 pooh | Talking of Poetry,
+25 pooh | I made up a little piece as I was coming along.
+26 kanga | Fancy!
+26 kanga | Now Roo, dear—
+26 rabbit | You’ll like this piece of poetry,
+26 piglet | You’ll love it,
+26 rabbit | You must listen very carefully,
+26 piglet | So as not to miss any of it,
+26 kanga | Oh, yes,
+27 rabbit | How did it go, Pooh?
+32 kanga | Yes, it is, isn’t it?
+32 kanga | Just one more jump, Roo, dear, and then we really must be go
+32 pooh | Talking of Poetry,
+32 pooh | have you ever noticed that tree right over there?
+32 kanga | Where?
+33 ?pooh | Now, Roo—      <<“”
+33 pooh | Right over there,
+33 kanga | No,
+33 kanga | Now jump in, Roo, dear, and we’ll go home.
+33 rabbit | You ought to look at that tree right over there,
+33 rabbit | Shall I lift you in, Roo?
+33 pooh | I can see a bird in it from here,
+34 ?rabbit | Or is it a fish?      <<“”
+34 rabbit | You ought to see that bird from here,
+34 rabbit | Unless it’s a fish.
+34 piglet | It isn’t a fish, it’s a bird,
+34 rabbit | So it is,
+34 pooh | Is it a starling or a blackbird?
+34 rabbit | That’s the whole question,
+35 ?pooh | Is it a blackbird or a starling?      <<“”
+35 rabbit | In you go, Roo!
+35 kanga | Why, where’s Rabbit?
+36 ?rabbit | Are you all right, Roo, dear?      <<“”
+36 pooh | Rabbit had to go away,
+36 pooh | I think he thought of something he had to go and see about s
+36 ?rabbit | And Piglet?      <<“”
+36 ?pooh | I think Piglet thought of something at the same time. Sudden      <<“”
+37 kanga | Well, we must be getting home,
+37 kanga | Good-bye, Pooh.
+37 ?pooh | I wish I could jump like that,      <<“” he thought. “”
+37 ?pooh | Some can and some can’t.      <<“” he thought. “”
+37 ?pooh | That’s how it is.      <<“” he thought. “”
+38 ?kanga | If this is flying I shall never really take to it.      <<“”
+38 ?pooh | Ooooooo!      <<And as he went up in the air he said, “” and as he came down he said, “”
+38 ?pooh | Ow!      <<And as he went up in the air he said, “” and as he came down he said, “”
+39 ?kanga | Ooooooo-ow, Ooooooo-ow, Ooooooo-ow      <<And he was saying, “” all the way to Kanga’s house.
+39 ?pooh | If they are having a joke with me, I will have a joke with t      <<Of course as soon as Kanga unbuttoned her pocket, she saw what had happened. Just for a mo
+40 ?kanga | Now then, Roo, dear,      <<“” she said, as she took Piglet out of her pocket. “”
+40 ?kanga | Bed-time.      <<“” she said, as she took Piglet out of her pocket. “”
+40 piglet | Aha!
+40 piglet | Aha!
+40 kanga | Bath first,
+41 piglet | Aha!
+42 kanga | I am not at all sure,
+42 kanga | that it wouldn’t be a good idea to have a cold bath this eve
+42 kanga | Would you like that, Roo, dear?
+42 ?piglet | Kanga, I see that the time has come to spleak painly.      <<“”
+43 kanga | Funny little Roo,
+43 piglet | I am not Roo,
+43 piglet | I am Piglet!
+43 kanga | Yes, dear, yes,
+43 kanga | And imitating Piglet’s voice too!
+43 kanga | So clever of him,
+43 kanga | What will he be doing next?
+44 piglet | Can’t you see?
+44 piglet | Haven’t you got eyes?
+44 piglet | Look at me!
+44 kanga | I am looking, Roo, dear,
+44 kanga | And you know what I told you yesterday about making faces.
+44 kanga | If you go on making faces like Piglet’s, you will grow up to
+44 kanga | Now then, into the bath, and don’t let me have to speak to y
+45 piglet | Ow!
+45 piglet | Let me out! I’m Piglet!
+45 kanga | Don’t open the mouth, dear, or the soap goes in,
+45 kanga | There!
+45 kanga | What did I tell you?
+46 ?piglet | You—you—you did it on purpose,      <<“” spluttered Piglet, as soon as he could speak again ... and then accidentally had anothe
+46 kanga | That’s right, dear, don’t say anything,
+46 kanga | Now,
+46 kanga | there’s your medicine, and then bed.
+47 piglet | W-w-what medicine?
+47 ?kanga | To make you grow big and strong, dear.      <<“”
+47 ?kanga | You don’t want to grow up small and weak like Piglet, do you      <<“”
+47 kanga | Come in,
+48 piglet | Christopher Robin, Christopher Robin!
+48 piglet | Tell Kanga who I am!
+48 piglet | She keeps saying I’m Roo.
+48 piglet | I’m not Roo, am I?
+48 ?kanga | You can’t be Roo,      <<“” he said, “”
+48 ?kanga | because I’ve just seen Roo playing in Rabbit’s house.      <<“” he said, “”
+48 kanga | Well!
+49 ?piglet | Fancy that! Fancy my making a mistake like that.      <<“”
+49 piglet | There you are!
+49 piglet | I told you so. I’m Piglet.
+49 ?kanga | Oh, you’re not Piglet,      <<“” he said. “”
+49 ?kanga | I know Piglet well, and he’s quite a different colour.      <<“” he said. “”
+51 kanga | I knew it wasn’t Piglet,
+51 kanga | I wonder who it can be.
+51 robin | Perhaps it’s some relation of Pooh’s,
+51 robin | What about a nephew or an uncle or something?
+51 robin | I shall call it Pootel,
+51 robin | Henry Pootel for short.
+# pooh-08
+2 ?narrator | Sing Ho! for the life of a Bear.      <<“”
+2 ?narrator | That’s a very good start for a song, but what about the seco      <<When he had got as far as this, he scratched his head, and thought to himself “” He tried 
+2 ?narrator | Ho,      <<When he had got as far as this, he scratched his head, and thought to himself “” He tried 
+2 ?narrator | Perhaps it would be better,      <<When he had got as far as this, he scratched his head, and thought to himself “” He tried 
+2 ?narrator | if I sang Hi for the life of a Bear.      <<When he had got as far as this, he scratched his head, and thought to himself “” He tried 
+3 ?narrator | Very well, then,      <<So he sang it ... but it wasn’t. “” he said, “”
+3 ?narrator | I shall sing that first line twice, and perhaps if I sing it      <<So he sang it ... but it wasn’t. “” he said, “”
+5 ?narrator | and if I go on singing it much longer,      <<He was so pleased with this song that he sang it all the way to the top of the Forest, “” 
+5 ?narrator | it will be time for the little something, and then the last       <<He was so pleased with this song that he sang it all the way to the top of the Forest, “” 
+6 ?narrator | Good-morning, Christopher Robin,      <<“” he called out.
+7 ?narrator | Hallo, Pooh Bear.      <<“”
+7 ?narrator | I can’t get this boot on.      <<“”
+7 pooh | That’s bad,
+7 ?narrator | Do you think you could very kindly lean against me, ’cos I k      <<“”
+8 pooh | And that’s that,
+8 pooh | What do we do next?
+8 robin | We are all going on an Expedition,
+8 robin | Thank you, Pooh.
+8 pooh | Going on an Expotition?
+8 pooh | I don’t think I’ve ever been on one of those.
+8 pooh | Where are we going to on this Expotition?
+9 ?robin | Expedition, silly old Bear.      <<“”
+9 ?robin | It’s got an ’x’ in it.      <<“”
+9 pooh | Oh!
+9 pooh | I know.
+9 ?robin | We’re going to discover the North Pole.      <<“”
+9 pooh | Oh!
+9 pooh | What is the North Pole?
+9 robin | It’s just a thing you discover,
+10 pooh | Oh! I see,
+10 pooh | Are bears any good at discovering it?
+10 ?robin | Of course they are.      <<“”
+10 ?robin | And Rabbit and Kanga and all of you.      <<“”
+10 ?robin | It’s an Expedition.      <<“”
+10 ?robin | That’s what an Expedition means.      <<“”
+10 ?robin | A long line of everybody.      <<“”
+10 ?robin | You’d better tell the others to get ready, while I see if my      <<“”
+10 ?robin | And we must all bring Provisions.      <<“”
+11 ?pooh | Bring what?      <<“”
+11 ?robin | Things to eat.      <<“”
+11 pooh | Oh!
+11 pooh | I thought you said Provisions.
+11 pooh | I’ll go and tell them.
+12 ?robin | Hallo, Rabbit,      <<“” he said, “”
+12 ?robin | is that you?      <<“” he said, “”
+12 rabbit | Let’s pretend it isn’t,
+12 rabbit | and see what happens.
+12 ?robin | I’ve got a message for you.      <<“”
+12 ?rabbit | I’ll give it to him.      <<“”
+13 ?robin | We’re all going on an Expotition with Christopher Robin!      <<“”
+13 ?rabbit | What is it when we’re on it?      <<“”
+13 pooh | A sort of boat, I think,
+13 ?rabbit | Oh! that sort.      <<“”
+13 ?pooh | Yes. And we’re going to discover a Pole or something.      <<“”
+14 rabbit | We are, are we?
+14 ?pooh | Yes. And we’ve got to bring Pro—things to eat with us.      <<“”
+14 ?pooh | In case we want to eat them.      <<“”
+14 ?pooh | Now I’m going down to Piglet’s.      <<“”
+14 ?pooh | Tell Kanga, will you?      <<“”
+16 ?rabbit | it      <<He had just discovered that it would be never, and was trying to remember what “” was, and
+16 pooh | Oh! Piglet,
+16 pooh | we’re going on an Expotition, all of us, with things to eat.
+16 pooh | To discover something.
+17 piglet | To discover what?
+17 ?pooh | Oh! just something.      <<“”
+17 ?piglet | Nothing fierce?      <<“”
+17 ?pooh | Christopher Robin didn’t say anything about fierce.      <<“”
+17 ?pooh | He just said it had an ’x’.      <<“”
+17 piglet | It isn’t their necks I mind,
+17 piglet | It’s their teeth.
+17 piglet | But if Christopher Robin is coming I don’t mind anything.
+18 rabbit | I didn’t ask them,
+18 rabbit | They just came.
+18 rabbit | They always do.
+18 rabbit | They can march at the end, after Eeyore.
+19 eeyore | What I say,
+19 eeyore | is that it’s unsettling.
+19 eeyore | I didn’t want to come on this Expo—what Pooh said.
+19 eeyore | I only came to oblige.
+19 eeyore | But here I am; and if I am the end of the Expo—what we’re ta
+19 eeyore | But if, every time I want to sit down for a little rest, I h
+20 owl | I see what Eeyore means,
+20 owl | If you ask me—
+20 eeyore | I’m not asking anybody,
+20 eeyore | I’m just telling everybody.
+20 eeyore | We can look for the North Pole, or we can play ‘Here we go g
+20 eeyore | It’s all the same to me.
+21 robin | Come on!
+21 pooh | Come on!
+21 owl | Come on!
+21 rabbit | We’re starting,
+21 rabbit | I must go.
+22 eeyore | All right,
+22 eeyore | We’re going.
+22 eeyore | Only Don’t Blame Me.
+22 piglet | This is the first verse,
+23 ?eeyore | First verse of what?      <<“”
+23 ?piglet | My song.      <<“”
+23 ?eeyore | What song?      <<“”
+23 ?piglet | This one.      <<“”
+23 ?eeyore | Which one?      <<“”
+23 ?piglet | Well, if you listen, Piglet, you’ll hear it.      <<“”
+23 ?eeyore | How do you know I’m not listening?      <<“”
+26 robin | Hush!
+26 robin | we’re just coming to a Dangerous Place.
+26 pooh | Hush!
+26 piglet | Hush!
+26 kanga | Hush!
+26 kanga | Hush!
+26 owl | Hush!
+27 eeyore | Hush!
+27 eeyore | Hush!
+28 ?owl | Hush!      <<And the last and smallest friend-and-relation was so upset to find that the whole Expotiti
+29 ?eeyore | It’s just the place,      <<“” he explained, “”
+29 ?eeyore | for an Ambush.      <<“” he explained, “”
+29 pooh | What sort of bush?
+29 pooh | A gorse-bush?
+30 owl | My dear Pooh,
+30 owl | don’t you know what an Ambush is?
+30 piglet | Owl,
+30 piglet | Pooh’s whisper was a perfectly private whisper, and there wa
+30 owl | An Ambush,
+30 owl | is a sort of Surprise.
+31 pooh | So is a gorse-bush sometimes,
+31 piglet | An Ambush, as I was about to explain to Pooh,
+31 piglet | is a sort of Surprise.
+31 owl | If people jump out at you suddenly, that’s an Ambush,
+31 piglet | It’s an Ambush, Pooh, when people jump at you suddenly,
+32 owl | We are not talking about gorse-bushes,
+32 pooh | I am,
+33 robin | Halt!
+34 robin | I think,
+34 robin | that we ought to eat all our Provisions now, so that we shan
+34 pooh | Eat all our what?
+34 piglet | All that we’ve brought,
+34 pooh | That’s a good idea,
+35 robin | Have you all got something?
+35 eeyore | All except me,
+35 eeyore | As Usual.
+35 eeyore | I suppose none of you are sitting on a thistle by any chance
+35 pooh | I believe I am,
+35 pooh | Ow!
+35 pooh | Yes, I was.
+35 pooh | I thought so.
+36 ?eeyore | Thank you, Pooh.      <<“” He moved across to Pooh’s place, and began to eat.
+36 ?eeyore | If you’ve quite finished with it.      <<“” He moved across to Pooh’s place, and began to eat.
+36 ?pooh | It don’t do them any Good, you know, sitting on them,      <<“” he went on, as he looked up munching. “”
+36 ?pooh | Takes all the Life out of them.      <<“” he went on, as he looked up munching. “”
+36 ?pooh | Remember that another time, all of you.      <<“” he went on, as he looked up munching. “”
+36 ?pooh | A little Consideration, a little Thought for Others, makes a      <<“” he went on, as he looked up munching. “”
+37 robin | Yes, yes, of course,
+37 robin | I didn’t want the others to hear,
+37 rabbit | Quite so,
+37 ?robin | It’s—I wondered—It’s only—Rabbit, I suppose you don’t know,       <<“”
+38 rabbit | Well,
+38 rabbit | Now you’re asking me.
+38 robin | I did know once, only I’ve sort of forgotten,
+38 rabbit | It’s a funny thing,
+38 rabbit | but I’ve sort of forgotten too, although I did know once.
+38 ?robin | I suppose it’s just a pole stuck in the ground?      <<“”
+39 rabbit | Sure to be a pole,
+39 rabbit | because of calling it a pole, and if it’s a pole, well, I sh
+39 ?robin | Yes, that’s what I thought.      <<“”
+39 rabbit | The only thing,
+39 rabbit | is, where is it sticking?
+39 robin | That’s what we’re looking for,
+40 eeyore | I don’t hold with all this washing,
+41 ?robin | This modern Behind-the-ears nonsense.      <<“”
+41 ?robin | What do you think, Pooh?      <<“”
+41 pooh | Well,
+41 pooh | I think—
+41 eeyore | So much for washing,
+41 rabbit | Roo’s fallen in!
+42 roo | Look at me swimming!
+42 kanga | Are you all right, Roo dear?
+42 roo | Yes!
+42 roo | Look at me sw—
+43 ?kanga | Oo, I say      <<Piglet, wide awake suddenly, was jumping up and down and making “” noises; Owl was explain
+43 ?kanga | Are you sure you’re all right, Roo dear?      <<Piglet, wide awake suddenly, was jumping up and down and making “” noises; Owl was explain
+43 ?kanga | Look at me swimming!      <<Piglet, wide awake suddenly, was jumping up and down and making “” noises; Owl was explain
+44 ?roo | All this washing; but catch on to my tail, little Roo, and y      <<Eeyore had turned round and hung his tail over the first pool into which Roo fell, and wit
+44 robin | All right, Roo, I’m coming,
+45 rabbit | Get something across the stream lower down, some of you fell
+46 ?robin | Look at me swimming,      <<But Pooh was getting something. Two pools below Roo he was standing with a long pole in hi
+46 roo | Did you see me swimming?
+47 ?robin | Pooh, did you see me swimming?      <<“”
+47 ?robin | That’s called swimming, what I was doing.      <<“”
+47 ?robin | Rabbit, did you see what I was doing? Swimming. Hallo, Pigle      <<“”
+47 ?robin | I say, Piglet!      <<“”
+47 ?robin | What do you think I was doing! Swimming!      <<“”
+47 ?robin | Christopher Robin, did you see me—      <<“”
+47 ?roo | Pooh,      <<“” he said, “”
+47 ?roo | where did you find that pole?      <<“” he said, “”
+48 ?robin | I just found it,      <<“” he said. “”
+48 ?robin | I thought it ought to be useful.      <<“” he said. “”
+48 ?robin | I just picked it up.      <<“” he said. “”
+48 robin | Pooh,
+48 robin | the Expedition is over.
+48 robin | You have found the North Pole!
+48 pooh | Oh!
+49 ?robin | Tell Roo to be quick, somebody,      <<“” he said. “”
+49 ?robin | My tail’s getting cold.      <<“” he said. “”
+49 ?robin | I don’t want to mention it, but I just mention it.      <<“” he said. “”
+49 ?robin | I don’t want to complain but there it is.      <<“” he said. “”
+49 ?robin | My tail’s cold.      <<“” he said. “”
+49 roo | Here I am!
+50 ?robin | Oh, there you are.      <<“”
+50 ?roo | Did you see me swimming?      <<“”
+50 ?robin | As I expected,      <<“” he said. “”
+50 ?robin | Lost all feeling. Numbed it.      <<“” he said. “”
+50 ?robin | That’s what it’s done. Numbed it.      <<“” he said. “”
+50 ?robin | Well, as long as nobody minds, I suppose it’s all right.      <<“” he said. “”
+51 robin | Poor old Eeyore.
+51 robin | I’ll dry it for you,
+51 ?roo | Thank you, Christopher Robin.      <<“”
+51 ?roo | You’re the only one who seems to understand about tails.      <<“”
+51 ?roo | They don’t think—that’s what the matter with some of these o      <<“”
+51 ?roo | They’ve no imagination.      <<“”
+51 ?roo | A tail isn’t a tail to them, it’s just a Little Bit Extra at      <<“”
+52 robin | Never mind, Eeyore,
+52 robin | Is that better?
+52 ?roo | It’s feeling more like a tail perhaps.      <<“”
+52 ?roo | It Belongs again, if you know what I mean.      <<“”
+52 pooh | Hullo, Eeyore,
+52 ?roo | Hullo, Pooh.      <<“”
+53 pooh | Use what?
+53 ?roo | What we are talking about.      <<“”
+53 pooh | I wasn’t talking about anything,
+53 ?roo | My mistake again.      <<“”
+54 pooh | No,
+54 pooh | That wasn’t me,
+54 pooh | Perhaps it was somebody else.
+54 ?roo | Well, thank him for me when you see him.      <<“”
+55 robin | Pooh’s found the North Pole,
+55 robin | Isn’t that lovely?
+55 eeyore | Is that it?
+55 robin | Yes,
+55 ?eeyore | Is that what we were looking for?      <<“”
+56 pooh | Yes,
+56 eeyore | Oh!
+56 eeyore | Well, anyhow—it didn’t rain,
+# pooh-09
+2 ?narrator | If only,      <<“” he thought, as he looked out of the window, “”
+2 ?narrator | I had been in Pooh’s house, or Christopher Robin’s house, or      <<“” he thought, as he looked out of the window, “”
+3 ?narrator | Did you ever see such rain, Pooh?      <<And he imagined himself with Pooh, saying, “” and Pooh saying, “” and Piglet saying, “” an
+3 ?narrator | Isn’t it awful, Piglet?      <<And he imagined himself with Pooh, saying, “” and Pooh saying, “” and Piglet saying, “” an
+3 ?narrator | I wonder how it is over Christopher Robin’s way      <<And he imagined himself with Pooh, saying, “” and Pooh saying, “” and Piglet saying, “” an
+3 ?narrator | I should think poor old Rabbit is about flooded out by this       <<And he imagined himself with Pooh, saying, “” and Pooh saying, “” and Piglet saying, “” an
+4 ?narrator | It’s a little Anxious,      <<“” he said to himself, “”
+4 ?narrator | to be a Very Small Animal Entirely Surrounded by Water.      <<“” he said to himself, “”
+6 ?narrator | There’s Pooh,      <<“” he thought to himself. “”
+6 ?narrator | Pooh hasn’t much Brain, but he never comes to any harm.      <<“” he thought to himself. “”
+6 ?narrator | He does silly things and they turn out right. There’s Owl.      <<“” he thought to himself. “”
+6 ?narrator | Owl hasn’t exactly got Brain, but he Knows Things.      <<“” he thought to himself. “”
+6 ?narrator | He would know the Right Thing to Do when Surrounded by Water      <<“” he thought to himself. “”
+6 ?narrator | He hasn’t Learnt in Books, but he can always Think of a Clev      <<“” he thought to himself. “”
+12 ?narrator | So now,      <<“” he thought, “” And then he gave a very long sigh and said, “”
+12 ?narrator | somebody else will have to do something, and I hope they wil      <<“” he thought, “” And then he gave a very long sigh and said, “”
+12 ?narrator | I wish Pooh were here.      <<“” he thought, “” And then he gave a very long sigh and said, “”
+12 ?narrator | It’s so much more friendly with two.      <<“” he thought, “” And then he gave a very long sigh and said, “”
+13 robin | There’s a South Pole,
+13 robin | and I expect there’s an East Pole and a West Pole, though pe
+17 pooh | This is Serious,
+17 pooh | I must have an Escape.
+20 ?robin | Honey!      <<And it was on the morning of the fourth day that Piglet’s bottle came floating past him, a
+20 pooh | Bother!
+20 pooh | All that wet for nothing.
+20 pooh | What’s that bit of paper doing?
+21 ?robin | It’s a Missage,      <<“” he said to himself, “”
+21 ?robin | that’s what it is.      <<“” he said to himself, “”
+21 ?robin | And that letter is a ‘P,’ and so is that, and so is that, an      <<“” he said to himself, “”
+21 ?robin | I must find Christopher Robin or Owl or Piglet, one of those      <<“” he said to himself, “”
+21 ?robin | Only I can’t swim. Bother!      <<“” he said to himself, “”
+22 ?pooh | If a bottle can float, then a jar can float, and if a jar fl      <<“”
+23 ?robin | All boats have to have a name,      <<So he took his biggest jar, and corked it up. “” he said, “” And with these words he dropp
+23 ?robin | so I shall call mine The Floating Bear.      <<So he took his biggest jar, and corked it up. “” he said, “” And with these words he dropp
+28 ?pooh | How do you do,      <<It was on this morning that Owl came flying over the water to say “” to his friend Christo
+28 robin | I say, Owl,
+28 robin | isn’t this fun?
+28 robin | I’m on an island!
+28 owl | The atmospheric conditions have been very unfavourable latel
+28 ?robin | The what?      <<“”
+28 owl | It has been raining,
+29 robin | Yes,
+29 robin | It has.
+29 ?owl | The flood-level has reached an unprecedented height.      <<“”
+29 ?robin | The who?      <<“”
+29 owl | There’s a lot of water about,
+29 robin | Yes,
+29 robin | there is.
+29 ?owl | However, the prospects are rapidly becoming more favourable.      <<“”
+29 ?owl | At any moment—      <<“”
+29 ?robin | Have you seen Pooh?      <<“”
+30 ?owl | No. At any moment—      <<“”
+30 robin | I hope he’s all right,
+30 robin | I’ve been wondering about him.
+30 robin | I expect Piglet’s with him.
+30 robin | Do you think they’re all right, Owl?
+30 ?owl | I expect so.      <<“”
+30 ?owl | You see, at any moment—      <<“”
+30 ?robin | Do go and see, Owl.      <<“”
+30 ?robin | Because Pooh hasn’t got very much brain, and he might do som      <<“”
+31 owl | That’s all right,
+31 owl | I’ll go. Back directly.
+31 ?robin | Pooh isn’t there,      <<“” he said.
+31 ?owl | Not there?      <<“”
+31 ?robin | Has been there.      <<“”
+31 ?robin | He’s been sitting on a branch of his tree outside his house       <<“”
+31 ?robin | But he isn’t there now.      <<“”
+32 robin | Oh, Pooh!
+32 robin | Where are you?
+32 ?owl | Here I am,      <<“” said a growly voice behind him.
+32 ?robin | Pooh!      <<“”
+32 robin | How did you get here, Pooh?
+33 pooh | On my boat,
+33 pooh | I had a Very Important Missage sent me in a bottle, and owin
+33 pooh | On my boat.
+33 robin | But it’s from Piglet!
+34 pooh | Isn’t there anything about Pooh in it?
+34 ?robin | Oh, are those ‘P’s’ piglets?      <<“”
+34 ?robin | I thought they were poohs.      <<“”
+34 ?pooh | We must rescue him at once!      <<“”
+34 ?pooh | I thought he was with you, Pooh.      <<“”
+34 ?pooh | Owl, could you rescue him on your back?      <<“”
+35 owl | I don’t think so,
+35 owl | It is doubtful if the necessary dorsal muscles—
+35 ?pooh | Then would you fly to him at once and say that Rescue is Com      <<“” And, still thinking of something to say, Owl flew off.
+35 ?pooh | And Pooh and I will think of a Rescue and come as quick as e      <<“” And, still thinking of something to say, Owl flew off.
+35 ?pooh | Oh, don’t talk, Owl, go on quick!      <<“” And, still thinking of something to say, Owl flew off.
+36 robin | Now then, Pooh,
+36 robin | where’s your boat?
+36 pooh | I ought to say,
+36 pooh | that it isn’t just an ordinary sort of boat.
+36 pooh | Sometimes it’s a Boat, and sometimes it’s more of an Acciden
+36 pooh | It all depends.
+36 ?robin | Depends on what?      <<“”
+37 ?pooh | On whether I’m on the top of it or underneath it.      <<“”
+37 ?robin | Oh! Well, where is it?      <<“”
+37 pooh | There!
+38 robin | But it’s too small for two of us,
+38 ?pooh | Three of us with Piglet.      <<“”
+38 ?robin | That makes it smaller still.      <<“”
+38 ?robin | Oh, Pooh Bear, what shall we do?      <<“”
+39 pooh | We might go in your umbrella,
+39 pooh | We might go in your umbrella,
+40 pooh | We might go in your umbrella,
+41 robin | I shall call this boat The Brain of Pooh,
+44 ?pooh | How interesting, and did she?      <<being what his aunt said, woke the Piglet up and just gave him time to jerk himself back i
+# pooh-10
+3 robin | Owl,
+3 robin | I am going to give a party.
+3 owl | You are, are you?
+3 ?robin | And it’s to be a special sort of party, because it’s because      <<“”
+3 owl | Oh, that’s what it’s for, is it?
+4 ?robin | Yes, so will you tell Pooh as quickly as you can, and all th      <<“”
+4 owl | Oh, it will, will it?
+4 ?robin | So will you go and tell them, Owl?      <<“”
+5 ?owl | Pooh,      <<“” he said, “”
+5 ?owl | Christopher Robin is giving a party.      <<“” he said, “”
+5 pooh | Oh!
+5 pooh | Will there be those little cake things with pink sugar icing
+6 pooh | A party for Me?
+6 pooh | How grand!
+13 owl | Eeyore,
+13 owl | Christopher Robin is giving a party.
+13 eeyore | Very interesting,
+13 eeyore | I suppose they will be sending me down the odd bits which go
+13 eeyore | Kind and Thoughtful.
+13 eeyore | Not at all, don’t mention it.
+14 ?owl | There is an Invitation for you.      <<“”
+14 ?eeyore | What’s that like?      <<“”
+14 ?owl | An Invitation!      <<“”
+14 ?eeyore | Yes, I heard you.      <<“”
+14 ?eeyore | Who dropped it?      <<“”
+14 ?owl | This isn’t anything to eat, it’s asking you to the party. To      <<“”
+15 ?eeyore | You mean Piglet.      <<“”
+15 ?eeyore | The little fellow with the excited ears. That’s Piglet.      <<“”
+15 ?eeyore | I’ll tell him.      <<“”
+16 owl | No, no!
+16 owl | It’s you!
+16 ?eeyore | Are you sure?      <<“”
+16 ?owl | Of course I’m sure.      <<“”
+16 ?owl | Christopher Robin said ‘All of them!      <<“”
+16 ?owl | Tell all of them.’      <<“”
+17 ?eeyore | All of them, except Eeyore?      <<“”
+17 owl | All of them,
+17 eeyore | Ah!
+17 eeyore | A mistake, no doubt, but still, I shall come.
+17 eeyore | Only don’t blame me if it rains.
+19 ?owl | Hallo, Pooh!      <<“” he squeaked.
+20 pooh | Hallo, Roo!
+20 ?owl | Hallo, Piglet!      <<“” he squeaked.
+20 roo | Hallo, Eeyore!
+20 ?owl | It will rain soon, you see if it doesn’t,      <<Eeyore nodded gloomily at him. “” he said.
+21 robin | Hallo, Owl!
+21 robin | Hallo, my little fellow,
+21 robin | Drink up your milk first, dear, and talk afterwards.
+24 robin | This party,
+24 robin | is a party because of what someone did, and we all know who 
+24 robin | Where is it?
+25 ?owl | Friends,      <<“” he said, “”
+25 ?owl | including oddments, it is a great pleasure, or perhaps I had      <<“” he said, “”
+25 ?owl | What I did was nothing.      <<“” he said, “”
+25 ?owl | Any of you—except Rabbit and Owl and Kanga—would have done t      <<“” he said, “”
+25 ?owl | Oh, and Pooh.      <<“” he said, “”
+25 ?owl | My remarks do not, of course, apply to Piglet and Roo, becau      <<“” he said, “”
+25 ?owl | Any of you would have done the same.      <<“” he said, “”
+26 robin | Try under the table—
+26 robin | that I did what I did—but because I feel that we should all 
+26 robin | I feel that we should all—
+26 roo | H—hup!
+27 kanga | Roo, dear!
+27 roo | Was it me?
+27 pooh | What’s Eeyore talking about?
+27 pooh | I don’t know,
+27 ?roo | I thought this was your party.      <<“”
+27 ?pooh | I thought it was once.      <<“”
+28 piglet | I’d sooner it was yours than Eeyore’s,
+28 pooh | So would I,
+28 roo | H—hup!
+28 eeyore | AS—I—WAS—SAYING,
+28 eeyore | as I was saying when I was interrupted by various Loud Sound
+28 robin | Here it is!
+29 ?eeyore | Pass it down to silly old Pooh.      <<“”
+29 ?eeyore | It’s for Pooh.      <<“”
+29 eeyore | For Pooh?
+29 ?robin | Of course it is.      <<“”
+29 ?robin | The best bear in all the world.      <<“”
+29 eeyore | I might have known,
+29 eeyore | After all, one can’t complain.
+29 eeyore | I have my friends.
+29 eeyore | Somebody spoke to me only yesterday.
+29 eeyore | And was it last week or the week before that Rabbit bumped i
+29 eeyore | Always something going on.
+30 ?robin | Open it, Pooh,      <<Nobody was listening, for they were all saying “” “” “” “” and other helpful remarks of th
+30 ?robin | What is it, Pooh?      <<Nobody was listening, for they were all saying “” “” “” “” and other helpful remarks of th
+30 ?robin | I know what it is,      <<Nobody was listening, for they were all saying “” “” “” “” and other helpful remarks of th
+30 ?robin | No, you don’t      <<Nobody was listening, for they were all saying “” “” “” “” and other helpful remarks of th
+31 ?eeyore | B      <<When Pooh saw what it was, he nearly fell down, he was so pleased. It was a Special Pencil
+31 ?eeyore | HB      <<When Pooh saw what it was, he nearly fell down, he was so pleased. It was a Special Pencil
+31 ?eeyore | BB      <<When Pooh saw what it was, he nearly fell down, he was so pleased. It was a Special Pencil
+33 pooh | Oh!
+33 ?eeyore | Oh, Pooh!      <<“” said everybody else except Eeyore.
+33 pooh | Thank you,
+33 ?eeyore | This writing business.      <<But Eeyore was saying to himself, “”
+33 ?eeyore | Pencils and what-not.      <<But Eeyore was saying to himself, “”
+33 ?eeyore | Over-rated, if you ask me. Silly stuff.      <<But Eeyore was saying to himself, “”
+33 ?eeyore | Nothing in it.      <<But Eeyore was saying to himself, “”
+34 ?pooh | Good-bye      <<Later on, when they had all said “” and “” to Christopher Robin, Pooh and Piglet walked ho
+34 ?pooh | Thank you      <<Later on, when they had all said “” and “” to Christopher Robin, Pooh and Piglet walked ho
+34 piglet | When you wake up in the morning, Pooh,
+34 piglet | what’s the first thing you say to yourself?
+35 pooh | What’s for breakfast?
+35 pooh | What do you say, Piglet?
+35 piglet | I say, I wonder what’s going to happen exciting to-day?
+35 ?pooh | It’s the same thing,      <<“” he said.
+35 robin | And what did happen?
+36 ?pooh | When?      <<“”
+36 ?robin | Next morning.      <<“”
+36 ?pooh | I don’t know.      <<“”
+36 ?robin | Could you think and tell me and Pooh some time?      <<“”
+36 ?pooh | If you wanted it very much.      <<“”
+36 robin | Pooh does,
+37 ?pooh | Coming to see me have my bath?      <<He gave a deep sigh, picked his bear up by the leg and walked off to the door, trailing Wi
+37 ?robin | I might,      <<“” I said.
+38 ?pooh | Was Pooh’s pencil case any better than mine?      <<“”
+38 ?robin | It was just the same,      <<“” I said.
