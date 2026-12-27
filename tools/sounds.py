@@ -20,6 +20,7 @@ RULES=[
  w('wound','w~uːnd','w~aʊnd',r"that wound back|and wound many"),
  w('house','h~aʊz(?!ᵻ)','h~aʊs',r'house to house|old houses in Gl'), w('permit','pˈɜːmɪt','pɚmˈɪt',r"Permit me"), w('suspect','sˈʌspɛkt','səspˈɛkt',r"almost suspect"),
  w('Should','ʃˌʊd ˈaɪ\\?','ʃˈʊd ˈaɪ.',r"^“?Should I\?"),
+ w('Uff','ˈʌf m','ˈʌf, m',r'Uff Mamma'),
  # words it gets wrong
  w('scissors','s~ɪsɚz','s~ɪzɚz'), w('raspberr','ɹ~æsb','ɹ~æzb'), w('trousers','tɹ~aʊsɚz','tɹ~aʊzɚz'), w('Rosie','ɹ~oʊsi','ɹ~oʊzi'),
  w('gingham','dʒ~ɪŋæm','ɡ~ɪŋəm'), w('neckties','n~ɛktiz','n~ɛktˌaɪz'), w('piebald','p~iːb','p~aɪb'), w('beeswax','b~iːsw','b~iːzw'),

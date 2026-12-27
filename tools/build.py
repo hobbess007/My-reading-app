@@ -65,15 +65,21 @@ def cast(sent,spk):   # one sentence -> [(speaker, words)], neighbours with the 
         if r and r[-1][0]==w: r[-1][1]+=' '+('“'+x+'”' if q else x)
         else: r.append([w,'“'+x+'”' if q else x])
     return r
-def shift(a,st):   # higher or lower without changing the speed
+def shift(a,st):   # higher or lower without changing the speed. Raised voices keep the shape of the mouth sounds, so the words stay clear
     if not st: return a
-    p=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar','24000','-ac','1','-i','-','-af',f'rubberband=pitch={2**(st/12)}:pitchq=quality','-f','f32le','-'],input=a.astype(np.float32).tobytes(),capture_output=True,check=True)
-    b=np.frombuffer(p.stdout,np.float32); return b*min(1.5,np.sqrt((a**2).mean()/max(1e-9,(b**2).mean())))
+    st=min(st,6); pad=np.zeros(4800,np.float32)   # silence after the words, or the filter cuts off the last sound
+    p=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar','24000','-ac','1','-i','-','-af',f'rubberband=pitch={2**(st/12)}:pitchq=quality'+(':formant=preserved' if st>0 else ''),'-f','f32le','-'],input=np.concatenate([a,pad]).astype(np.float32).tobytes(),capture_output=True,check=True)
+    b=np.frombuffer(p.stdout,np.float32)[:len(a)+1200]; return b*min(1.5,np.sqrt((a**2).mean()/max(1e-9,(b**2).mean())))
+def spoken(x,v):   # one spoken piece before shifting, kept on disk so that a voice can be changed without speaking it again
+    f=R+'/raw/'+hashlib.sha1(f'{x}|{v}'.encode()).hexdigest()+'.flac'
+    if os.path.exists(f): return sf.read(f,dtype='float32')[0]
+    a,_=K.create(x,voice='af_heart',speed=v,lang='en-us',is_phonemes=True); t=f'{f[:-5]}.{os.getpid()}.flac'; sf.write(t,np.clip(a,-1,1),24000); os.replace(t,f); return a
+os.makedirs(R+'/raw',exist_ok=True)
 def used(segs):   # the voice settings a page depends on
     w={v for s in segs for v,_ in s}; return {v:MORE[v] for v in sorted(w&set(MORE))} if w&set(MORE) else VOICES
 def clip(parts,out,gap=.38,segs=None):
     OUT[0]=out
-    k=CA+hashlib.sha1(json.dumps([[sound(p) or say(p) for p in parts],gap]+[pace(p) for p in parts if pace(p)!=.9]+([segs,used(segs)] if segs else [])).encode()).hexdigest()
+    k=CA+hashlib.sha1(json.dumps([[sound(p) or say(p) for p in parts],gap]+[pace(p) for p in parts if pace(p)!=.9]+([segs,used(segs)]+(['raised 2'] if any({**VOICES,**MORE}[v][0]>0 for s in segs for v,_ in s) else []) if segs else [])).encode()).hexdigest()
     if not os.path.exists(k+'.json'):
         at=make(parts,k+'.mp3',gap,segs); json.dump(at,open(k+'.json','w'))
     shutil.copy(k+'.mp3',out); return json.load(open(k+'.json'))
@@ -84,7 +90,7 @@ def make(parts,out,gap,segs=None):
         if segs and any(w!='narrator' for w,_ in segs[i]):
             c=[]; sr=24000
             for w,t in segs[i]:
-                st,v={**VOICES,**MORE}[w]; v=min(v,pace(p)); a,_=K.create(fix(p,TK.phonemize(say(t),'en-us')),voice='af_heart',speed=v,lang='en-us',is_phonemes=True)
+                st,v={**VOICES,**MORE}[w]; v=min(v,pace(p)) if st<=0 else min(v,pace(p),.9); a=spoken(fix(p,TK.phonemize(say(t),'en-us')),v)
                 c+=[np.clip(shift(a,st),-1,1),np.zeros(int(sr*.16),np.float32)]
             a=np.concatenate(c[:-1]).astype(np.float32)
         else: x=sound(p); a,sr=K.create(x or say(p),voice='af_heart',speed=pace(p),lang='en-us',is_phonemes=bool(x))
