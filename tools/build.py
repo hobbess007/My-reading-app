@@ -27,17 +27,22 @@ SAY={'Kertyschoo':'Ker-tishoo','scr-r-ritch':'scrrritch','ker-pflop-p-p-p':'ker-
 SAY.update({'£3 19 11-3/4':'three pounds, nineteen shillings, and eleven pence three farthings','22/9':'twenty-two and nine','1/3':'one and three','Jan. 1st':'January first','compts':'compliments','Comment vous portez vous':'Common voo portay voo','Skelghyl':'Skelgill','Weser':'Vayzer',
  "yo’r e’en":'your een',"yo’r noses reet i’ th’ wind":'your noses reet in the wind','tatter’t boggart':'tattered boggart','ge’man':'gentleman','roll’t':'rolled','larnt':'learnt','powler’t':'powlered','th’ huntin’-day':'the huntin day','o’ summat':'o summat','Lunnon':'Lunnun','larnt':'learnt',"’ticing":'enticing',"’ticed":'enticed',"’live":'alive',"’normous":'enormous'})
 SAY.update({'Ep-pe, pep-pe, kak-ke':'Eppy, peppy, kacky','Hil-lo, hol-lo, hel-lo':'Hillo, hollo, hello','Ziz-zy, zuz-zy, zik':'Zizzy, zuzzy, zick'})
+sys.path.insert(0,'/home/user/scripts'); from sounds import fix,NOISES,WORDS
+from kokoro_onnx.tokenizer import Tokenizer; TK=Tokenizer()
+def sound(p):   # the sounds to speak when sounds.py corrects this sentence, else None
+    if not re.search(WORDS,p): return None
+    a=TK.phonemize(say(p),'en-us'); b=fix(p,a); return b if b!=a else None
 def say(t):
     t=re.sub(r"([^\s.,;:!?—-])\s*\n",r'\1, ',t).replace('\n',' ')
     t=re.sub(r'\b[A-Z]{3,}\b',lambda m:m[0].lower(),t)
-    for a,b in SAY.items(): t=t.replace(a,b)
+    for a,b in [*NOISES.items(),*SAY.items()]: t=t.replace(a,b)
     return re.sub(r'^[\s,]+','',t.replace('“','').replace('”','').replace('’',"'").replace('‘','').replace(' ,',','))
 import hashlib
 CA=R+'/cache/'; os.makedirs(CA,exist_ok=True)
 OUT=['']
 def clip(parts,out,gap=.38):
     OUT[0]=out
-    k=CA+hashlib.sha1(json.dumps([[say(p) for p in parts],gap]).encode()).hexdigest()
+    k=CA+hashlib.sha1(json.dumps([[sound(p) or say(p) for p in parts],gap]).encode()).hexdigest()
     if not os.path.exists(k+'.json'):
         at=make(parts,k+'.mp3',gap); json.dump(at,open(k+'.json','w'))
     shutil.copy(k+'.mp3',out); return json.load(open(k+'.json'))
@@ -45,7 +50,7 @@ def make(parts,out,gap):
     rate='32k' if '/oz-' in OUT[0] else '48k'   # long books: smaller files
     at=[];buf=[];n=0
     for p in parts:
-        a,sr=K.create(say(p),voice='af_heart',speed=.9,lang='en-us'); at.append(round(n/sr,2))
+        x=sound(p); a,sr=K.create(x or say(p),voice='af_heart',speed=.9,lang='en-us',is_phonemes=bool(x)); at.append(round(n/sr,2))
         g=np.zeros(int(sr*gap),dtype=np.float32); buf+=[a,g]; n+=len(a)+len(g)
     sf.write(f'/tmp/c{os.getpid()}.wav',np.concatenate(buf),sr)
     subprocess.run(['ffmpeg','-v','error','-y','-i',f'/tmp/c{os.getpid()}.wav','-b:a',rate,'-ac','1',out],check=True); return at

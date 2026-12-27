@@ -1,0 +1,51 @@
+# Words the voice says wrong when left alone. Each rule: (words in the sentence, sound it was given, sound it should be).
+# Two kinds: words with two pronunciations, picked by the sentence they are in, and words it simply gets wrong.
+import re
+S='([ˈˌ]?)'
+def w(words,bad,good,ctx=None): return (re.compile(ctx or r"(?i)\b"+words), re.compile(bad.replace('~',S)), good.replace('~',r'\1'))
+RULES=[
+ # content = happy
+ w('content','k~ɑːntɛnt(?!s)','kəntˈɛnt',r"heart’s content|happy and content|I am content"),
+ # bow = bend down (not a bow of ribbon)
+ w('bow','b~oʊ(?![a-zɹɚ])','b~aʊ',r"low bow|making a bow|another bow|made a bow|bow low|him bow and|Bow Wow"),
+ w('sow','s~oʊ(?![a-zɹɚ])','s~aʊ',r"old Sow"), w('sow-thistle','s~oʊθ','s~aʊθ'),
+ w('live','l~aɪv(?!z)','l~ɪv',r"Does Dorothy live|does Dorothy live|the Winkies live|rather live there|and live with Aunt|beasts that live"),
+ w('lives','l~aɪvz','l~ɪvz',r"Uncle Daffy lives|the Witch lives|Uncle Butter lives"),
+ w('lead','l~iːd','l~ɛd',r"lead kni"),
+ w('read','ɹ~iːd(?!i)','ɹ~ɛd',r"mother read it|so she read the|Duchess read the|and she read Ribby|considered and read"),
+ w('close','kl~oʊs(?![ɚt])','kl~oʊz',r"close the shop|partly close up"),
+ w('use','j~uːs(?!t)','j~uːz',r"Jeremy use|use my mind|Dorothy use to|she use this|use my charm"),
+ w('excuse','ɛkskj~uːs','ɛkskj~uːz',r"must excuse"),
+ w('used','j~uːzd','j~uːst',r"\bused to(?! deceive| help the p)|once I was used|got used|been used to|was used to it"),
+ w('wound','w~uːnd','w~aʊnd',r"that wound back|and wound many"),
+ w('house','h~aʊz(?!ᵻ)','h~aʊs',r'house to house|old houses in Gl'), w('permit','pˈɜːmɪt','pɚmˈɪt',r"Permit me"), w('suspect','sˈʌspɛkt','səspˈɛkt',r"almost suspect"),
+ # words it gets wrong
+ w('scissors','s~ɪsɚz','s~ɪzɚz'), w('raspberr','ɹ~æsb','ɹ~æzb'), w('trousers','tɹ~aʊsɚz','tɹ~aʊzɚz'), w('Rosie','ɹ~oʊsi','ɹ~oʊzi'),
+ w('gingham','dʒ~ɪŋæm','ɡ~ɪŋəm'), w('neckties','n~ɛktiz','n~ɛktˌaɪz'), w('piebald','p~iːb','p~aɪb'), w('beeswax','b~iːsw','b~iːzw'),
+ w('ladled','l~ædəld','l~eɪdəld'), w('pate','p~æteɪ','p~eɪt'), w('stickleback','st~ɪklɪb','st~ɪkəlb'), w('lutestring','l~uːɾɛstɹɪŋ','l~uːtstɹˌɪŋ'),
+ w('chenille','tʃˈɛnɪl','ʃənˈiːl'), w('Ptolemy','t~oʊlmi','t~ɑːləmi'), w('Isaac','~aɪsək','~aɪzək'), w('shepherdesses','ʃ~ɛfɚd','ʃ~ɛpɚd'),
+ w('worsted','w~ɜːstᵻd','w~ʊstᵻd'), w('muslin','m~ʌsl','m~ʌzl'), w('farthing','f~ɑːɹθ','f~ɑːɹð'), w('tabor','t~æbɚ','t~eɪbɚ'),
+ w('obese','oʊb~iːz','oʊb~iːs'), w('profusely','fj~uːzli','fj~uːsli'), w('ribald','ɹ~ɪbɔːld','ɹ~ɪbəld'), w('Cham','tʃˈæm','kˈæm',r"freed the Cham"),
+ w('Nizam','nˈɪzæm','nɪzˈɑːm'), w('damask','d~æmæsk','d~æməsk'), w('brigands','ɡændz','ɡəndz'), w('pollard','p~ɑːlɑːɹd','p~ɑːlɚd'),
+ w('boggart','b~ɑːɡɑːɹt','b~ɑːɡɚt'), w('penn’orth','p~ɛnɔːɹθ','p~ɛnɚθ'), w('owd','~oʊd','~aʊd',r"owd fossil"),
+ w('half-?penny','h~æfp~ɛni',r'h\1eɪpəni'), w('roly','ɹˈoʊlipˈɑːli','ɹˌoʊlipˈoʊli'), w('poly','pˈɑːli','pˈoʊli',r"roly, poly"),
+ w('Longears','l~ɔndʒɪɹz','l~ɔŋɪɹz'), w('Tabitha','tæbˈɪθ','tˈæbɪθ'), w('Thomasina','tˈɑːmɐsˌɪnə','tˌɑːməsˈiːnə'),
+ w('shone','ʃ~ɑːn(?![a-z])','ʃ~oʊn'), w('entertainèd','ɛntɚtˈeɪnd','ɛntɚtˈeɪnɛd'), w('a-ploughing','ˈeɪpl','ɐpl'),
+ w('Miaw','m~aɪəw','mi~aʊ'), w('Ow!','~oʊ!','~aʊ!'), w('Zow','z~oʊ','z~aʊ'), w('please’m','pl~iːzɛm','pl~iːzəm'),
+ w('Tol-de-ri','tˈɑːldɚɹˈaɪdiːˈoʊ','tˌɑːl də ɹˈaɪ də ˈoʊ'),
+ w('genteel','dʒˈɛntiːl','dʒɛntˈiːl'), w('sateen','sˈætiːn','sætˈiːn'), w('distribute','dˈɪstɹɪbjˌuːt','dɪstɹˈɪbjuːt'),
+ w('kangaroo','kˈæŋɡɐɹˌuː','kˌæŋɡɚɹˈuː'), w('galoshes|goloshes','ɡˈælɑːʃ','ɡəlˈɑːʃ'), w('forlorn','fˈɔːɹlɔːɹn','fɔːɹlˈɔːɹn'),
+ w('trepanned','tɹˈɛpænd','tɹəpˈænd'), w('underbrush','ˌʌndɚbɹˈʌʃ','ˈʌndɚbɹˌʌʃ'),
+]
+# (sentence, sounds) -> right sounds; "done" collects the rules that found their word but not the wrong sound
+def fix(text,ph,done=None):
+    for t,bad,good in RULES:
+        if t.search(text):
+            ph,n=bad.subn(good,ph)
+            if done is not None: done.append((t.pattern,n))
+    return ph
+# noises that were being spelled out letter by letter
+NOISES={'scr-r-ritch':'skritch','G-r-r-miaw':'Gurr-miaow','Miaw-ger-r-w-s-s-ch':'Miaow-gurr-wush','sizz-z-zled':'sizzled','Cuck-cuck-cuck-cur-r-r-cuck-k-k':'Cuck-cuck-cuck-cur-cuck',
+ 'H’m’m':'Hmm','HA!':'Ha!','Baa-a-a-a-a':'Baa'}
+
+WORDS=re.compile('|'.join('(?:'+t.pattern.replace('(?i)','')+')' for t,_,_ in RULES),re.I)   # quick check: does any rule look at this sentence
