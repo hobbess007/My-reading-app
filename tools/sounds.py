@@ -35,6 +35,11 @@ RULES=[
  w('Tol-de-ri','tˈɑːldɚɹˈaɪdiːˈoʊ','tˌɑːl də ɹˈaɪ də ˈoʊ'),
  w('genteel','dʒˈɛntiːl','dʒɛntˈiːl'), w('sateen','sˈætiːn','sætˈiːn'), w('distribute','dˈɪstɹɪbjˌuːt','dɪstɹˈɪbjuːt'),
  w('kangaroo','kˈæŋɡɐɹˌuː','kˌæŋɡɚɹˈuː'), w('galoshes|goloshes','ɡˈælɑːʃ','ɡəlˈɑːʃ'), w('forlorn','fˈɔːɹlɔːɹn','fɔːɹlˈɔːɹn'),
+ # Winnie-the-Pooh
+ w('read','ɹ~iːd(?!i)','ɹ~ɛd',r"Christopher Robin read (that|the)|the-Pooh read the|what Rabbit read|Rabbit read this"), w('lives','l~aɪvz','l~ɪvz',r"whoever lives"),
+ w('excuse','ɛkskj~uːs','ɛkskj~uːz',r"[Ee]xcuse me"), w('use','j~uːs(?!t)','j~uːz',r"Use (his front|what)|does Pooh use for"),
+ w('hooray','hˈɔːɹeɪ','hɚɹˈeɪ'), w('growly','ɡɹˈoʊ','ɡɹˈaʊ'), w('iddle','ˈaɪdəl','ˈɪdəl',r"(?i)-iddle"), w('tra','tɹˈɑːlˌælˌæ','tɹˌɑːlɑːlˈɑː',r"(?i)tra-la-la"), w('tra','tɹˈɑːlˌæ(?!l)','tɹˌɑːlˈɑː',r"(?i)tra-la(?!-)"),
+ w('cos','kˈɑːs','kˌʌz',r"(?i)[’'‘]cos\b"), w('Kanga','kˈæŋɡɚ ɹ','kˈæŋɡə ɹ'), w('Oo','ˈuːuːˌuːoʊˈoʊ','ˈuːˈaʊ',r"Ooooooo-ow"), w('Oo','ˈuːuːˌuː[oa]ʊ!','ˈuː!',r"Ooooooo!"),
  w('trepanned','tɹˈɛpænd','tɹəpˈænd'), w('underbrush','ˌʌndɚbɹˈʌʃ','ˈʌndɚbɹˌʌʃ'),
 ]
 # (sentence, sounds) -> right sounds; "done" collects the rules that found their word but not the wrong sound
@@ -46,6 +51,10 @@ def fix(text,ph,done=None):
     return ph
 # noises that were being spelled out letter by letter
 NOISES={'scr-r-ritch':'skritch','G-r-r-miaw':'Gurr-miaow','Miaw-ger-r-w-s-s-ch':'Miaow-gurr-wush','sizz-z-zled':'sizzled','Cuck-cuck-cuck-cur-r-r-cuck-k-k':'Cuck-cuck-cuck-cur-cuck',
- 'H’m’m':'Hmm','HA!':'Ha!','Baa-a-a-a-a':'Baa'}
+ 'H’m’m':'Hmm','HA!':'Ha!','Baa-a-a-a-a':'Baa',
+ # Winnie-the-Pooh
+ '“?”':'Hmm?','“? ?”':'Hmm? Hmm?','“!!!!!!”':'Oh!','bang!!!???!!!':'Bang!','hipy papy bthuthdth thuthda bthuthdy.':'Hippy pappy buthuthduth, thuthda, buthuthdee.',
+ 'ples ring IF AN rnser IS reqird':'Please ring if an answer is required','plez cnoke IF AN rnsr IS not reqid':'Please knock if an answer is not required',
+ 'AS—I—was—saying':'As, I, was, saying','T. W.':'T W','a—a—a Woozle':'uh, uh, a Woozle','me sw—':'me swih, ','F.O.P.':'F O P','R.C.':'R C','P.D.':'P D','E.C.':'E C','T.F.':'T F','H—hup':'Hup','W-w-what':'Wuh, wuh, what','N-no':'Nuh, no','bonhommy':'bonnommy','Bon-hommy':'Bonnommy','butteredtoast':'buttered toast'}
 
 WORDS=re.compile('|'.join('(?:'+t.pattern.replace('(?i)','')+')' for t,_,_ in RULES),re.I)   # quick check: does any rule look at this sentence

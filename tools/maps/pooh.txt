@@ -1,0 +1,156 @@
+== pooh-01 | 67098 | Winnie-the-Pooh and Some Bees | A. A. Milne | 1926 | cover
+set Winnie-the-Pooh
+chapter 1
+auto 57-198
+max 86
+para 6
+long 85
+verse 88-91 93-96 154-157 158-161
+place illus2@57 illus3@76 illus4@82 illus5@87 illus6@100 illus7@104 illus8@108 illus9@118 illus10@125 illus11@125 illus12@126 illus13@147 illus14@162 illus15@165 rod@172 illus2@181 illus17@194
+rep 57: In which we are introduced to Winnie-the-Pooh and some bees, and the stories begin.
+sub 125: your gun => your toy fishing-rod
+rep 172: "Christopher Robin, you must pop the balloon with your fishing-rod. Have you got your fishing-rod?"
+rep 175: When he put it like this, you saw how it was, and you aimed very carefully at the balloon, and swung your line.
+rep 179: "I'm so sorry," you said, and you swung again, and this time the little hook popped the balloon, and the air came slowly out, and Winnie-the-Pooh floated down to the ground.
+rep 196: "I didn't hurt him when I missed, did I?"
+? What does Pooh want from the top of the tree? | so as I can eat it | Honey | Apples | A kite
+? What does Pooh try to look like when he is up in the sky? | look like a small black cloud | A small black cloud | A bee | A big green leaf
+? Why does Pooh decide to come down? | wrong sort of bees | They are the wrong sort of bees | It is time for bed | It starts to snow
+
+== pooh-02 | 67098 | Pooh Goes Visiting | A. A. Milne | 1926 | illus23
+set Winnie-the-Pooh
+chapter 2
+auto 200-284
+max 86
+para 6
+long 85
+verse 202-207
+place illus18@200 illus19@208 illus20@232 illus21@245 illus22@249 illus23@278 illus24@278 illus25@279
+rep 200: In which Pooh goes visiting and gets into a tight place.
+? What does Pooh eat at Rabbit's house? | condensed milk with your bread | Honey and condensed milk | Carrots and peas | Pancakes
+? Why does Pooh get stuck in Rabbit's front door? | of eating too much | He ate too much | He is carrying a big box | Rabbit locked the door
+? What does Christopher Robin do while Pooh is stuck? | read that sort of book | He reads to him | He paints the door | He goes on a trip
+
+== pooh-03 | 67098 | Pooh and Piglet Go Hunting | A. A. Milne | 1926 | illus27
+set Winnie-the-Pooh
+chapter 3
+auto 286-333
+max 86
+para 6
+long 85
+place illus26@286 illus27@299 illus28@306 illus29@309 illus30@315 illus31@320 illus32@322 illus31@323
+rep 286: In which Pooh and Piglet go hunting and nearly catch a Woozle.
+? What are Pooh and Piglet following in the snow? | Paw-marks | Paw-marks | A red ball | A loud song
+? Who is watching from up in the oak-tree? | It's Christopher Robin | Christopher Robin | Owl | Eeyore
+? Who really made all the tracks? | going round a fourth time | Pooh and Piglet, walking in circles | Four Woozles | Kanga
+
+== pooh-04 | 67098 | Eeyore Loses a Tail | A. A. Milne | 1926 | illus39
+set Winnie-the-Pooh
+chapter 4
+auto 335-403
+max 86
+para 6
+long 85
+verse 399-403
+place illus33@335 illus34@342 illus35@349 illus36@354 illus37@360 illus38@380 illus39@388 illus40@398 tail@399
+rep 335: In which Eeyore loses a tail and Pooh finds one.
+? What has Eeyore lost? | what's happened to your tail | His tail | His hat | His dinner
+? Where does Pooh find it? | hanging over a bush | At Owl's house, used as a bell-rope | Under Rabbit's bed | In the stream
+? How does Eeyore feel when he gets it back? | waving his tail so happily | So happy that he frisks about | Sleepy | Very cross
+
+== pooh-05 | 67098 | Piglet Meets a Heffalump | A. A. Milne | 1926 | illus47
+set Winnie-the-Pooh
+chapter 5
+auto 405-499
+max 86
+para 6
+long 85
+verse 455-458 459-462
+place illus43@405 illus44@443 illus45@444 illus46@444 illus45@445 illus47@453 illus48@466 illus49@467 illus50@469 illus51@479 illus52@481 illus53@484 illus54@494
+rep 405: In which Piglet meets a Heffalump.
+? What do they put in the trap to catch a Heffalump? | put the jar at the bottom of the Pit | A jar of honey | A bowl of soup | A bunch of grapes
+? What is making the loud, roaring noise in the pit? | trying to get the honey-jar off his head | Pooh, with a jar stuck on his head | A real Heffalump | A lion
+? How does Pooh's head get out of the jar? | Smash went the jar | The jar smashes on a tree-root | Piglet pulls it off | Owl cuts it with scissors
+
+== pooh-06 | 67098 | Eeyore Has a Birthday | A. A. Milne | 1926 | illus57
+set Winnie-the-Pooh
+chapter 6
+auto 501-678
+max 86
+para 6
+long 85
+verse 516-519 521-524 526-529
+place illus55@501 illus56@515 illus57@530 illus58@556 illus59@564 illus60@570 illus61@572 illus62@575 illus63@592 illus64@603 illus65@611 illus66@634 illus67@661 illus2@672
+rep 501: In which Eeyore has a birthday and gets two presents.
+sub 604: BANG!!!???***!!! => BANG!!!???!!!
+sub 609: said Piglet "Oh => said Piglet. "Oh
+sub 664: the ballon => the balloon
+? Why is Eeyore so sad at the start? | no presents and no cake | It is his birthday and nobody noticed | He has lost his tail again | It is raining
+? What happens to the honey Pooh is taking to Eeyore? | He had eaten Eeyore's birthday present | Pooh eats it on the way | Piglet drops it | The bees take it back
+? What does Eeyore do with the balloon and the pot? | placed it carefully in the pot | He puts the balloon in and out of the pot | He throws them in the stream | He gives them to Owl
+
+== pooh-07 | 67098 | Kanga and Baby Roo Come to the Forest | A. A. Milne | 1926 | illus76
+set Winnie-the-Pooh
+chapter 7
+auto 680-854
+max 86
+para 6
+long 85
+verse 776-779 780-783 784-787 788-791
+place illus68@680 illus69@712 illus70@732 illus71@752 illus72@793 illus73@812 illus74@819 illus75@822 illus76@831 illus77@841 illus78@853 illus71@854
+rep 680: In which Kanga and Baby Roo come to the Forest, and Piglet has a bath.
+sub 720: PLAN TO CAPTURE BABY ROO => Plan to Capture Baby Roo.
+sub 775: LINES WRITTEN BY A BEAR OF VERY LITTLE BRAIN => Lines Written by a Bear of Very Little Brain.
+sub 778: "Now => Now
+sub 779: "That => That
+sub 779: what?" => what?
+? Who jumps into Kanga's pocket instead of Roo? | in jumped Piglet into Kanga's pocket | Piglet | Pooh | Owl
+? What does Kanga do to Piglet at her house? | scrubbing him firmly | She gives him a bath | She teaches him to read | She bakes him a cake
+? Why does Piglet roll on the ground on his way home? | rolled the rest of the way home | To get his own color back | To catch Rabbit | Because he is dizzy
+
+== pooh-08 | 67098 | An Expotition to the North Pole | A. A. Milne | 1926 | illus90
+set Winnie-the-Pooh
+chapter 8
+auto 856-1029
+max 86
+para 6
+long 85
+verse 860-865 866-868 929-932 933-936 1026-1028
+place map@856 illus79@870 illus80@889 illus81@901 illus82@908 illus83@913 illus84@937 illus85@942 illus84@943 illus86@956 illus87@978 illus88@990 illus89@998 illus90@1018
+rep 856: In which Christopher Robin leads an Expotition to the North Pole.
+sub 885: my gun's all right => my fishing-rod's all right
+? What are they all trying to find? | going to discover the North Pole | The North Pole | A lost boot | Pooh's honey
+? What happens to Roo? | Roo's fallen in | He falls into the stream | He gets lost in the snow | He falls asleep in a tree
+? How does Pooh help Roo? | with a long pole in his paws | He holds a long pole across the pool | He throws him a rope | He calls for Owl
+
+== pooh-09 | 67098 | Piglet Is Entirely Surrounded by Water | A. A. Milne | 1926 | illus103
+set Winnie-the-Pooh
+chapter 9
+auto 1031-1120
+max 86
+para 6
+long 85
+verse 1040-1041
+place illus91@1031 illus92@1044 illus91@1045 illus93@1050 illus94@1056 illus95@1060 illus96@1062 illus97@1063 illus98@1064 illus102@1065 illus99@1086 illus100@1091 illus101@1100 illus102@1119 illus103@1119
+rep 1031: In which Piglet is entirely surrounded by water.
+sub 1041: PIGLET (ME) => PIGLET (ME).
+? How does Piglet ask for help? | he put the paper in the bottle | He puts a note in a bottle | He rings a bell | He shouts to Kanga
+? What does Pooh use for a boat he calls The Floating Bear? | took his biggest jar | His biggest honey jar | An old log | A bathtub
+? What do Pooh and Christopher Robin ride in to rescue Piglet? | We might go in your umbrella | An upside-down umbrella | A big shoe | Owl's nest
+
+== pooh-10 | 67098 | Christopher Robin Gives Pooh a Party | A. A. Milne | 1926 | illus112
+set Winnie-the-Pooh
+chapter 10
+auto 1122-1244
+max 86
+para 6
+long 85
+verse 1137-1142 1143-1153 1154-1163 1164-1167 1168-1175
+place illus104@1122 illus105@1135 illus106@1176 illus107@1179 illus108@1185 illus107@1186 illus110@1192 illus109@1201 illus110@1202 illus111@1221 illus112@1227 illus113@1240
+rep 1122: In which Christopher Robin gives Pooh a party, and we say good-bye.
+sub 1136: ANXIOUS POOH SONG => Anxious Pooh Song
+sub 1225: "Thank-you," => "Thank you,"
+sub 1227: "Thank-you" => "Thank you"
+? Why does Christopher Robin give the party? | to save Piglet from the flood | Because Pooh helped save Piglet | It is Owl's birthday | The snow has melted
+? Who thinks that the party is for him and makes a speech? | to see you at my party | Eeyore | Rabbit | Roo
+? What is Pooh's present? | Special Pencil Case | A special pencil case | A new umbrella | A pot of honey

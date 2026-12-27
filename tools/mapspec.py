@@ -2,7 +2,7 @@
 import re,sys,glob
 R='/home/user/reader/'
 def sents(t):
-    s=re.sub(r'\b(Mr|Mrs|Dr|St)\. ',r'\1.~',t)
+    s=re.sub(r'\b(Mr|Mrs|Dr|St|T(?=\. W)|C(?=\. Rob)|P(?=\. Bear))\. ',r'\1.~',t); s=re.sub(r'^(\d+\.) ',r'\1~',s)
     return [x.replace('~',' ') for x in re.split(r'(?<=[.!?])\s+(?=["A-Z(])|(?<=[.!?]")\s+(?=["A-Z(])|(?<=[.!?]\))\s+(?=["A-Z(])',s)]
 W=lambda t:len(t.split())
 def rng(t):
@@ -10,13 +10,21 @@ def rng(t):
     for x in re.split(r'[ ,]+',t.strip()):
         a,_,b=x.partition('-'); out+=range(int(a),int(b or a)+1)
     return out
+LONG=PARA=0
+def parts(s):   # 'long N' in a map: a sentence over N words is cut at commas into even pieces
+    k=-(-W(s)//LONG) if LONG and W(s)>LONG else 1; w=s.split(' '); out=[]
+    while k>1:
+        g=len(w)/k; c=min((i for i in range(8,len(w)-8) if re.search(r'[,;:)]"?$|\.\.\.$',w[i-1])),key=lambda i:abs(i-g)-(6 if w[i-1][-1]==';' else 0))
+        out.append(' '.join(w[:c])); w=w[c:]; k-=1
+    return out+[' '.join(w)]
 def pack(paras,mx):   # paras: list of text; verse has '/ ' line marks and stays whole
     pages=[[]];n=0
-    total=sum(map(W,paras)); k=max(1,-(-total//mx)); goal=total/k
+    X=lambda p:PARA*(1+p.count(' / '))   # 'para N' in a map: each new line counts as N words, so pages of short talk stay in large print
+    total=sum(W(p)+X(p) for p in paras); k=max(1,-(-total//mx)); goal=total/k
     for p in paras:
         first=True
-        for s in ([p] if ' / ' in p else sents(p)):
-            w=W(s)
+        for s in ([p] if ' / ' in p else [y for x in sents(p) for y in parts(x)]):
+            w=W(s)+(X(p) if first else 0)
             if n and (n+w>mx*1.12 or (n+w/2>goal and len(pages)<k)): pages.append([]);n=0;first=True
             if first: pages[-1].append(s); first=False
             else: pages[-1][-1]+=' '+s
@@ -35,11 +43,13 @@ for f in sorted(glob.glob(R+'maps/*.txt')):
         if m:
             P[int(m[1])]=re.sub(r'\s+',' ',m[2].replace('“','"').replace('”','"').replace('’',"'").replace('‘',"'")).replace('——','—').replace('. . .','...').strip(); seq.append(('p',int(m[1])))
     names={n.rsplit('.',1)[0]:n for t,n in seq if t=='i'}
-    mx=60;auto=body=None;verse=[];cuts={};skip=set();adds={};edited=False;quiz=[];head=[]
+    LONG=PARA=0;mx=60;auto=body=None;verse=[];cuts={};skip=set();adds={};edited=False;quiz=[];head=[]
     for l in L[1:]:
         k,_,r=l.partition(' ')
         if k=='?': quiz.append([x.strip() for x in r.split('|')])
         elif k=='auto': auto=rng(r)
+        elif k=='long': LONG=int(r)
+        elif k=='para': PARA=int(r)
         elif k=='max': mx=int(r)
         elif k=='verse': verse=[x for x in r.split()]
         elif k=='skip': skip=set(rng(r))

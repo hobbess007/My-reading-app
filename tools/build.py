@@ -6,7 +6,7 @@ def curl(t):
     t=t.replace(' / ','\n'); t=re.sub(r"(^|[\s(—\"])'(?=[A-Z])(?!T(was|is|ill)\\b)",r'\1‘',t)
     t=re.sub(r'(^|[\s(—])"(?=[\w‘(—’\'£])',r'\1“',t); t=t.replace('"','”'); return t.replace("'",'’')
 def sents(p):
-    s=re.sub(r'\b(Mr|Mrs|Dr|St)\. ',r'\1.~',p)
+    s=re.sub(r'\b(Mr|Mrs|Dr|St|T(?=\. W)|C(?=\. Rob)|P(?=\. Bear))\. ',r'\1.~',p)
     s=re.sub(r'([.!?][”’)]*)\n',r'\1\n\0',s)
     s=re.split(r'\0|(?<=[.!?])\s+(?=[“(A-Z])|(?<=[.!?][”)])\s+(?=[“(A-Z])',s)
     out=[]
@@ -47,7 +47,7 @@ def clip(parts,out,gap=.38):
         at=make(parts,k+'.mp3',gap); json.dump(at,open(k+'.json','w'))
     shutil.copy(k+'.mp3',out); return json.load(open(k+'.json'))
 def make(parts,out,gap):
-    rate='32k' if '/oz-' in OUT[0] else '48k'   # long books: smaller files
+    rate='32k' if re.search('/(oz|pooh)-',OUT[0]) else '48k'   # long books: smaller files
     at=[];buf=[];n=0
     for p in parts:
         x=sound(p); a,sr=K.create(x or say(p),voice='af_heart',speed=.9,lang='en-us',is_phonemes=bool(x)); at.append(round(n/sr,2))
