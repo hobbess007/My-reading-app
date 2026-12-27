@@ -19,6 +19,7 @@ RULES=[
  w('used','j~uːzd','j~uːst',r"\bused to(?! deceive| help the p| find out how heavy| hold toothpaste)|once I was used|got used|been used to|was used to it"),
  w('wound','w~uːnd','w~aʊnd',r"that wound back|and wound many"),
  w('house','h~aʊz(?!ᵻ)','h~aʊs',r'house to house|old houses in Gl'), w('permit','pˈɜːmɪt','pɚmˈɪt',r"Permit me"), w('suspect','sˈʌspɛkt','səspˈɛkt',r"almost suspect"),
+ w('Should','ʃˌʊd ˈaɪ\\?','ʃˈʊd ˈaɪ.',r"^“?Should I\?"),
  # words it gets wrong
  w('scissors','s~ɪsɚz','s~ɪzɚz'), w('raspberr','ɹ~æsb','ɹ~æzb'), w('trousers','tɹ~aʊsɚz','tɹ~aʊzɚz'), w('Rosie','ɹ~oʊsi','ɹ~oʊzi'),
  w('gingham','dʒ~ɪŋæm','ɡ~ɪŋəm'), w('neckties','n~ɛktiz','n~ɛktˌaɪz'), w('piebald','p~iːb','p~aɪb'), w('beeswax','b~iːsw','b~iːzw'),
