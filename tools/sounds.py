@@ -16,7 +16,7 @@ RULES=[
  w('close','kl~oʊs(?![ɚt])','kl~oʊz',r"close the shop|partly close up"),
  w('use','j~uːs(?!t)','j~uːz',r"Jeremy use|use my mind|Dorothy use to|she use this|use my charm"),
  w('excuse','ɛkskj~uːs','ɛkskj~uːz',r"must excuse"),
- w('used','j~uːzd','j~uːst',r"\bused to(?! deceive| help the p)|once I was used|got used|been used to|was used to it"),
+ w('used','j~uːzd','j~uːst',r"\bused to(?! deceive| help the p| find out how heavy| hold toothpaste)|once I was used|got used|been used to|was used to it"),
  w('wound','w~uːnd','w~aʊnd',r"that wound back|and wound many"),
  w('house','h~aʊz(?!ᵻ)','h~aʊs',r'house to house|old houses in Gl'), w('permit','pˈɜːmɪt','pɚmˈɪt',r"Permit me"), w('suspect','sˈʌspɛkt','səspˈɛkt',r"almost suspect"),
  # words it gets wrong

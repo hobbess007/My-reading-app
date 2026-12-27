@@ -1,0 +1,92 @@
+# Who speaks each quoted piece in the short books, by voice (VOICES and MORE in build.py). Quoted pieces are numbered from 1 through the book.
+# book | voice for every piece not listed | voice: numbers; voice: numbers
+ammachi-s-incredible-investigation | granny | boy: 2,4-6,10,13,16,20,23,26,28,29,35,39,41,44,45,48,51-54,56,57,59,63
+the-pig-with-the-runaway-tail | girl | man2: 3; oldm: 8; small: 13; bigm: 18,28; man: 23
+goby-s-noisy-best-friend | boy | bigm: 3,4
+best-foot-forward | man | woman: 3,4,11,12; bigm: 7,8,21; oldm: 10,13,14; boy: 20,22-29,31-34; woman2: 30
+too-many-bananas | man2 | narrator: 1-3,9,13; man: 4,5
+ammachi-s-amazing-machines | granny | boy: 1,2,5,6,12,14,18,19; narrator: 10,16
+annual-haircut-day | man | man2: 1; woman: 2; oldm: 3; bigm: 4
+too-much-noise | man | woman: 2,3; mid: 5,6
+get-down-rocky | girl | man: 1,4,7,14; small: 3; woman: 6; woman2: 9; man2: 10; oldm: 11
+the-elephant-in-the-room | girl | woman: 3-5; man: 8-10,28-30; woman2: 11,12,15,16,31-33
+sizwes-smile | oldm | granny: 1,2; narrator: 3,14; boy: 4,17; woman: 5,6,16; girl: 7
+amazing-daisy | mid | girl: 1,7,8; teen: 2,3,12-14; woman: 4,9-11
+searching-for-the-spirit-of-spring | girl | oldm: 1,7-9; woman2: 2; woman: 6; narrator: 10-12
+a-fish-and-a-gift | man | small: 2-4,10,11,22-24,28,29,34,35; granny: 18-21
+foxy-joxy-plays-a-trick | mid | small: 2; woman: 3; boy: 4; woman2: 6; oldm: 7
+tigs-world | boy | woman: 2-4; man: 6-8
+small-birds-big-adventure | tiny | bigm: 2
+the-pumpkin-chase | boy | woman: 1,2,21; man: 3,4,6; man2: 5,7,20
+the-things-that-really-matter | woman | boy: 2; girl: 3,4; man: 5
+stage-fright | boy | girl: 3,5,6,9,11
+gul-in-space | narrator | woman: 3; girl: 4
+the-case-of-the-missing-water | girl | woman: 1; man: 2; man2: 9; oldm: 11,14,15; teen: 18,23,29,30,34,36,37,39,40,42-44,49,55,61; bigm: 47,48,50,53,54,56,57,59,60,65,66,68
+the-elephant-bird | girl | oldm: 2,3; man2: 4-6,14; man: 7,17,18,27,28; bigm: 8,9,12,20,25,30,31; mid: 29,32-36; narrator: 37
+same-same-or-different | small | woman: 1,2,5-8; man: 9,11-15; teen: 10,16,18,19,26,30-32,38-40,45,46,52,53,61,62,70,75,82; bigm: 50,51,56-60,63,66-69,72-74,77-81,84-86,89,90,92,93
+rabbit-becomes-a-chef | small |
+kick-start-go | man |
+how-does-the-toothpaste-get-into-the-tube | narrator | man2: 3
+there-s-a-hole-in-my-galaxy | girl | teen: 3,14,15,20,25-27,30,34,35,41,49,52,53,55; boy: 7,8,13,23,38,40,48; computer: 12,18,19,28,29,31-33,50,51
+mouse-in-the-house | man | woman: 1,3,6; boy: 4,5; granny: 9; narrator: 13; tiny: 14
+more-or-less-need-to-guess | small | woman: 1-7,10,11,62,63,67-69; teen: 12,16,17,20-24,27,30,34-39,42,43,45,47,50,54-57,60,61,70
+it-s-all-the-cat-s-fault | boy | woman: 1,12
+johnny-crows-party | narrator | small: 1; woman: 3; man2: 4; man: 5
+tom-thumb | tiny | man2: 1; woman: 3
+adventures-of-uncle-wiggily | man2 | woman: 2,5,6,11,12,14,23,30,38,39,49,52,62,69,71,72,75,115,126,128,134,136-138,140; boy: 16,17,20,21,87-89,114,120,127,129,141; small: 18,25,27,28; bigw: 19,32-34,36,37,42,43; tiny: 53,54,60,63; mid: 66; girl: 76,79-81,91,105,107,110; teen: 77,82,95,104,108; bigm: 100,101,103,111,116,122,123,125,131-133; man: 117,118,130,145; narrator: 139
+benjamin-bunny | boy | teen: 3; woman: 4,5
+dinky-ducklings | small | woman: 1-4,18,19,57,58; boy: 5-7,14-17,22,23,27,31,33,44-46,52,55,56,60,64,68,71,82,86,87; man: 11; narrator: 12,13,29,30; mid: 37-41,43; oldm: 47,70,75-78,80,81,84,88-91; granny: 48,50,53,54; man2: 59,63,66,67
+fierce-bad-rabbit | narrator |
+flopsy-bunnies | man | narrator: 1-3; woman2: 6,7,10,12,15,16
+ginger-and-pickles | boy | narrator: 1,7,9,31-33; man2: 2,3,6,11,17,19,20,22-24,27,28; woman: 34-37
+golden-goose | oldm | man2: 2,3,14,15; boy: 4,8,23,24,27,28; man: 5,6,25,26; girl: 11-13; mid: 16-18; bigm: 19-22,29,30
+humpty-dumpty | bigw | woman: 6,7
+jemima-puddle-duck | mid | woman2: 1; woman: 2-4,14,15; man: 22,23
+jeremy-fisher | man2 |
+johnny-crows-garden | narrator | man2: 1; bigm: 2
+johnny-town-mouse | teen | woman: 1-3; small: 12,13,16,18,21,24-26,29,31
+little-red-hen | woman | man: 3,9,16,21,26,31; teen: 4,10,17,22,27,32; small: 5,11,18,23,28,33; narrator: 14
+little-small-red-hen | mid | woman: 11,13-16,26,27; granny: 20,24
+millions-of-cats | granny | oldm: 2,4-8,10,12,19,20,23,24,34,36,37,42,43; small: 9,11,25-31,38-40
+mr-tod | teen | narrator: 1,4; man: 2,3; boy: 5,6,9,10,12-14,16,28,32,33,47,49,54,55; mid: 35-43
+mrs-tiggy-winkle | girl | woman: 5; granny: 6-9,12,15,17,18,23,24,26,27,30,33,34,36,38-40
+mrs-tittlemouse | woman | man2: 4; tiny: 9,11,14,15,38,40; bigm: 21-28,30,31,33-35,37,39,45,46
+night-before-christmas | bigm |
+peter-rabbit | woman | man: 5; small: 6
+pie-and-the-patty-pan | woman2 | narrator: 8; woman: 1-3,17,18,23,30-35,39,40,43,44,49-51,53,54,57,60,66,67,69,71,72,74,76-81,86,88,90,92,93,107,108,110,112,113,117,118,121,122,124-127; granny: 19-22,97; tiny: 95,96,105,111,114,123
+pied-piper | bigm | man2: 1,2,10; teen: 11-15,20,24-27; small: 17; boy: 35-37; narrator: 38
+samuel-whiskers | bigm | woman2: 2-4,7-9,12,14-16,23,24; woman: 5,6,10,11,13,17,20,25-28; small: 1,18,19,21,22; boy: 29-36,38; bigw: 42,45,49,55,56
+squirrel-nutkin | small | boy: 1,5; narrator: 23
+tailor-of-gloucester | oldm | teen: 3,4,7,17,22,24,27,28,32,38,43; man: 26; narrator: 29; tiny: 30,31,33-37,39-42,44-46,51
+three-bears | bigm | woman: 2,5,8; tiny: 3,6,9
+three-jovial-huntsmen | man | man2: 2,4,6; oldm: 8
+three-little-pigs | small | bigm: 2,4,6,8,10,12,13,15,19,20,23,25-28,31,34; boy: 1,3; teen: 5,7
+tom-kitten | small | woman2: 1-3,9; man: 8
+two-bad-mice | teen | small: 3; girl: 6; woman: 7
+timmy-tiptoes | teen | woman: 4,5,16,17,24-26,30,35,36; woman2: 22,23,27,31,32; tiny: 7-12,38,39; man: 13-15; man2: 18,21,28,29,33,34
+uncle-wiggilys-funny-auto | man2 | woman: 1-5,7,8,11,12,14,15,19,20,23,24,30-34,76,77,84,93; man: 21,22,53,55,56,65-68,94-96,99-101,103,108-110; small: 29; boy: 36,37,40,41,50-52; oldm: 44; teen: 45,47; mid: 61-64,69,73,74; bigm: 70-72,102,111,112; woman2: 87,88; narrator: 92
+velveteen-rabbit | small | oldm: 3-5,7,8,11-14,16-18; narrator: 19; woman2: 20-24,27,58; boy: 25,26,74; teen: 28,30-32,35,37,38,41,44-46; man: 59-62; woman: 63-66,68-73
+oz-01 | man | woman: 3,4
+oz-02 | girl | granny: 1,4-6,10,12-14,16,18-20,23-25,27-29,32,34,36-39,41-48,60-63,65,67,69,71,72,74-76,78-83; man2: 49,50,53,54; man: 55-57; oldm: 58,59; narrator: 64
+oz-03 | girl | man2: 6,8,10,11,13-16; straw: 17,19,20,23,24,26-31,34,35,37,38,41,42,46-50,53,56-58,61,62
+oz-04 | girl | straw: 1-4,7-9,11-34,37,38,41,42,44,45,48-50
+oz-05 | girl | straw: 2,4-6,8,9,36,40,41,44,47,57,58; tin: 11-13,15-17,19-26,29,31,34,35,37-39,42,43,45,46,48-56,59,60
+oz-06 | girl | tin: 3-5,8,41,43,44,52,56,65-69; lion: 10,13,14,17,19-21,24-26,28,30,31,33-35,38-40,42,45,46,48,49,54,58,59,63,64; straw: 36,37,47,50,51,55
+oz-07 | girl | lion: 1,2,8,11,12,16,17,19,21-23,27-29,32,33,35-37; tin: 3,4,6,38,39; straw: 7,9,10,13-15,18,26,30,31,34,41,42
+oz-08 | girl | tin: 1,2,5,13,16,42,45,46,54,55; straw: 3,7-10,31-33,40,41,50-53,56-58; lion: 4,11,12,15,43,44,47-49; woman2: 18,21,24,26,29,30,34-37
+oz-09 | small | tin: 5,6,9,17,18,20,21,24; straw: 1,2,25,28,29,31-33,37,39-42; tiny: 11,12,16,19,22,23,45
+oz-10 | girl | lion: 1-6,47; straw: 11-13,33,41,60-62; woman: 17,20,23,24; man2: 25,28,29,31,32,34,36,37,40,42,43,45,46,48,49,51,54; tin: 44; oldm: 56,58,59,63-65,67,68
+oz-11 | girl | oldm: 1,2; man2: 3-5,7-10,20-23,59,76; teen: 13-17,24,25,106,107; bigm: 26,27,30,32,34,38,40,43-46,48,50,54-56,79,80,84,86,88,89,91,94,96,97; woman2: 60,61,64,66-68,70-73; straw: 62,63,65,69,74,75,103,110,111; tin: 77,78,81-83,85,87,104,112,113; lion: 90,92,93,95,99,100,102,109
+oz-12 | girl | oldm: 2,3,5,6,9-11; straw: 7,8,21,23,26,27,29,30; bigw: 12,13,15-17,22,28,31-33,36,37,42-47,50,51,54-57,59,62,63; man: 14,18; tin: 19,20; small: 24,25; man2: 34,35,38-41; lion: 48
+oz-13 | girl | lion: 1,2,4,17; tin: 9,10,12,14,15; straw: 16; man2: 6
+oz-14 | girl | straw: 3,4,11,12,27; tin: 5,6,29; lion: 7,8,56,57; small: 13,16-19,22,23,25; man2: 31,34,36,37,39-48,50-54
+oz-15 | man2 | oldm: 1,3,5,7,8,10; straw: 2,4,6,20,30,36,48,49,55,73,74,98,103,104,108,109; lion: 9,22,38,54,110,115,116; bigm: 11,12,14-16,18,23,26-28; tin: 21,29,32,37,52,53,118,123,124; girl: 13,17,19,24,25,31,35,41,42,46,58,63,64,69,79,85,87,88,92,96,128,129; narrator: 133
+oz-16 | man2 | straw: 1,2,4,5,7,10,11,14,15; girl: 3,13; tin: 16,18,20,23,24,26,27,32,33; lion: 17,36,40,46
+oz-17 | girl | man2: 1,3-5,7-11,13-16,19-21,24-27,29-36,40,41; man: 42-44
+oz-18 | girl | straw: 1,5,6,10,11,15,27-31,36,48,49,51,58,60-62,66,67; tin: 7,8,14,26,50,56,57; lion: 9,52-55; man2: 3,4,19,20,22,23,32,33,35,37,38,40-42,44-47
+oz-19 | girl | oldm: 1,2,7,8; straw: 3,4,12,16,17; lion: 9,10,13-15,20; tin: 11,21-23,25,26
+oz-20 | girl | straw: 1,4,49-51; tin: 2,3,16,17; lion: 7; woman: 11-13; small: 18,20,21,23,25-28,31,32,34,35,40-42,45; boy: 29,30,33
+oz-21 | lion | straw: 3; girl: 8; man2: 11,12,14,15,17,18,20,21,23
+oz-22 | girl | straw: 1,2,4,6,7,9; bigm: 3,5,8,10; lion: 11; tin: 13,14; man2: 16,18-20; woman: 23,24; teen: 25,28
+oz-23 | girl | woman: 1,4-6,9,10,13,14,16,17,20-23,27-29,32,33,43,44; straw: 11,12,15,34,35; tin: 18,19,36,37; lion: 24-26,38,39
+oz-24 | girl | woman: 1,2

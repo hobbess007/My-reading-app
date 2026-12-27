@@ -43,6 +43,21 @@ CA=R+'/cache/'; os.makedirs(CA,exist_ok=True)
 OUT=['']
 # Character voices: the same storyteller, shifted. speaker: (half steps up or down, speed)
 VOICES={'narrator':(0,.9),'pooh':(-4,.84),'piglet':(5.5,1.0),'eeyore':(-6,.76),'rabbit':(1.5,1.0),'owl':(-2,.8),'kanga':(2.5,.86),'roo':(7,1.0),'robin':(4,.92)}
+# Voices for all the other books: who/books.txt and who/oz.txt
+MORE={'bigm':(-5.5,.84),'man':(-4,.88),'oldm':(-3.5,.82),'man2':(-2.5,.92),'bigw':(-2,.86),'mid':(-1,.96),'woman2':(1,.95),'granny':(1.5,.82),'woman':(2.3,.9),'teen':(3,.95),'boy':(4,.94),'girl':(5,.95),'small':(6,1.0),'tiny':(7.5,1.0),'computer':(-3,1.0),'straw':(-1.5,1.0),'tin':(-4,.86),'lion':(-6.5,.84)}
+def book_cast(id):   # the voice of every quoted piece of a short book, in order, as a function piece number -> voice
+    for l in open('/home/user/scripts/who/books.txt',encoding='utf-8'):
+        if l[0]=='#' or l.split('|')[0].strip()!=id: continue
+        _,d,r=[x.strip() for x in l.split('|')]; w={}
+        for x in filter(None,r.split(';')):
+            v,n=x.split(':')
+            for y in n.split(','):
+                a,_,b=y.strip().partition('-')
+                for k in range(int(a),int(b or a)+1):
+                    if k in w: print('CHECK voice given twice',id,k)
+                    w[k]=v.strip()
+        assert d in MORE or d=='narrator',(id,d); assert all(v in MORE or v=='narrator' for v in w.values()),(id,w)
+        return d,w
 def cast(sent,spk):   # one sentence -> [(speaker, words)], neighbours with the same speaker joined
     o,_=pieces(sent,cast.open); cast.open=_; r=[]
     for q,x in o:
@@ -54,9 +69,11 @@ def shift(a,st):   # higher or lower without changing the speed
     if not st: return a
     p=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar','24000','-ac','1','-i','-','-af',f'rubberband=pitch={2**(st/12)}:pitchq=quality','-f','f32le','-'],input=a.astype(np.float32).tobytes(),capture_output=True,check=True)
     b=np.frombuffer(p.stdout,np.float32); return b*min(1.5,np.sqrt((a**2).mean()/max(1e-9,(b**2).mean())))
+def used(segs):   # the voice settings a page depends on
+    w={v for s in segs for v,_ in s}; return {v:MORE[v] for v in sorted(w&set(MORE))} if w&set(MORE) else VOICES
 def clip(parts,out,gap=.38,segs=None):
     OUT[0]=out
-    k=CA+hashlib.sha1(json.dumps([[sound(p) or say(p) for p in parts],gap]+[pace(p) for p in parts if pace(p)!=.9]+([segs,VOICES] if segs else [])).encode()).hexdigest()
+    k=CA+hashlib.sha1(json.dumps([[sound(p) or say(p) for p in parts],gap]+[pace(p) for p in parts if pace(p)!=.9]+([segs,used(segs)] if segs else [])).encode()).hexdigest()
     if not os.path.exists(k+'.json'):
         at=make(parts,k+'.mp3',gap,segs); json.dump(at,open(k+'.json','w'))
     shutil.copy(k+'.mp3',out); return json.load(open(k+'.json'))
@@ -67,7 +84,7 @@ def make(parts,out,gap,segs=None):
         if segs and any(w!='narrator' for w,_ in segs[i]):
             c=[]; sr=24000
             for w,t in segs[i]:
-                st,v=VOICES[w]; v=min(v,pace(p)); a,_=K.create(fix(p,TK.phonemize(say(t),'en-us')),voice='af_heart',speed=v,lang='en-us',is_phonemes=True)
+                st,v={**VOICES,**MORE}[w]; v=min(v,pace(p)); a,_=K.create(fix(p,TK.phonemize(say(t),'en-us')),voice='af_heart',speed=v,lang='en-us',is_phonemes=True)
                 c+=[np.clip(shift(a,st),-1,1),np.zeros(int(sr*.16),np.float32)]
             a=np.concatenate(c[:-1]).astype(np.float32)
         else: x=sound(p); a,sr=K.create(x or say(p),voice='af_heart',speed=pace(p),lang='en-us',is_phonemes=bool(x))
@@ -110,6 +127,8 @@ for f in sorted(glob.glob(R+'/spec/*.txt')):
     do=AUD and (not only or m['id'] in only)
     wf='/home/user/scripts/who/'+m['id'].split('-')[0]+'.txt'; spk=None   # who/<book>.txt: the speaker of every quoted piece, in order
     if os.path.exists(wf): spk=iter([l.split()[1] for l in open(wf,encoding='utf-8').read().split('# '+m['id']+'\n')[1].split('\n# ')[0].strip().split('\n')])
+    bc=None if spk else book_cast(m['id'])
+    if bc: n=[0]; spk=(lambda d,w: ((n.__setitem__(0,n[0]+1),w.pop(n[0],d))[1] for _ in iter(int,1)))(*bc)
     for i,p in enumerate(pages):
         text=[[curl(x)] if 'credit' in p else sents(curl(x)) for x in p['p']]; a=f'p{i+1}.mp3'
         if 'credit' in p: B['pages'].append({'img':p['src'],'text':text,'credit':1}); continue
@@ -119,9 +138,11 @@ for f in sorted(glob.glob(R+'/spec/*.txt')):
             segs=[]
             for x in text:
                 cast.open=False; segs+=[cast(s,spk) for s in x]
+            if all(w=='narrator' for s in segs for w,_ in s): segs=None
         at=clip([s for x in text for s in x],f'{o}/{a}',segs=segs) if do else []
         B['pages'].append({'img':p['src'].rsplit('.',1)[0]+'.jpg','text':text,'audio':a,'at':at})
-    if spk and next(spk,None): print('CHECK speakers left over',m['id'])
+    if bc and bc[1]: print('CHECK voices left over',m['id'],bc[1])
+    if spk and not bc and next(spk,None): print('CHECK speakers left over',m['id'])
     for i,q in enumerate(quiz):
         s,_,k=q['look'].partition(':'); order=[1,2]; order.insert(q['slot'],0)
         if do: clip([q['q']]+[q['a'][n]+'.' for n in order],f'{o}/q{i+1}.mp3',.6)
