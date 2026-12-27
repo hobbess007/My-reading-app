@@ -27,7 +27,7 @@ SAY={'Kertyschoo':'Ker-tishoo','scr-r-ritch':'scrrritch','ker-pflop-p-p-p':'ker-
 SAY.update({'£3 19 11-3/4':'three pounds, nineteen shillings, and eleven pence three farthings','22/9':'twenty-two and nine','1/3':'one and three','Jan. 1st':'January first','compts':'compliments','Comment vous portez vous':'Common voo portay voo','Skelghyl':'Skelgill','Weser':'Vayzer',
  "yo’r e’en":'your een',"yo’r noses reet i’ th’ wind":'your noses reet in the wind','tatter’t boggart':'tattered boggart','ge’man':'gentleman','roll’t':'rolled','larnt':'learnt','powler’t':'powlered','th’ huntin’-day':'the huntin day','o’ summat':'o summat','Lunnon':'Lunnun','larnt':'learnt',"’ticing":'enticing',"’ticed":'enticed',"’live":'alive',"’normous":'enormous'})
 SAY.update({'Ep-pe, pep-pe, kak-ke':'Eppy, peppy, kacky','Hil-lo, hol-lo, hel-lo':'Hillo, hollo, hello','Ziz-zy, zuz-zy, zik':'Zizzy, zuzzy, zick'})
-sys.path.insert(0,'/home/user/scripts'); from sounds import fix,NOISES,WORDS
+sys.path.insert(0,'/home/user/scripts'); from sounds import fix,pace,NOISES,WORDS
 from kokoro_onnx.tokenizer import Tokenizer; TK=Tokenizer()
 def sound(p):   # the sounds to speak when sounds.py corrects this sentence, else None
     if not re.search(WORDS,p): return None
@@ -42,7 +42,7 @@ CA=R+'/cache/'; os.makedirs(CA,exist_ok=True)
 OUT=['']
 def clip(parts,out,gap=.38):
     OUT[0]=out
-    k=CA+hashlib.sha1(json.dumps([[sound(p) or say(p) for p in parts],gap]).encode()).hexdigest()
+    k=CA+hashlib.sha1(json.dumps([[sound(p) or say(p) for p in parts],gap]+[pace(p) for p in parts if pace(p)!=.9]).encode()).hexdigest()
     if not os.path.exists(k+'.json'):
         at=make(parts,k+'.mp3',gap); json.dump(at,open(k+'.json','w'))
     shutil.copy(k+'.mp3',out); return json.load(open(k+'.json'))
@@ -50,7 +50,7 @@ def make(parts,out,gap):
     rate='32k' if re.search('/(oz|pooh)-',OUT[0]) else '48k'   # long books: smaller files
     at=[];buf=[];n=0
     for p in parts:
-        x=sound(p); a,sr=K.create(x or say(p),voice='af_heart',speed=.9,lang='en-us',is_phonemes=bool(x)); at.append(round(n/sr,2))
+        x=sound(p); a,sr=K.create(x or say(p),voice='af_heart',speed=pace(p),lang='en-us',is_phonemes=bool(x)); at.append(round(n/sr,2))
         g=np.zeros(int(sr*gap),dtype=np.float32); buf+=[a,g]; n+=len(a)+len(g)
     sf.write(f'/tmp/c{os.getpid()}.wav',np.concatenate(buf),sr)
     subprocess.run(['ffmpeg','-v','error','-y','-i',f'/tmp/c{os.getpid()}.wav','-b:a',rate,'-ac','1',out],check=True); return at
@@ -60,6 +60,7 @@ for f in sorted(glob.glob(R+'/spec/*.txt')):
     L=open(f,encoding='utf-8').read().strip().split('\n'); m={}; pages=[]; quiz=[]
     for l in L:
         if l[0]=='@': pages.append({'src':l[1:],'p':[]})
+        elif l[0]=='!': pages.append({'src':l[1:],'p':[],'credit':1})   # who made the book: shown, never read aloud
         elif l[0]=='?':
             a,b,c=[x.strip() for x in l[1:].split('|')]; quiz.append({'q':curl(a),'a':[],'look':b,'slot':int(c)})
         elif quiz: quiz[-1]['a'].append(curl(l))
@@ -87,7 +88,8 @@ for f in sorted(glob.glob(R+'/spec/*.txt')):
     seen={}
     do=AUD and (not only or m['id'] in only)
     for i,p in enumerate(pages):
-        text=[sents(curl(x)) for x in p['p']]; a=f'p{i+1}.mp3'
+        text=[[curl(x)] if 'credit' in p else sents(curl(x)) for x in p['p']]; a=f'p{i+1}.mp3'
+        if 'credit' in p: B['pages'].append({'img':p['src'],'text':text,'credit':1}); continue
         seen.setdefault(p['src'],[]).append(i)
         at=clip([s for x in text for s in x],f'{o}/{a}') if do else []
         B['pages'].append({'img':p['src'].rsplit('.',1)[0]+'.jpg','text':text,'audio':a,'at':at})
@@ -100,10 +102,10 @@ for f in sorted(glob.glob(R+'/spec/*.txt')):
         if os.path.exists(old):
             O=json.load(open(old))
             for a,b in zip(B['pages'],O['pages']):
-                if a['text']==b['text']: a['at']=b['at']
+                if a['text']==b['text'] and 'at' in b: a['at']=b['at']
     json.dump(B,open(o+'/book.json','w'),ensure_ascii=False)
-    w=sum(len(' '.join(p['p']).split()) for p in pages); print(m['id'],len(pages),'pages',w,'words')
-    use={'book.json','cover.jpg','q1.mp3','q2.mp3','q3.mp3'}|{p[k] for p in B['pages'] for k in('img','audio')}
+    w=sum(len(' '.join(p['p']).split()) for p in pages if 'credit' not in p); print(m['id'],len(pages),'pages',w,'words')
+    use={'book.json','cover.jpg','q1.mp3','q2.mp3','q3.mp3'}|{p[k] for p in B['pages'] for k in('img','audio') if k in p}
     for x in set(os.listdir(o))-use: os.remove(o+'/'+x)
     h=hashlib.sha1()
     for x in sorted(os.listdir(o)): h.update(open(o+'/'+x,'rb').read())

@@ -41,6 +41,16 @@ RULES=[
  w('hooray','hˈɔːɹeɪ','hɚɹˈeɪ'), w('growly','ɡɹˈoʊ','ɡɹˈaʊ'), w('iddle','ˈaɪdəl','ˈɪdəl',r"(?i)-iddle"), w('tra','tɹˈɑːlˌælˌæ','tɹˌɑːlɑːlˈɑː',r"(?i)tra-la-la"), w('tra','tɹˈɑːlˌæ(?!l)','tɹˌɑːlˈɑː',r"(?i)tra-la(?!-)"),
  w('cos','kˈɑːs','kˌʌz',r"(?i)[’'‘]cos\b"), w('Kanga','kˈæŋɡɚ ɹ','kˈæŋɡə ɹ'), w('Oo','ˈuːuːˌuːoʊˈoʊ','ˈuːˈaʊ',r"Ooooooo-ow"), w('Oo','ˈuːuːˌuː[oa]ʊ!','ˈuː!',r"Ooooooo!"),
  w('trepanned','tɹˈɛpænd','tɹəpˈænd'), w('underbrush','ˌʌndɚbɹˈʌʃ','ˈʌndɚbɹˌʌʃ'),
+ # modern books: Indian and South African names and words
+ w('Ammachi','æmˈætʃ','ʌmˈɑːtʃ'), w('Appachen','ˈæpæʃən','ˈʌpətʃən'), w('Amma\\b','ˈæmə(?!t)','ˈʌmə'), w('Appa\\b','ˈæpə(?!t)','ˈʌpə'), w('unniappam','ʌnnˈɪɐpˌæm','ˈʊnijˌʌpəm'),
+ w('Sooraj','sˈɔːɹædʒ(?=z)','sˈuːɹɑːdʒɪ'), w('Sooraj','sˈɔːɹædʒ','sˈuːɹɑːdʒ'), w('Sringeri','sɹˈɪŋɚɹi','ʃɹɪŋɡˈeɪɹi'), w('Srinivas','sɹˈɪnɪvəz','ʃɹˌiːnivˈɑːs'), w('Parvatamma','pˈɑːɹvɐtˌæmə','pˌɑːɹvətˈʌmə'),
+ w('Shivanna','ʃɪvˈænə','ʃɪvˈʌnə'), w('Doddooru','dˈɑːdɔːɹˌuː','dˈoʊduːɹˌuː'), w('barfi','bˈɑːɹfi','bˈɜːfi'), w('halwa','hˈælwə','hˈʌlwə'), w('langur','lˈæŋɡɚ','lʌŋɡˈʊɹ'), w('Malayalam','mˌæleɪˈɑːləm','mˌæləjˈɑːləm'),
+ w('Ramesh','ɹˈeɪməʃ','ɹəmˈeɪʃ'), w('Jaya','dʒˈeɪə','dʒˈaɪə'), w('Mani\\b','mˈæni','mˈʌni'), w('civet','s~aɪvət','s~ɪvət'), w('sea bass','b~eɪs','b~æs'),
+ w('Sizwe','sˈɪzwi(?=z)','sˈiːzweɪ'), w('Sizwe','sˈɪzwɪz','sˈiːzweɪz'), w('Sizwe','sˈɪzwi','sˈiːzweɪ'), w('Zanele','zˈeɪnəl','zɑːnˈeɪleɪ'), w('Nkanyezi','ˈɛŋkˈænɪˌɛzi','əŋkɑːnjˈeɪzi'), w('Ndlovu','ˌɛndˈiːlˈʌvuː','əndlˈoʊvuː'),
+ w('Bhubezi','bjˈuːbɛzi','buːbˈeɪzi'), w('Makabela','mˈækeɪblə','mˌɑːkəbˈeɪlə'), w('Makau','mˈækaʊ','mɑːkˈaʊ'), w('Mme','ˌɛmˌɛmˈiː','əmˈeɪ'), w('Eish','ˈaɪʃ','ˈeɪʃ'), w('Wangari','wæŋɡˈɑːɹɹi','wɑːŋɡˈɑːɹi'),
+ w('Yusuf','jˈuːsʌf','jˈuːsʊf'), w('Oupagrootjie','ˈuːpɐɡɹˌuːtdʒi','ˈoʊpəɡɹˌuːki'), w('Oupa','ˈuːpə','ˈoʊpɑː'), w('Ouma','ˈaʊmə','ˈoʊmɑː'), w('Safiya','sˈæfɪjə','səfˈiːjə'), w('Salie','sˈeɪli','sˈɑːli'),
+ w('Ridwaan','ɹˈɪdwɑːn','ɹɪdwˈɑːn'), w('Muizenberg','mjˈuːɪzˌɛnbɜːɡ','mjˈuːzənbˌɜːɡ'), w('rondavel','ɹˈɑːndeɪvəl','ɹɑːndˈɑːvəl'), w('Tando','tˈændoʊ','tˈɑːndoʊ'),
+ w('read','ɹ~iːd(?!i)','ɹ~ɛd',r"book she read"), w('use','j~uːs(?!t)','j~uːz',r"Lindi use as"), w('nyum','n~aɪəm','nj~ʌm'), w('Whaaat','w~ʌt','wˈʌːt'), w('Shhh','ˌɛsˌeɪtʃˌeɪtʃˈeɪtʃ','ʃːː'),
 ]
 # (sentence, sounds) -> right sounds; "done" collects the rules that found their word but not the wrong sound
 def fix(text,ph,done=None):
@@ -55,6 +65,12 @@ NOISES={'scr-r-ritch':'skritch','G-r-r-miaw':'Gurr-miaow','Miaw-ger-r-w-s-s-ch':
  # Winnie-the-Pooh
  '“?”':'Hmm?','“? ?”':'Hmm? Hmm?','“!!!!!!”':'Oh!','bang!!!???!!!':'Bang!','hipy papy bthuthdth thuthda bthuthdy.':'Hippy pappy buthuthduth, thuthda, buthuthdee.',
  'ples ring IF AN rnser IS reqird':'Please ring if an answer is required','plez cnoke IF AN rnsr IS not reqid':'Please knock if an answer is not required',
- 'AS—I—was—saying':'As, I, was, saying','T. W.':'T W','a—a—a Woozle':'uh, uh, a Woozle','me sw—':'me swih, ','F.O.P.':'F O P','R.C.':'R C','P.D.':'P D','E.C.':'E C','T.F.':'T F','H—hup':'Hup','W-w-what':'Wuh, wuh, what','N-no':'Nuh, no','bonhommy':'bonnommy','Bon-hommy':'Bonnommy','butteredtoast':'buttered toast'}
+ 'AS—I—was—saying':'As, I, was, saying','T. W.':'T W','a—a—a Woozle':'uh, uh, a Woozle','me sw—':'me swih, ','F.O.P.':'F O P','R.C.':'R C','P.D.':'P D','E.C.':'E C','T.F.':'T F','H—hup':'Hup','W-w-what':'Wuh, wuh, what','N-no':'Nuh, no','bonhommy':'bonnommy','Bon-hommy':'Bonnommy','butteredtoast':'buttered toast',
+ # modern books
+ 'A-HA':'Ah-hah','I knew IT':'I knew it','I AM the':'I am the','smells SO good':'smells so good','it’s MY smile':'it’s my smile','Grrrrrr':'Gurr',
+ **{a:b for a,b in [x.split('=') for x in 'drring-drring=dring-dring|grrrumph=grumph|brrrrrr=burr|grrrrrraaaaate=grate|grrrrrr=gurr|frrrrrrrruuuit=fruit|scrrrunch=scrunch|thummmp-thummmp=thump-thump|dhadaaam=da-dahm|dhum-dhum=doom-doom|ayieeee=eye-yee|aaaooon=ah-oon|againnnn=again|gaaah=gah|Paaa=Pah|Paoon=Pah-oon|pleeeeeaase=please|fooossh=foosh|whooosh=whoosh|oooof=oof|eeek=eek|khadaaak=kuh-dahk|khatak=kuh-tahk|uffff=uff|uggggh=ugh|Whaaat=What|Wheeeee=Whee|noooo=no|nooo=no|mooo=moo|Baaaaaa=Baa|Ummm=Um|Ohhh=Oh|Hehehe=Hee hee hee|Hahaha=Ha ha ha|hahaha=ha ha ha|craankk=crank'.split('|')]}}
 
 WORDS=re.compile('|'.join('(?:'+t.pattern.replace('(?i)','')+')' for t,_,_ in RULES),re.I)   # quick check: does any rule look at this sentence
+
+# sentences to say slower than the usual .9: Pooh's hum in chapter 2
+def pace(text): return .72 if re.match(r'Tra-la-la, tra-la-la,\s*\n|Tiddle-iddle',text) else .9

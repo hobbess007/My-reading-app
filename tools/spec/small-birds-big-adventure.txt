@@ -1,0 +1,62 @@
+id: small-birds-big-adventure
+src: small-birds-big-adventure
+title: Small Bird's Big Adventure
+by: Nick Mulgrew and Wesley van Eeden
+year: 2016
+cover: cover.jpg
+laid: yes
+@t4.jpg
+Small Bird was a small bird.
+He was very small and very birdy.
+@t5.jpg
+Small Bird lived in a beautiful house with the Giant.
+Small Bird loved the Giant very much. She was a kind Giant. She gave Small Bird lots of toys.
+@t6.jpg
+Small Bird was sad when the Giant wasn't around.
+So one day Small Bird went to go find the Giant.
+@t8.jpg
+Small Bird flew up and up until he could see the whole world.
+He wanted to find the Giant. Where would he land?
+@t9.jpg
+Small Bird landed in a huge forest, filled with trees and flowers and treasure.
+Small Bird loved playing with the shiny jewels!
+But where was the Giant?
+@t10.jpg
+Small Bird walked into a vast field of snow. The snow was white and soft.
+Small Bird loved rolling around on the cool ground.
+But where was the Giant?
+@t11.jpg
+This time, Small Bird flew even higher into the sky. He flew among the stars and galaxies!
+He saw the moon! He saw a comet!
+But where was the Giant?
+@t12.jpg
+From way up high, with his sharp birdy eyes, Small Bird saw something!
+What could it be?
+@t13.jpg
+Small Bird dived down, down, down.
+Where would he land?
+@t14.jpg
+Small Bird landed right in the Giant's hands!
+He was so happy to see her.
+"I love you, Giant!" he shrieked.
+@t15.jpg
+The Giant held Small Bird close to her.
+"I love you too," the Giant said.
+!credit.jpg
+Small Bird's Big Adventure
+Written by Nick Mulgrew. Pictures by Wesley van Eeden. Design: Jennifer Jacobs. Editor: Bongani Kona.
+Made by volunteers at a Book Dash day, Cape Town, November 2016. Free books for every child: bookdash.org/books/small-birds-big-adventure
+Shared under a Creative Commons Attribution 4.0 license (CC BY 4.0). creativecommons.org/licenses/by/4.0
+Changes for this app: page layout, voice, questions.
+? Who did Small Bird go to find? | t6.jpg | 2
+The Giant
+A lost toy
+His mother
+? What was in the huge forest? | t9.jpg | 0
+Trees, flowers and treasure
+Snow and ice
+The Giant's house
+? Where did Small Bird land at the end? | t14.jpg | 1
+In the Giant's hands
+On the moon
+In a nest

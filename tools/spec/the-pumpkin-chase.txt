@@ -1,0 +1,60 @@
+id: the-pumpkin-chase
+src: the-pumpkin-chase
+title: The Pumpkin Chase
+by: Smangaliso Simelane and Amy-Jane Harkess
+year: 2016
+cover: cover.jpg
+laid: yes
+@t4.jpg
+Miss Sunflower is crying.
+"A thief just stole my pumpkin pie! Now what will I have for dinner?" she sobs.
+@t5.jpg
+"Don't cry Miss Sunflower. We will find your pumpkin pie," said Officer Zig.
+"We will catch that crook!" said Officer Zag.
+@t6.jpg
+"Look! There he goes!" said Officer Zig.
+"Catch that crook!" said Officer Zag.
+@t7.jpg
+"I'm too fast and you're too slow. You will never catch the pumpkin pie thief!" cried the crook.
+@t8.jpg
+They chased him up the hill… but the crook was too quick.
+"I'm too fast and you're too slow. You will never catch the pumpkin pie thief!" cried the crook.
+@t9.jpg
+They chased him down the riverbank but the crook rolled away.
+"I'm too fast and you're too slow. You will never catch the pumpkin pie thief!" cried the crook.
+@t10.jpg
+They chased him under the bridge but the crook swam away.
+"I'm too fast and you're too slow. You will never catch the pumpkin pie thief!" cried the crook.
+@t11.jpg
+They chased him over the fires… but the crook jumped too high.
+"I'm too fast and you're too slow. You will never catch the pumpkin pie thief!" cried the crook.
+@t12.jpg
+They chased him around the tree but they could not catch the crook.
+"I'm too fast and you're too slow. You will never catch the pumpkin pie thief!" cried the crook.
+@t13.jpg
+Officer Zig and Officer Zag did not give up. They ran and ran and ran until… SPLAT!
+They chased him right into a wall!
+@t14.jpg
+"Hurray! We caught the crook!" said the cops.
+@t15.jpg
+Officer Zig and Officer Zag returned the pumpkin pie to Miss Sunflower.
+"Thank you very much," said Miss Sunflower.
+Dinner time!
+!credit.jpg
+The Pumpkin Chase
+Written by Smangaliso Simelane. Pictures by Amy-Jane Harkess. Design: Arthur Attwell. Editor: Carol Kagezi.
+Made by volunteers at a Book Dash day, Grahamstown, November 2016. Free books for every child: bookdash.org/books/the-pumpkin-chase
+Shared under a Creative Commons Attribution 4.0 license (CC BY 4.0). creativecommons.org/licenses/by/4.0
+Changes for this app: page layout, voice, questions.
+? What was stolen from Miss Sunflower? | t4.jpg | 1
+Her pumpkin pie
+Her hat
+Her bicycle
+? How did the crook get away under the bridge? | t10.jpg | 0
+He swam
+He flew
+He drove a car
+? What stopped the crook? | t13.jpg | 2
+He ran right into a wall
+He fell asleep
+He got lost

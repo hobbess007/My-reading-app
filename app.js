@@ -104,6 +104,7 @@ function draw(){
   const p = book.pages[page];
   $('pic').src = url(book.id, p.img);
   $('text').innerHTML = p.text.map(par => '<p>' + par.map(s => `<span>${esc(s)}</span>`).join(' ') + '</p>').join('');
+  $('listen').hidden = !p.audio; $('text').classList.toggle('credit', !p.audio);   // the page of credits is not read aloud
   $('prev').disabled = page === 0;
   $('bar').style.width = (page + 1) / book.pages.length * 100 + '%';
   $('num').textContent = `${page + 1} of ${book.pages.length}`;
@@ -113,7 +114,7 @@ function draw(){
 }
 // Use the chosen letter size, and only go smaller when a page would not fit.
 function fit(){
-  const t = $('text'); let px = SIZES[size]; if (Math.min(innerWidth, innerHeight) < 520) px *= .78;
+  const t = $('text'); let px = t.classList.contains('credit') ? 22 : SIZES[size]; if (Math.min(innerWidth, innerHeight) < 520) px *= .78;
   t.style.fontSize = px + 'px';
   while (t.scrollHeight > t.clientHeight + 1 && px > 15){ px -= 1; t.style.fontSize = px + 'px'; }
   t.scrollTop = 0;
@@ -237,7 +238,7 @@ async function saveBooks(){
 async function saveBook(c, b){
   const dir = `books/${b.id}/`, res = await grab(dir + 'book.json'), data = await res.clone().json();
   const files = new Set(['cover.jpg', 'q1.mp3', 'q2.mp3', 'q3.mp3']);
-  for (const p of data.pages){ files.add(p.img); files.add(p.audio); }
+  for (const p of data.pages){ files.add(p.img); if (p.audio) files.add(p.audio); }
   const from = await c.match(dir + 'saving');
   if (!from || await from.text() !== b.v){
     saved.delete(b.id); showSaved();

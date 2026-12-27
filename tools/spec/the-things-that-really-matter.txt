@@ -1,0 +1,61 @@
+id: the-things-that-really-matter
+src: the-things-that-really-matter
+title: The Things That Really Matter
+by: Refiloe Moahloli and Subi Bosa
+year: 2020
+cover: cover.jpg
+laid: yes
+@t4.jpg
+We are going on a trip. I ask Mama what to pack.
+She says, "The things that really matter."
+@t5.jpg
+We stop at the windmill for breakfast. The jungle gym is so much fun.
+I forget my toy.
+@t6.jpg
+I am sad in the car, but Tando is happy.
+"Hooray! Now you can play with me!" he says.
+@t7.jpg
+We stop at a farm to see some animals.
+Tando is searching so hard for a springbok, a monkey gets away with his headphones.
+@t8.jpg
+He is sad in the car, but I am happy.
+"Hooray! Now you can sing with me!" I say.
+@t9.jpg
+We stop at a roaring waterfall. We are so excited, we are pushing and pulling.
+Papa falls in the water, and so does his map.
+@t10.jpg
+He is sad in the car, but Mama is happy.
+"Hooray! Now I can help you find our way!" she says.
+@t11.jpg
+We stop at the roadside vendor to buy some mielies.
+Mama bends over to pick the best ones, and her glasses fall and break.
+@t12.jpg
+Mama is sad in the car, but Papa is happy.
+"Hooray! Now we can find our way together!" Papa says.
+@t13.jpg
+We stop on an ancient hill to get a view of the valley.
+Papa is making silly jokes for us to smile for the picture, but…
+@t14.jpg
+when we get back to the car, it won't start. Everyone stops laughing.
+"Don't worry…" says Mama.
+"We can still have a good time. We are the things that really matter."
+@t15.jpg
+And so, we do have a good time. By playing and singing and finding our way together, while enjoying the best mielies.
+!credit.jpg
+The Things That Really Matter
+Written by Refiloe Moahloli. Pictures by Subi Bosa. Design: Natalie Pierre-Eugene. Editor: Louis Greenberg.
+Made by volunteers at a Book Dash day, April 2020. Free books for every child: bookdash.org/books/the-things-that-really-matter
+Shared under a Creative Commons Attribution 4.0 license (CC BY 4.0). creativecommons.org/licenses/by/4.0
+Changes for this app: page layout, voice, questions.
+? What did the monkey take? | t7.jpg | 2
+Tando's headphones
+Mama's glasses
+Papa's hat
+? What happened to Papa at the waterfall? | t9.jpg | 0
+He fell in the water
+He caught a fish
+He lost his shoes
+? What did Mama say really matters? | t14.jpg | 1
+We do, the people on the trip
+The map and the glasses
+The best mielies

@@ -8,10 +8,29 @@ long 85
 verse 88-91 93-96 154-157 158-161
 place illus2@57 illus3@76 illus4@82 illus5@87 illus6@100 illus7@104 illus8@108 illus9@118 illus10@125 illus11@125 illus12@126 illus13@147 illus14@162 illus15@165 rod@172 illus2@181 illus17@194
 rep 57: In which we are introduced to Winnie-the-Pooh and some bees, and the stories begin.
-sub 125: your gun => your toy fishing-rod
+rep 110: "Good morning, Winnie-ther-Pooh," said Christopher Robin.
+rep 114: "What do you want a balloon for?" said Christopher Robin.
+rep 118: Well, it just happened that Christopher Robin had been to a party the day before at the house of his friend Piglet, and there had been balloons at the party. Christopher Robin had had a big green balloon; and one of Rabbit's relations had had a big blue one, and had left it behind, being really too young to go to a party at all; and so Christopher Robin had brought the green one and the blue one home with him.
+rep 119: "Which one would you like?" Christopher Robin asked Pooh.
+rep 120: Pooh put his head between his paws and thought very carefully.
+rep 122: "Wouldn't they notice you underneath the balloon?" asked Christopher Robin.
+rep 124: "Then you had better have the blue balloon," said Christopher Robin; and so it was decided.
+rep 125: Well, they both went out with the blue balloon, and Christopher Robin took his toy fishing-rod with him, just in case, as he always did, and Winnie-the-Pooh went to a very muddy place that he knew of, and rolled and rolled until he was black all over; and then, when the balloon was blown up as big as big, and Christopher Robin and Pooh were both holding on to the string, Christopher Robin let go suddenly, and Pooh Bear floated gracefully up into the sky, and stayed there—level with the top of the tree and about twenty feet away from it.
+rep 126: "Hooray!" shouted Christopher Robin.
+rep 127: "Isn't that fine?" shouted Winnie-the-Pooh down to him. "What do I look like?"
+rep 128: "You look like a Bear holding on to a balloon," said Christopher Robin.
+rep 133: After a little while he called down to Christopher Robin.
+rep 141: There was another little silence, and then he called down to Christopher Robin again.
+rep 147: Well, Christopher Robin laughed to himself, "Silly old Bear!" but he didn't say it aloud because he was so fond of Pooh, and he went home for his umbrella.
+rep 148: "Oh, there you are!" called down Winnie-the-Pooh, as soon as Christopher Robin got back to the tree. "I was beginning to get anxious. I have discovered that the bees are now definitely Suspicious."
+rep 149: "Shall I put my umbrella up?" said Christopher Robin.
+rep 153: So, while Christopher Robin walked up and down and wondered if it would rain, Winnie-the-Pooh sang this song:
+rep 170: "How?" asked Christopher Robin.
+rep 173: "Of course I have," said Christopher Robin. "But if I do that, it will spoil the balloon," he said.
+rep 175: When Pooh put it like this, Christopher Robin saw how it was, and he aimed very carefully at the balloon, and swung his line.
+rep 177: "Did I miss?" asked Christopher Robin.
+rep 179: "I'm so sorry," said Christopher Robin, and he swung again, and this time the little hook popped the balloon, and the air came slowly out, and Winnie-the-Pooh floated down to the ground.
 rep 172: "Christopher Robin, you must pop the balloon with your fishing-rod. Have you got your fishing-rod?"
-rep 175: When he put it like this, you saw how it was, and you aimed very carefully at the balloon, and swung your line.
-rep 179: "I'm so sorry," you said, and you swung again, and this time the little hook popped the balloon, and the air came slowly out, and Winnie-the-Pooh floated down to the ground.
 rep 196: "I didn't hurt him when I missed, did I?"
 ? What does Pooh want from the top of the tree? | so as I can eat it | Honey | Apples | A kite
 ? What does Pooh try to look like when he is up in the sky? | look like a small black cloud | A small black cloud | A bee | A big green leaf

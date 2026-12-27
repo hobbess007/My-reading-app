@@ -1,0 +1,64 @@
+id: annual-haircut-day
+src: annual-haircut-day
+title: Annual Haircut Day
+by: Rohini Nilekani and Angie & Upesh
+year: 2007
+cover: cover.jpg
+laid: yes
+@t1.jpg
+It was the Annual Haircut Day for Sringeri Srinivas.
+@t2.jpg
+Sringeri Srinivas left home as usual to go to the local barber.
+@t3.jpg
+But the barber said, “Today, I have no time to cut such long hair!”
+@t4.jpg
+Feeling sad, Sringeri Srinivas went back home to ask his wife for help.
+@t5.jpg
+But his wife said, “Today, I have no time to cut such long hair!”
+@t6.jpg
+Feeling a little angry, Sringeri Srinivas went to his friend, the tailor.
+@t7.jpg
+But the tailor said, “Today, I have no time to cut such long hair!”
+@t8.jpg
+Now a little worried, Sringeri Srinivas went to one more friend, the carpenter.
+@t9.jpg
+But the carpenter said, “Today, I have no time to cut such long hair!”
+@t10.jpg
+Poor Sringeri Srinivas. It seemed no one would cut his hair on this Annual Haircut Day.
+@t11.jpg
+In tears, he walked off by himself past the village forest.
+@t12.jpg
+He sat near a cave and cried loudly.
+@t13.jpg
+“The day is nearly over. How can I keep my promise to cut my hair? Oh God, help me!”
+@t14.jpg
+The tiger sleeping peacefully inside the cave was very disturbed by all the noise.
+@t15.jpg
+He came out, roaring, waving his giant paws at Sringeri Srinivas.
+@t16.jpg
+Poor Sringeri Srinivas was so scared, so scared, so scared that ...
+@t17.jpg
+... all the hair fell off his head!
+@t18.jpg
+Sringeri Srinivas ran all the way back to the village.
+The tiger went back to sleep.
+@t19.jpg
+Now, Sringeri Srinivas will not need a haircut for a very long time.
+!credit.jpg
+Annual Haircut Day
+Written by Rohini Nilekani. Pictures by Angie & Upesh.
+© Pratham Books, 2007. Published on StoryWeaver by Pratham Books. storyweaver.org.in/stories/283-annual-haircut-day
+Shared under a Creative Commons Attribution 4.0 license (CC BY 4.0). creativecommons.org/licenses/by/4.0
+Changes for this app: page layout, voice, questions.
+? Why did the barber say no? | t3.jpg | 2
+He had no time to cut such long hair
+He had lost his scissors
+He was going on a trip
+? Who was sleeping inside the cave? | t14.jpg | 1
+A tiger
+The carpenter
+A bear
+? How did Sringeri Srinivas lose his hair? | t17.jpg | 0
+He was so scared that it fell off
+The tailor cut it
+The wind blew it away

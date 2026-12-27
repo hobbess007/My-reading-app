@@ -48,6 +48,7 @@ nav h2{flex:1;text-align:center;font-size:clamp(18px,2.600vw,26px)}
 #text{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;font-size:30px;line-height:1.5}
 #text::before,#text::after{content:"";margin:auto}
 #text p{white-space:pre-line;margin:0 0 .6em}#text p:last-child{margin:0}
+.credit{overflow-wrap:anywhere}.credit p:first-child{font-weight:700}
 #text span{border-radius:8px;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:.05em .08em}
 #text .now{background:#ffe58a}
 #listen{align-self:center;margin-top:14px;display:flex;align-items:center;gap:10px;background:var(--sun);border-radius:99px;padding:10px 26px 10px 20px;font-weight:700;font-size:22px;box-shadow:0 4px 0 #d49a10}

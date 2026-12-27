@@ -1,0 +1,54 @@
+id: tigs-world
+src: tigs-world
+title: Tig's World
+by: Sam Wilson and Dorian Dutrieux
+year: 2017
+cover: cover.jpg
+laid: yes
+@t4.jpg
+Tig's mom is a scientist. She knows things.
+@t5.jpg
+Tig's dad is a writer. He makes things up.
+@t6.jpg
+Tig has a globe.
+"Mom, if the world is round, why don't the people on the bottom fall off?"
+@t7.jpg
+"Because gravity pulls everyone towards the middle of the Earth."
+@t8.jpg
+"Wherever you go, the Earth feels like it is below you.
+Unless you go into space. Then there's no down at all, and you float!"
+@t9.jpg
+"People on the other side of the Earth think that they are the right way up… and we are upside down!
+Isn't that amazing!"
+@t10.jpg
+"Dad, if the world is round, why don't the people on the bottom fall off?"
+@t11.jpg
+"Oh, they used to!
+A lot of people fell off… and ended up on Saturn."
+@t12.jpg
+"But some people got caught in the branches of trees.
+They climbed up to the ground, and dug tunnels so they could get around without falling."
+@t13.jpg
+"Now they've built upside-down houses, and they swing between them on ropes!"
+@t14.jpg
+Tig is pretty sure someone is making things up.
+@t15.jpg
+But that's OK.
+!credit.jpg
+Tig's World
+Written by Sam Wilson. Pictures by Dorian Dutrieux. Design: Kitso Sedumedi. Editor: Carla Lever.
+Made by volunteers at a Book Dash day, Cape Town, December 2017. Free books for every child: bookdash.org/books/tigs-world
+Shared under a Creative Commons Attribution 4.0 license (CC BY 4.0). creativecommons.org/licenses/by/4.0
+Changes for this app: page layout, voice, questions.
+? What is Tig's mom's job? | t4.jpg | 0
+She is a scientist
+She is a writer
+She is a pilot
+? What pulls everyone towards the middle of the Earth? | t7.jpg | 2
+Gravity
+The wind
+A long rope
+? Who was making things up? | t11.jpg | 1
+Tig's dad
+Tig's mom
+Tig's teacher
