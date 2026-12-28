@@ -35,7 +35,7 @@ johnny-crows-party | narrator | small: 1; woman: 3; man2: 4; man: 5
 tom-thumb | tiny | man2: 1; woman: 3
 adventures-of-uncle-wiggily | man2 | woman: 2,5,6,11,12,14,23,30,38,39,49,52,62,69,71,72,75,115,126,128,134,136-138,140; boy: 16,17,20,21,87-89,114,120,127,129,141; small: 18,25,27,28; bigw: 19,32-34,36,37,42,43; tiny: 53,54,60,63; mid: 66; girl: 76,79-81,91,105,107,110; teen: 77,82,95,104,108; bigm: 100,101,103,111,116,122,123,125,131-133; man: 117,118,130,145; narrator: 139
 benjamin-bunny | boy | teen: 3; woman: 4,5
-dinky-ducklings | small | woman: 1-4,18,19,57,58; boy: 5-7,14-17,22,23,27,31,33,44-46,52,55,56,60,64,68,71,82,86,87; man: 11; narrator: 12,13,29,30; mid: 37-41,43; oldm: 47,70,75-78,80,81,84,88-91; granny: 48,50,53,54; man2: 59,63,66,67
+dinky-ducklings | girl | woman: 1-4,18,19,57,58; boy: 5-7,14-17,22,23,27,31,33,44-46,52,55,56,60,64,68,71,82,86,87; man: 11; narrator: 12,13,29,30; mid: 37-41,43; oldm: 47,70,75-78,80,81,84,88-91; granny: 48,50,53,54; man2: 59,63,66,67
 fierce-bad-rabbit | narrator |
 flopsy-bunnies | man | narrator: 1-3; woman2: 6,7,10,12,15,16
 ginger-and-pickles | boy | narrator: 1,7,9,31-33; man2: 2,3,6,11,17,19,20,22-24,27,28; woman: 34-37

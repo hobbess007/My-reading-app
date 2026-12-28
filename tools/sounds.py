@@ -21,6 +21,7 @@ RULES=[
  w('house','h~aʊz(?!ᵻ)','h~aʊs',r'house to house|old houses in Gl'), w('permit','pˈɜːmɪt','pɚmˈɪt',r"Permit me"), w('suspect','sˈʌspɛkt','səspˈɛkt',r"almost suspect"),
  w('Should','ʃˌʊd ˈaɪ\\?','ʃˈʊd ˈaɪ.',r"^“?Should I\?"),
  w('Uff','ˈʌf m','ˈʌf, m',r'Uff Mamma'),
+ w('Where are you',r'w[ˈˌ]?ɛɹ [ˈˌ]?ɑːɹ juː','wɛɹ ˈɑːɹ juː',r'Where are you\?'), w('look quick','pˈʌdəl, lˈʊk','pˈʌdəl! lˈʊk',r'Puddle, look quick'),
  # words it gets wrong
  w('scissors','s~ɪsɚz','s~ɪzɚz'), w('raspberr','ɹ~æsb','ɹ~æzb'), w('trousers','tɹ~aʊsɚz','tɹ~aʊzɚz'), w('Rosie','ɹ~oʊsi','ɹ~oʊzi'),
  w('gingham','dʒ~ɪŋæm','ɡ~ɪŋəm'), w('neckties','n~ɛktiz','n~ɛktˌaɪz'), w('piebald','p~iːb','p~aɪb'), w('beeswax','b~iːsw','b~iːzw'),
@@ -86,5 +87,5 @@ NOISES={'Brrrmm! Brrrrrmmmm!':'Brum! Brum!','Bzzz':'Buzz','Ewwwww':'Eww','Harrrr
 
 WORDS=re.compile('|'.join('(?:'+t.pattern.replace('(?i)','')+')' for t,_,_ in RULES),re.I)   # quick check: does any rule look at this sentence
 
-# sentences to say slower than the usual .9: Pooh's hum in chapter 2
-def pace(text): return .72 if re.match(r'Tra-la-la, tra-la-la,\s*\n|Tiddle-iddle',text) else .9
+# sentences to say slower than the usual .9: Pooh's hum in chapter 2, and a short shout in Dinky Ducklings
+def pace(text): return .72 if re.match(r'Tra-la-la, tra-la-la,\s*\n|Tiddle-iddle|“Oh, Puddle, look',text) else .9

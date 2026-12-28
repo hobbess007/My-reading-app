@@ -21,8 +21,8 @@ if AUD:
     from kokoro_onnx import Kokoro
     v=R+'/model/voices.npz'
     if not os.path.exists(v): np.savez(v,af_heart=np.fromfile(R+'/model/af_heart.bin',dtype=np.float32).reshape(-1,1,256))
-    import onnxruntime as ort; so=ort.SessionOptions(); so.intra_op_num_threads=1
-    K=Kokoro.from_session(ort.InferenceSession(R+'/model/model.onnx',so),v)
+    from kokoro_onnx.pauses import _quiet_frames,_run_around; import onnxruntime as ort; so=ort.SessionOptions(); so.intra_op_num_threads=1
+    K=Kokoro.from_session(ort.InferenceSession(R+'/model/model-t.onnx',so),v)   # model.onnx with the length of every sound as a second output (timed.py)
 SAY={'Kertyschoo':'Ker-tishoo','scr-r-ritch':'scrrritch','ker-pflop-p-p-p':'ker-flop','goloshes':'galoshes','—':', ','Gág':'Gog','picketty-pecketty':'pickety peckety'}
 SAY.update({'£3 19 11-3/4':'three pounds, nineteen shillings, and eleven pence three farthings','22/9':'twenty-two and nine','1/3':'one and three','Jan. 1st':'January first','compts':'compliments','Comment vous portez vous':'Common voo portay voo','Skelghyl':'Skelgill','Weser':'Vayzer',
  "yo’r e’en":'your een',"yo’r noses reet i’ th’ wind":'your noses reet in the wind','tatter’t boggart':'tattered boggart','ge’man':'gentleman','roll’t':'rolled','larnt':'learnt','powler’t':'powlered','th’ huntin’-day':'the huntin day','o’ summat':'o summat','Lunnon':'Lunnun','larnt':'learnt',"’ticing":'enticing',"’ticed":'enticed',"’live":'alive',"’normous":'enormous'})
@@ -70,16 +70,33 @@ def shift(a,st):   # higher or lower without changing the speed. Raised voices k
     st=min(st,6); pad=np.zeros(4800,np.float32)   # silence after the words, or the filter cuts off the last sound
     p=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar','24000','-ac','1','-i','-','-af',f'rubberband=pitch={2**(st/12)}:pitchq=quality'+(':formant=preserved' if st>0 else ''),'-f','f32le','-'],input=np.concatenate([a,pad]).astype(np.float32).tobytes(),capture_output=True,check=True)
     b=np.frombuffer(p.stdout,np.float32)[:len(a)+1200]; return b*min(1.5,np.sqrt((a**2).mean()/max(1e-9,(b**2).mean())))
-def spoken(x,v):   # one spoken piece before shifting, kept on disk so that a voice can be changed without speaking it again
-    f=R+'/raw/'+hashlib.sha1(f'{x}|{v}'.encode()).hexdigest()+'.flac'
-    if os.path.exists(f): return sf.read(f,dtype='float32')[0]
-    a,_=K.create(x,voice='af_heart',speed=v,lang='en-us',is_phonemes=True); t=f'{f[:-5]}.{os.getpid()}.flac'; sf.write(t,np.clip(a,-1,1),24000); os.replace(t,f); return a
+PAUSE='commas 1'   # change this name when the pauses change, so that every page is recorded again
+def spoken(x,v):   # one spoken piece before shifting. The plain recording and its timings are kept on disk, so voices and pauses can change without speaking it again
+    f=R+'/raw/'+hashlib.sha1(f'{x}|{v}|timed'.encode()).hexdigest()
+    if not os.path.exists(f+'.json'):
+        a,_,t=K.create_timed(x,voice='af_heart',speed=v,lang='en-us',is_phonemes=True); u=f'{f}.{os.getpid()}.flac'; sf.write(u,np.clip(a,-1,1),24000); os.replace(u,f+'.flac')
+        json.dump([[i.phoneme,round(i.end,3)] for i in t if i.phoneme in ',;:—…'],open(f'{f}.{os.getpid()}','w')); os.replace(f'{f}.{os.getpid()}',f+'.json')
+    return pauses(sf.read(f+'.flac',dtype='float32')[0],json.load(open(f+'.json')))
+def pauses(a,marks,F=240):   # a longer rest at every comma: .1 s more than the voice leaves by itself, at least .34 s, never stretched past .6 s
+    q=_quiet_frames(a,F); e=np.sqrt((a[:len(a)//F*F].reshape(-1,F)**2).mean(1)); out=[]; cut=0
+    for m,t in marks:
+        at=min(int(t*100),len(q)-1)
+        if at>len(q)-12 or at<5: continue   # the last mark of a piece: the gap between pieces does this
+        i,n=_run_around(q,at,15); add=min(max(.34 if m==',' else .42,n/100+.1),.6)-n/100
+        if add<=0: continue
+        if n: c=(i+n//2)*F
+        else: lo=max(1,at-8); c=(lo+int(e[lo:at+9].argmin()))*F   # run together: open a rest at the quietest spot, with soft edges
+        if c<=cut: continue
+        h=a[cut:c].copy(); w=min(360,len(h)); h[len(h)-w:]*=np.linspace(1,0,w)
+        z=a[c:].copy(); w=min(240,len(z)); z[:w]*=np.linspace(0,1,w); a=np.concatenate([a[:c],z])
+        out+=[h,np.zeros(int(add*24000),np.float32)]; cut=c
+    return np.concatenate(out+[a[cut:]]).astype(np.float32)
 os.makedirs(R+'/raw',exist_ok=True)
 def used(segs):   # the voice settings a page depends on
     w={v for s in segs for v,_ in s}; return {v:MORE[v] for v in sorted(w&set(MORE))} if w&set(MORE) else VOICES
 def clip(parts,out,gap=.38,segs=None):
     OUT[0]=out
-    k=CA+hashlib.sha1(json.dumps([[sound(p) or say(p) for p in parts],gap]+[pace(p) for p in parts if pace(p)!=.9]+([segs,used(segs)]+(['raised 2'] if any({**VOICES,**MORE}[v][0]>0 for s in segs for v,_ in s) else []) if segs else [])).encode()).hexdigest()
+    k=CA+hashlib.sha1(json.dumps(([PAUSE] if segs or any(re.search('[,;:—…]',(sound(p) or say(p))[:-1]) for p in parts) else [])+[[sound(p) or say(p) for p in parts],gap]+[pace(p) for p in parts if pace(p)!=.9]+([segs,used(segs)]+(['raised 2'] if any({**VOICES,**MORE}[v][0]>0 for s in segs for v,_ in s) else []) if segs else [])).encode()).hexdigest()
     if not os.path.exists(k+'.json'):
         at=make(parts,k+'.mp3',gap,segs); json.dump(at,open(k+'.json','w'))
     shutil.copy(k+'.mp3',out); return json.load(open(k+'.json'))
@@ -91,9 +108,9 @@ def make(parts,out,gap,segs=None):
             c=[]; sr=24000
             for w,t in segs[i]:
                 st,v={**VOICES,**MORE}[w]; v=min(v,pace(p)) if st<=0 else min(v,pace(p),.9); a=spoken(fix(p,TK.phonemize(say(t),'en-us')),v)
-                c+=[np.clip(shift(a,st),-1,1),np.zeros(int(sr*.16),np.float32)]
+                c+=[np.clip(shift(a,st),-1,1),np.zeros(int(sr*(.3 if re.search('[,;:—][”’"]*$',t.strip()) else .2)),np.float32)]
             a=np.concatenate(c[:-1]).astype(np.float32)
-        else: x=sound(p); a,sr=K.create(x or say(p),voice='af_heart',speed=pace(p),lang='en-us',is_phonemes=bool(x))
+        else: sr=24000; a=spoken(sound(p) or TK.phonemize(say(p),'en-us'),pace(p))
         at.append(round(n/sr,2))
         g=np.zeros(int(sr*gap),dtype=np.float32); buf+=[a,g]; n+=len(a)+len(g)
     sf.write(f'/tmp/c{os.getpid()}.wav',np.concatenate(buf),sr)
